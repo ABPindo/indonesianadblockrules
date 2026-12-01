@@ -236,3 +236,12 @@ nekopoi.care##.nk-ad-mobile-bottom
 nekopoi.care##.nk-ad-mobile-floating
 nekopoi.care##.nk-ad-mobile-top
 nekopoi.care##.nk-ad-pagenav
+cableav.video##.live-ad-link
+pemersatufun.site##.ad-slot
+pemersatufun.site##.ad-placement-frame
+pemersatufun.site##ins.eas6a97888e2
+pemersatufun.site##.global-header-ad
+pemersatufun.site##.global-ads-bottom
+pemersatufun.site##.age-gate
+pemersatufun.site##html.gate-open,body.gate-open:style(overflow: auto !important;overscroll-behavior: auto !important;pointer-events: auto !important;)
+pemersatufun.site##.player-ad-gate
