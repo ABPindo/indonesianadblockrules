@@ -1321,3 +1321,8 @@ tabloidsenayan.com##.ts-netad
 tabloidsenayan.com##.sidebar-item-ads
 shinigami.*##.bg-base-card:has(> a > img[alt*="-ad-"])
 shinigami.*,shinigamitoon.*##a[target*="blank"]:has(> img)
+sobatmov.xyz##.idmuvi-topbanner-aftermenu
+sobatmov.xyz##.idmuvi-banner-aftercontent
+sobatmov.xyz##.idmuvi-floatbanner
+sobatmov.xyz##.cm-popup-modal
+sobatmov.xyz##a[target*="blank"]:has(> img)
