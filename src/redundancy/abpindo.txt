@@ -2,6 +2,10 @@
     redundant with:
     ||acrossexterminatorfoggy.com^
 
+||bellsgirdles.com^$third-party
+    redundant with:
+    ||bellsgirdles.com^
+
 ||boingbroggle.qpon^$third-party
     redundant with:
     ||boingbroggle.qpon^
@@ -17,3 +21,11 @@
 ||dtscout.com^$third-party
     redundant with:
     ||dtscout.com^
+
+||fozekikikiminu.com^$third-party
+    redundant with:
+    ||fozekikikiminu.com^
+
+||pic.desu.xxx/content/banner/$image
+    redundant with:
+    ||desu.xxx/content/banner/
