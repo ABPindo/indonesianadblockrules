@@ -998,7 +998,7 @@ mydramalist.com##.spnsr-top
 okezone.com##.sponsored-belt468x60
 kompas.com##.spotlightItem:has([id^="div-gpt-"])
 detik.com##.staticdetail_ads
-detik.com##.staticdetail_container:has(.staticdetail_ads)
+detik.com##.staticdetail_container
 bharian.com.my,hmetro.com.my##.stick-leaderboard-wrapper
 beritasiber.com##.sticky-ads-bottom
 kompas.com##.sticky-ads-close
