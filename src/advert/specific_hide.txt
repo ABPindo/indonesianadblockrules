@@ -285,6 +285,7 @@ log.viva.co.id###skinframe-ad-left
 layanfilem.*,lk21official.*###skipAds
 harianjogja.com,solopos.com###solopos_float
 detik.com###sto_banner
+detik.com##div:nth-of-type(7)
 cinemaindo.com,film-ganool.com,isekaisubs.web.id,luciferdonghua.in,mangashiro.net,oploverz.*,realmscans.com###teaser1
 cinemaindo.com,film-ganool.com,ganool.nl,ganool.ph,isekaisubs.web.id,luciferdonghua.in,oploverz.*,realmscans.com###teaser2
 animasu.cc,animexin.xyz,ganool.nl,ganool.ph,kiryuu.org,komikcast.*,lmanime.com,luciferdonghua.in,mangaindo.me,mangakita.id,oploverz.*,realmscans.com###teaser3
@@ -1326,3 +1327,4 @@ sobatmov.xyz##.idmuvi-banner-aftercontent
 sobatmov.xyz##.idmuvi-floatbanner
 sobatmov.xyz##.cm-popup-modal
 sobatmov.xyz##a[target*="blank"]:has(> img)
+detik.com###adv-caption-lead
