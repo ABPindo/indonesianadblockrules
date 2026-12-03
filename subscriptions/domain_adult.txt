@@ -1,7 +1,7 @@
-# Version: 202611182203
+# Version: 202612031221
 # Title: ABPindo (hosts + adult)
 # Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-# Last modified: 18 Nov 2026 22:03 UTC
+# Last modified: 03 Dec 2026 12:21 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -93,17 +93,26 @@ yesads.com
 9eb10b7a3d04a.com
 ads.mssb.cloud
 afbcashidr.com
+aurum.tirto.id
 bondeddarkenedswerve.com
 brand.ad
 dairouzy.net
+decafeligiblyhad.com
 doathair.com
 edomz.com
 filebanner.com
+gajukogyxywahu.com
 gaslah.my.id
 iwtserve.com
 jagoiklan.com
+motionless-bus.com
 mousheen.net
+newrevive.detik.com
+prizefamily.com
+push.cnnindonesia.com
 realwap.net
+rfesgftfefdesrfewsterwtfgewtfe.store
+theme-sphere.com
 villainoussession.com
 vkwaeo.com
 yllix.com
@@ -139,7 +148,9 @@ vm.ydstinkle.com
 # *** abpindo:src/adult/adult_thirdparty.txt ***
 32redpoker.com
 4vbbb.com
+4veee.com
 88togel.com
+acquaintjokinglyscoring.com
 acrossexterminatorfoggy.com
 actionpoker.com
 adroitdeceitcongestion.com
@@ -151,18 +162,22 @@ allvegaspoker.com
 anaktogel.com
 analytics.xxcontent.cfd
 aosbobet.com
+aqcaphatjoxv.com
 areaslt.net
 areataruhan.com
 arenajudi.com
 asiapoker777.com
 astonwin.org
+asukabeh.my.id
 auredzeon.com
 auredzetw.com
 autocst.site
 axes88.org
+badnessgimmickposted.com
 badylenicesist.com
 bandarjuditogel.com
 bandarxl.bio
+battueskink.com
 bbm88.org
 bebasjudi.com
 belitogel.com
@@ -175,6 +190,7 @@ blindbetpoker.com
 boingbroggle.qpon
 bojo.rajatravel.online
 breedsmuteexams.com
+buffermotivatorsuffice.com
 bursajudibola.com
 caramenangtogel.com
 casinoclubpoker.com
@@ -185,6 +201,7 @@ cek.to
 celebpoker.com
 chilipoker.com
 clickadu.com
+colorfulculture.click
 coolhandpoker.com
 dafapoker.com
 daftar.situsngacir.com
@@ -197,15 +214,18 @@ deltatoto.com
 dewijudi.com
 dewitogel.com
 directyp.org
+displayendpointstarring.com
 dtscout.com
 dutatoto.com
 dwabt.pro
 dwagg.me
+eccentricsterilizevastness.com
 emputogel.com
 enakslot.bio
 eu.kinggroup.buzz
 europoker.com
 everypoker.com
+farflung-permission.com
 feltpoker.com
 file-assist.xuzor.com
 fozekikikiminu.com
@@ -215,15 +235,19 @@ gacor.zone
 gaza-88.com
 gembul.xyz
 gentingpoker.com
+getandplay.web.id
 goldentigerpoker.com
 goldentoto.com
 goldtoto.com
+greentrafsa.com
 histats.com
 hokijudi99.com
 hokitogel.com
 homepokergames.com
 hotpokerbonus.com
 houseoftoto.com
+hubapi.my.id
+hungry-exit.com
 infamous-maximum.com
 infopojokbet.store
 inipoker.com
@@ -360,10 +384,12 @@ tantegacor88.link
 taruhanbetting.com
 taruhancasino.com
 taruhanku.com
+team-168.com
 temannonton.store
 terbangrusia.site
 texaspokercc.com
 theedgepoker.com
+thoroughgear.com
 togel2.xtgem.com
 togel22.com
 togel2d.com
@@ -380,6 +406,7 @@ togelsemarang.com
 togeltogel.com
 togelwin.com
 tokojudi.com
+tokoviral.online
 toptogel.com
 totalpoker.com
 toto13.com
@@ -388,6 +415,7 @@ totobet4d.com
 totomaster.com
 truepoker.com
 tuanmuda88baja.com
+tyliontentful.com
 tzetzessmoking.com
 ufo777link.com
 undiantogel.com
@@ -402,8 +430,10 @@ wg87vip.bet
 whelmlegge.com
 wigobet.com
 win25keren.store
+wonderfulyesterday.com
 xjudi.com
 yetansd.com
 yourpokercash.com
 yu.befitkersey.com
 zonaportal.org
+zzuolmapj.com
