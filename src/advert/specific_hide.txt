@@ -1326,3 +1326,21 @@ sobatmov.xyz##.idmuvi-banner-aftercontent
 sobatmov.xyz##.idmuvi-floatbanner
 sobatmov.xyz##.cm-popup-modal
 sobatmov.xyz##a[target*="blank"]:has(> img)
+emitennews.com##.popup-ads
+emitennews.com##.overlay-full
+emitennews.com##.floating-image
+emitennews.com##.navbar-ads
+emitennews.com##.navbar-ads-mobile
+emitennews.com##.aside-ads
+emitennews.com##.area-ads-sticky-mobile
+emitennews.com##.ads-bottom-sticky-mobile
+emitennews.com##.ads-bottom-sticky-desktop
+emitennews.com##.content-ads-left
+emitennews.com##.content-ads-right
+emitennews.com##.ads-right-bottom-trending
+emitennews.com###adsSpaceSlider
+emitennews.com##.home-ads
+emitennews.com##.ads-landscape-1
+emitennews.com##.ads-square-1
+emitennews.com##ins.adsbygoogle
+emitennews.com##body:style(overflow: auto !important;)
