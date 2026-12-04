@@ -475,6 +475,7 @@ liputan6.com##.banner--bottomframe
 ligaolahraga.com##.banner-625x235-content
 indozone.id##.banner-ads
 bolatimes.com,guideku.com,hitekno.com,matamata.com##.banner-ads--big
+matamata.com##div:nth-of-type(5)
 kompasiana.com##.banner-center
 gooto.com,tempo.co##.banner-fix-bottom
 bioskopgaul.me##.banner-float-bottom
