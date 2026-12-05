@@ -1360,3 +1360,6 @@ komikstation.com##a[href^="https://pakdeslotmaxwin.com/"]
 komikstation.com##img[src^="https://klikcdn.com/"]
 komikstation.com##.code-block:has(a[href^="https://cutt.ly/"])
 komikstation.com##div:has(> a > img[src^="https://klikcdn.com/"])
+malangterkini.id##.banner.section
+malangterkini.id##div:has(> font[size="1"]:has-text(Advertisement))
+malangterkini.id##table[style="background-color:#e5e5e5"]
