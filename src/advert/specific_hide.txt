@@ -542,6 +542,7 @@ oploverz.*##.bg-opacity-70.bg-black.rounded-lg
 bharian.com.my##.bh-ad
 ceklissatu.com,goaceh.id,infotangerang.co.id,infotangerang.id##.billboard
 cnnindonesia.com,detik.com##.billboard-top
+detik.com,cnnindonesia.com##.billboard-top
 thevocket.com##.billboard-wrap
 bisnis.com##.billboardBig.billboard
 bisnis.com##.billboardBottom
