@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612050234
+! Version: 202612050311
 ! Title: ABPindo - No Element Hiding
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia, tanpa element hiding. Termasuk filter adult.
-! Last modified: 05 Dec 2026 02:34 UTC
+! Last modified: 05 Dec 2026 03:11 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -327,9 +327,11 @@ _iklansidebar_
 _iklantengah/
 _iklantengah_
 ! *** abpindo:src/advert/specific_block.txt ***
-$popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|mangakita.id|wrt.my.id
+$popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|mangakita.id|wrt.my.id
 .gif$image,domain=anichin.watch|baladfilm.*|cosmicscans.*|kiryuu.*|kiryuu03.*|kuramanime.*|mangakita.*|movieku.*|nontondrama.*|okestream.*|oploverz.*|shinigami.*|shinigami09.com|winbu.*
 ||1cak.com/shopee
+||a-ads.com^$third-party,domain=mirrorkomik.info
+||acceptable.a-ads.com^$third-party,domain=mirrorkomik.info
 ||ads.shinigami.io^
 ||adsafelink.com/js/webscript.js$script,third-party
 ||angel.exabytes.com.my/banners/
@@ -358,6 +360,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|mangakita.id|wrt.
 ||budiarto.id/bausastra/assets/img/*.jpg
 ||budiarto.id/bausastra/assets/img/banner
 ||cakrawalanews.co.id/images/banner/$image
+||campaign.akseskdslot.net^$third-party,domain=komikstation.org
 ||cararegistrasi.com/img/download_1.png$image
 ||cdn.detik.net.id/detik2/mobile/js/it.mobile.js$script
 ||cdn.kaskus.com/img/skin/*.gif$image
@@ -365,6 +368,8 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|mangakita.id|wrt.
 ||cloudhost.id^*/privat-ads/$third-party,domain=~idcloudhost.co.id|~idcloudhost.com
 ||comotin.com/wp-content/uploads/*.gif$image
 ||conan.id/wp-content/uploads/2018/*.gif$image
+||cutt.ly/komikstation$third-party
+||cutt.ly/yukbola-member$image,domain=narasininja.net
 ||desustream.me/banner/$image
 ||detik.com/images/banners/
 ||detik.com/live/css/desktop/dads.css$stylesheet
@@ -393,6 +398,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|mangakita.id|wrt.
 ||gamma.cachefly.net/js/ad-exchange.js$third-party
 ||gbr.animekompi.link/wp-content/uploads/$image,domain=animekompi.sbs
 ||google.co.id/search?q=$popup,domain=komikav.com|komikcast.com|manhwaindo.id
+||google.com/search?q=katsu5$image,domain=narasininja.net
 ||gudangmovies21.*/wp-content/uploads/*.gif$image
 ||harakah.net.my/images/stories/iklan/
 ||harianjogja.com/banner/
@@ -429,6 +435,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|mangakita.id|wrt.
 ||kazefuri.web.id/wp-content/themes/Kazebaru/img/300ads.png$image
 ||kba.one/tracking/$popup
 ||kdramaindo.*/wp-content/uploads/*.gif$image
+||klikcdn.com^$third-party,domain=komikstation.org
 ||komikcast.*/wp-content/uploads/*.gif$image,~third-party
 ||kompas.com/data/banner/
 ||kotakgame.com/images/bnr/partner/*.jpg
@@ -450,11 +457,17 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|mangakita.id|wrt.
 ||musisi.com/musifile/images_banner/
 ||mydramalist.com/assets/img/blank_spnsr.jpg$image
 ||mydramalist.com/assets/img/blank_spnsr300x250.png$image
+||narasininja.net/ads-img/$image
+||narasininja.net/ads/$image
 ||nimeindo.*/wp-content/themes/*/btn_close.gif$image
 ||nimeindo.*/wp-content/uploads/*.gif$image
 ||nobartv.com/adsLoader/$xmlhttprequest
 ||nobartv.com/img/banner/*.gif$image
+||nomat.shop/img/banner-ad
 ||nomat.top/img/banner-ad
+||nomat.top^$popup
+||nomat.world/img/banner-ad
+||nomat.world^$popup
 ||nonton.*/wp-content/uploads/*.gif$image
 ||nontondrama.*/wp-content/uploads/*.gif$image
 ||nontondramas.*/wp-content/uploads/*.gif$image
@@ -464,6 +477,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|mangakita.id|wrt.
 ||nontonsub.*/wp-content/uploads/*.gif$image
 ||obengplus.com/adblock-hunter.js$script
 ||pages.dev^$script,domain=atlantaelectronics.co.id
+||pakdeslotmaxwin.com^$third-party,domain=komikstation.org
 ||playwebgame.com/banner/$third-party
 ||primbon.com/banner/ilmugendam.gif
 ||revmedia.my^*/banner-$third-party
