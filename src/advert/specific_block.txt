@@ -1,4 +1,8 @@
-$popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|mangakita.id|wrt.my.id
+$popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|mangakita.id|wrt.my.id
+||pakdeslotmaxwin.com^$third-party,domain=komikstation.org
+||cutt.ly/komikstation$third-party
+||campaign.akseskdslot.net^$third-party,domain=komikstation.org
+||klikcdn.com^$third-party,domain=komikstation.org
 .gif$image,domain=anichin.watch|baladfilm.*|cosmicscans.*|kiryuu.*|kiryuu03.*|kuramanime.*|mangakita.*|movieku.*|nontondrama.*|okestream.*|oploverz.*|shinigami.*|shinigami09.com|winbu.*
 ||1cak.com/shopee
 ||ads.shinigami.io^
@@ -171,3 +175,13 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|mangakita.id|wrt.
 ||xys*-jadwal.pages.dev/adblock.js
 ||shngm.id/*.gif
 ||ap-south-1.linodeobjects.com/emitennews-02/uploads/ads/
+||acceptable.a-ads.com^$third-party,domain=mirrorkomik.info
+||a-ads.com^$third-party,domain=mirrorkomik.info
+||google.com/search?q=katsu5$image,domain=narasininja.net
+||cutt.ly/yukbola-member$image,domain=narasininja.net
+||narasininja.net/ads/$image
+||narasininja.net/ads-img/$image
+||nomat.world/img/banner-ad
+||nomat.shop/img/banner-ad
+||nomat.world^$popup
+||nomat.top^$popup

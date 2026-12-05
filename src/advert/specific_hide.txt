@@ -541,6 +541,7 @@ inibaru.id##.bg-grey.text-center.p-0.mb-3.mt-3
 oploverz.*##.bg-opacity-70.bg-black.rounded-lg
 bharian.com.my##.bh-ad
 ceklissatu.com,goaceh.id,infotangerang.co.id,infotangerang.id##.billboard
+cnnindonesia.com,detik.com##.billboard-top
 detik.com,cnnindonesia.com##.billboard-top
 thevocket.com##.billboard-wrap
 bisnis.com##.billboardBig.billboard
@@ -1346,3 +1347,44 @@ emitennews.com##.ads-square-1
 emitennews.com##ins.adsbygoogle
 emitennews.com##body:style(overflow: auto !important;)
 detik.com###adv-caption-lead
+matamata.com###div-ad-center_belt:upward(1)
+bolatimes.com,dewiku.com,guideku.com,himedik.com,hitekno.com,matamata.com,mobimoto.com,suara.com##div[style*="min-height: 100px"]:has(> div[id^="div-ad-"])
+cnnindonesia.com###megabillboard-desktop
+cnnindonesia.com##.parallax1
+cnnindonesia.com##body:style(padding-top: 0 !important;)
+cnnindonesia.com##.text-center:has(> #div-gpt-ad-1568093263740-0)
+cnnindonesia.com##div[style*="position: fixed"][style*="top: 0"]:has([id^="div-gpt-ad-"])
+komikstation.com##a[href="https://cutt.ly/komikstation"]
+komikstation.com##a[href^="https://campaign.akseskdslot.net/"]
+komikstation.com##a[href^="https://cutt.ly/KyUBwroK"]
+komikstation.com##a[href^="https://pakdeslotmaxwin.com/"]
+komikstation.com##img[src^="https://klikcdn.com/"]
+komikstation.com##.code-block:has(a[href^="https://cutt.ly/"])
+komikstation.com##div:has(> a > img[src^="https://klikcdn.com/"])
+malangterkini.id##.banner.section
+malangterkini.id##div:has(> font[size="1"]:has-text(Advertisement))
+malangterkini.id##table[style="background-color:#e5e5e5"]
+mirrorkomik.info###adrandpop
+mirrorkomik.info###teaser3
+mirrorkomik.info##.lihatsini
+mirrorkomik.info##.kln
+mirrorkomik.info##.blox.kln
+mirrorkomik.info##a[href="/buatjajan"]
+mirrorkomik.info##img[alt^="Ads Banner"]
+mirrorkomik.info##iframe[data-aa]
+mirrorkomik.info##div:has(> iframe[data-aa])
+mirrorkomik.info##div[style*="position: fixed"][style*="inset: 0"][style*="z-index: 999998"]
+mirrorkomik.info##div[style*="position: fixed"][style*="top: 50%"][style*="left: 50%"][style*="transform: translate(-50%, -50%)"]
+mirrorkomik.net##div[style*="position: fixed"][style*="inset: 0"][style*="z-index: 999998"]
+mirrorkomik.net##div[style*="position: fixed"][style*="top: 50%"][style*="left: 50%"][style*="transform: translate(-50%, -50%)"]
+mirrorkomik.net##.lihatsini
+narasininja.net##.blox.kln
+narasininja.net##.blox.mlb
+narasininja.net###floatBottom
+narasininja.net###floatOverlay
+narasininja.net##.float-overlay
+narasininja.net##.float-box
+narasininja.net##a[href="https://cutt.ly/yukbola-member-2"]
+narasininja.net##img[src^="https://narasininja.net/ads/"]
+narasininja.net##img[src^="https://narasininja.net/ads-img/"]
+narasininja.net##div:has(> a[href^="https://www.google.com/search?q=katsu5"])
