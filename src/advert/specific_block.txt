@@ -181,3 +181,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 ||cutt.ly/yukbola-member$image,domain=narasininja.net
 ||narasininja.net/ads/$image
 ||narasininja.net/ads-img/$image
+||nomat.world/img/banner-ad
+||nomat.shop/img/banner-ad
+||nomat.world^$popup
+||nomat.top^$popup
