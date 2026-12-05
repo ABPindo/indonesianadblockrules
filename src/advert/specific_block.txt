@@ -175,3 +175,5 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 ||xys*-jadwal.pages.dev/adblock.js
 ||shngm.id/*.gif
 ||ap-south-1.linodeobjects.com/emitennews-02/uploads/ads/
+||acceptable.a-ads.com^$third-party,domain=mirrorkomik.info
+||a-ads.com^$third-party,domain=mirrorkomik.info

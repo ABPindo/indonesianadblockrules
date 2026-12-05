@@ -1363,3 +1363,17 @@ komikstation.com##div:has(> a > img[src^="https://klikcdn.com/"])
 malangterkini.id##.banner.section
 malangterkini.id##div:has(> font[size="1"]:has-text(Advertisement))
 malangterkini.id##table[style="background-color:#e5e5e5"]
+mirrorkomik.info###adrandpop
+mirrorkomik.info###teaser3
+mirrorkomik.info##.lihatsini
+mirrorkomik.info##.kln
+mirrorkomik.info##.blox.kln
+mirrorkomik.info##a[href="/buatjajan"]
+mirrorkomik.info##img[alt^="Ads Banner"]
+mirrorkomik.info##iframe[data-aa]
+mirrorkomik.info##div:has(> iframe[data-aa])
+mirrorkomik.info##div[style*="position: fixed"][style*="inset: 0"][style*="z-index: 999998"]
+mirrorkomik.info##div[style*="position: fixed"][style*="top: 50%"][style*="left: 50%"][style*="transform: translate(-50%, -50%)"]
+mirrorkomik.net##div[style*="position: fixed"][style*="inset: 0"][style*="z-index: 999998"]
+mirrorkomik.net##div[style*="position: fixed"][style*="top: 50%"][style*="left: 50%"][style*="transform: translate(-50%, -50%)"]
+mirrorkomik.net##.lihatsini
