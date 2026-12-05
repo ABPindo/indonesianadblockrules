@@ -177,3 +177,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 ||ap-south-1.linodeobjects.com/emitennews-02/uploads/ads/
 ||acceptable.a-ads.com^$third-party,domain=mirrorkomik.info
 ||a-ads.com^$third-party,domain=mirrorkomik.info
+||google.com/search?q=katsu5$image,domain=narasininja.net
+||cutt.ly/yukbola-member$image,domain=narasininja.net
+||narasininja.net/ads/$image
+||narasininja.net/ads-img/$image

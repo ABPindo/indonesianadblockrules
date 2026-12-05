@@ -1377,3 +1377,13 @@ mirrorkomik.info##div[style*="position: fixed"][style*="top: 50%"][style*="left:
 mirrorkomik.net##div[style*="position: fixed"][style*="inset: 0"][style*="z-index: 999998"]
 mirrorkomik.net##div[style*="position: fixed"][style*="top: 50%"][style*="left: 50%"][style*="transform: translate(-50%, -50%)"]
 mirrorkomik.net##.lihatsini
+narasininja.net##.blox.kln
+narasininja.net##.blox.mlb
+narasininja.net###floatBottom
+narasininja.net###floatOverlay
+narasininja.net##.float-overlay
+narasininja.net##.float-box
+narasininja.net##a[href="https://cutt.ly/yukbola-member-2"]
+narasininja.net##img[src^="https://narasininja.net/ads/"]
+narasininja.net##img[src^="https://narasininja.net/ads-img/"]
+narasininja.net##div:has(> a[href^="https://www.google.com/search?q=katsu5"])
