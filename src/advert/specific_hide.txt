@@ -1346,3 +1346,5 @@ emitennews.com##.ads-square-1
 emitennews.com##ins.adsbygoogle
 emitennews.com##body:style(overflow: auto !important;)
 detik.com###adv-caption-lead
+matamata.com###div-ad-center_belt:upward(1)
+bolatimes.com,dewiku.com,guideku.com,himedik.com,hitekno.com,matamata.com,mobimoto.com,suara.com##div[style*="min-height: 100px"]:has(> div[id^="div-ad-"])
