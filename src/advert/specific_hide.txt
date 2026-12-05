@@ -541,7 +541,7 @@ inibaru.id##.bg-grey.text-center.p-0.mb-3.mt-3
 oploverz.*##.bg-opacity-70.bg-black.rounded-lg
 bharian.com.my##.bh-ad
 ceklissatu.com,goaceh.id,infotangerang.co.id,infotangerang.id##.billboard
-detik.com##.billboard-top
+cnnindonesia.com,detik.com##.billboard-top
 thevocket.com##.billboard-wrap
 bisnis.com##.billboardBig.billboard
 bisnis.com##.billboardBottom
@@ -1348,3 +1348,8 @@ emitennews.com##body:style(overflow: auto !important;)
 detik.com###adv-caption-lead
 matamata.com###div-ad-center_belt:upward(1)
 bolatimes.com,dewiku.com,guideku.com,himedik.com,hitekno.com,matamata.com,mobimoto.com,suara.com##div[style*="min-height: 100px"]:has(> div[id^="div-ad-"])
+cnnindonesia.com###megabillboard-desktop
+cnnindonesia.com##.parallax1
+cnnindonesia.com##body:style(padding-top: 0 !important;)
+cnnindonesia.com##.text-center:has(> #div-gpt-ad-1568093263740-0)
+cnnindonesia.com##div[style*="position: fixed"][style*="top: 0"]:has([id^="div-gpt-ad-"])
