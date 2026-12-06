@@ -1388,3 +1388,6 @@ narasininja.net##a[href="https://cutt.ly/yukbola-member-2"]
 narasininja.net##img[src^="https://narasininja.net/ads/"]
 narasininja.net##img[src^="https://narasininja.net/ads-img/"]
 narasininja.net##div:has(> a[href^="https://www.google.com/search?q=katsu5"])
+gendis.id##div[data-type="_mgwidget"]
+gendis.id##.td-a-ad:empty
+gendis.id##.td-a-ad:has(> [data-type="_mgwidget"])

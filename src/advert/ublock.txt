@@ -69,3 +69,5 @@ kingbokep.media##+js(nowoif)
 madouqu.com##+js(remove-attr, target, .pagination a, end stay)
 madouqu.com##+js(aopw, HTMLAnchorElement.prototype.target)
 pemersatufun.site##+js(rc, kamucurang|kamucurang-fader, div, stay)
+
+gendis.id#?#style:has-text(mgwidget)

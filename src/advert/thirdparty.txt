@@ -26,3 +26,6 @@
 ||trackingclick.net^$third-party
 ||trafficfactory.biz^$popup,third-party
 ||vm.ydstinkle.com^$third-party
+
+||jsc.mgid.com^$third-party
+||servedby.mgid.com^$third-party
