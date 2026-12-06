@@ -247,3 +247,7 @@ pemersatufun.site##html.gate-open,body.gate-open:style(overflow: auto !important
 pemersatufun.site##.player-ad-gate
 sukasex.net,sukasex.tv###cgb7-popup
 sukasex.net,sukasex.tv###muvi-tg-popup
+cableav.video##.play-banner
+cableav.video##a[href^="/go/ad/"]
+cableav.video##img[src*="/uploads/ads/"]
+cableav.video##.watch-player:has(> a.play-banner):style(min-height: 0 !important;)
