@@ -1,7 +1,7 @@
-# Version: 202612050311
+# Version: 202612062150
 # Title: ABPindo (hosts + adult)
 # Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-# Last modified: 05 Dec 2026 03:11 UTC
+# Last modified: 06 Dec 2026 21:50 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -129,6 +129,7 @@ server=/goratu.site/
 server=/huntfishbrag.store/
 server=/injd.site/
 server=/inshorturl.com/
+server=/jsc.mgid.com/
 server=/klik4.me/
 server=/layarotaku.id/
 server=/moneyfree.co/
@@ -136,6 +137,7 @@ server=/nf.diamberproetid.com/
 server=/rts.gdn/
 server=/safelinkearn.com/
 server=/scripts.jixie.media/
+server=/servedby.mgid.com/
 server=/statics1.tceru134gsur.ru/
 server=/sv.sleeklyyallaer.com/
 server=/terbit21.gdn/
