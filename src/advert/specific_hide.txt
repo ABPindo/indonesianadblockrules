@@ -381,7 +381,7 @@ codingcertification.org##.ads-overlay-player
 bolanas.com,juara.net##.ads-paralax
 beritasiber.com##.ads-parallax
 periskop.id##.ads-parallax-wrapper
-bolanas.com,grid.id,juara.net,kontan.co.id##.ads-partner-wrap
+bolanas.com,grid.id,gridoto.com,juara.net,kontan.co.id##.ads-partner-wrap
 kompas.com##.ads-partner-wrap-pop
 tek.id##.ads-popup__inner
 cnnindonesia.com,detik.com,haibunda.com##.ads-scrollpage-container
@@ -1391,3 +1391,4 @@ tafsirweb.com###promo-overlay
 tafsirweb.com###popup-promo-banner
 tafsirweb.com###popup-promo-box
 detik.com##div[data-ads]
+gridoto.com###stickyFooterAdContainer
