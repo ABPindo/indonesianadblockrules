@@ -1394,3 +1394,4 @@ gendis.id##.td-a-ad:has(> [data-type="_mgwidget"])
 tafsirweb.com###promo-overlay
 tafsirweb.com###popup-promo-banner
 tafsirweb.com###popup-promo-box
+detik.com##div[data-ads]
