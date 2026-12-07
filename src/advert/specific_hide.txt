@@ -1025,7 +1025,7 @@ jpnn.com##.text-center.mtb-10
 hukumonline.com##.text-center.py-2:has(> [id^="bling-"])
 dataindonesia.id##.text-center:has( + div[style^='background-image: url("/img/logo-ads'])
 klikseru.*##.textwidget img[width="300"][height="250"]
-goaceh.id##.textwidget.custom-html-widget
+goaceh.id,ulasan.co##.textwidget.custom-html-widget
 okezone.com##.title-ads
 okezone.com##.title-ads-mega
 grid.id##.title__default
@@ -1392,3 +1392,4 @@ tafsirweb.com###popup-promo-banner
 tafsirweb.com###popup-promo-box
 detik.com##div[data-ads]
 gridoto.com###stickyFooterAdContainer
+tvrinews.com##img[alt="Iklan"]
