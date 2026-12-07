@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612071105
+! Version: 202612071141
 ! Title: ABPindo - No Adult
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia, tanpa filter adult.
-! Last modified: 07 Dec 2026 11:05 UTC
+! Last modified: 07 Dec 2026 11:41 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -1364,6 +1364,7 @@ tribunnews.com###skinads
 log.viva.co.id###skinframe-ad-left
 layanfilem.*,lk21official.*###skipAds
 harianjogja.com,solopos.com###solopos_float
+gridoto.com###stickyFooterAdContainer
 detik.com###sto_banner
 cinemaindo.com,film-ganool.com,isekaisubs.web.id,luciferdonghua.in,mangashiro.net,oploverz.*,realmscans.com###teaser1
 cinemaindo.com,film-ganool.com,ganool.nl,ganool.ph,isekaisubs.web.id,luciferdonghua.in,oploverz.*,realmscans.com###teaser2
@@ -1470,7 +1471,7 @@ codingcertification.org##.ads-overlay-player
 bolanas.com,juara.net##.ads-paralax
 beritasiber.com##.ads-parallax
 periskop.id##.ads-parallax-wrapper
-bolanas.com,grid.id,juara.net,kontan.co.id##.ads-partner-wrap
+bolanas.com,grid.id,gridoto.com,juara.net,kontan.co.id##.ads-partner-wrap
 kompas.com##.ads-partner-wrap-pop
 tek.id##.ads-popup__inner
 emitennews.com##.ads-right-bottom-trending
