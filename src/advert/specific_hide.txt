@@ -1404,3 +1404,7 @@ journalarta.com##.ja-ad-header-banner
 journalarta.com##.ja-ad-sticky-hbar
 journalarta.com##.ja-ad-sidebar-3
 journalarta.com##.ja-ad-infeed
+kuronime.sbs##aside[aria-label="Sponsor"]
+kuronime.sbs##div[role="dialog"][aria-label="Sponsor"]
+kuronime.sbs##a[rel~="sponsored"]
+kuronime.sbs##div[id^="teaser"]
