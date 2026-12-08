@@ -251,3 +251,7 @@ cableav.video##.play-banner
 cableav.video##a[href^="/go/ad/"]
 cableav.video##img[src*="/uploads/ads/"]
 cableav.video##.watch-player:has(> a.play-banner):style(min-height: 0 !important;)
+indoporntube.com##a[href^="https://funtret.id"]
+indoporntube.com##div[class*="min-h-[80px]"]:has(> a[href^="https://funtret.id"])
+indoporntube.com##[id^="container-"].justify-center:has(> script)
+indoporntube.com##a[href="/page/contact?type=place-ads"]
