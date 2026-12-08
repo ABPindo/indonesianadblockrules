@@ -185,3 +185,5 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 ||nomat.shop/img/banner-ad
 ||nomat.world^$popup
 ||nomat.top^$popup
+||doronime.id/images/promo/$image
+||doronime.id/images/vast/$image

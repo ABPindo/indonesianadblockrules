@@ -1404,3 +1404,7 @@ kuronime.sbs##aside[aria-label="Sponsor"]
 kuronime.sbs##div[role="dialog"][aria-label="Sponsor"]
 kuronime.sbs##a[rel~="sponsored"]
 kuronime.sbs##div[id^="teaser"]
+doroni.me,doronime.id##.Content__banner
+doroni.me,doronime.id##.Fixed
+doroni.me,doronime.id##a[target*="blank"] > picture
+doroni.me,doronime.id##a[target*="blank"]:has(> img)
