@@ -1397,3 +1397,10 @@ tafsirweb.com###popup-promo-box
 detik.com##div[data-ads]
 gridoto.com###stickyFooterAdContainer
 tvrinews.com##img[alt="Iklan"]
+journalarta.com##.ja-ad-in-content
+journalarta.com##.ja-ad-after-content
+journalarta.com##.ja-ad-article-sky
+journalarta.com##.ja-ad-header-banner
+journalarta.com##.ja-ad-sticky-hbar
+journalarta.com##.ja-ad-sidebar-3
+journalarta.com##.ja-ad-infeed
