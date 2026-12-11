@@ -1411,3 +1411,9 @@ doroni.me,doronime.id##.Content__banner
 doroni.me,doronime.id##.Fixed
 doroni.me,doronime.id##a[target*="blank"] > picture
 doroni.me,doronime.id##a[target*="blank"]:has(> img)
+jurnalfaktual.id##google_ads_iframe_test:style(display: block !important;)
+jurnalfaktual.id##.ad-wrap
+jurnalfaktual.id##.top-site-ad
+jurnalfaktual.id##.f-slideup
+jurnalfaktual.id##.widget-ad-script
+jurnalfaktual.id##.elementor-widget-foxiz-ad-script
