@@ -225,7 +225,7 @@ filmnikmat.bar###fadeinbox
 filmnikmat.bar##a[target*="blank"]:has(> img)
 pukihot.surf##a[target*="blank"]:has(img)
 semikeren.bar###fadeinbox
-semikeren.bar##a[target*="blank"]:has(> img)
+semikeren.*##a[target*="blank"]:has(> img)
 doujin.desu.xxx##a[target*="blank"]:has(> img)
 doujin.desu.xxx##a[target*="blank"]:has(> img):not(.btn-link)
 kingbokep.media###_0xAbModal
@@ -255,3 +255,4 @@ indoporntube.com##a[href^="https://funtret.id"]
 indoporntube.com##div[class*="min-h-[80px]"]:has(> a[href^="https://funtret.id"])
 indoporntube.com##[id^="container-"].justify-center:has(> script)
 indoporntube.com##a[href="/page/contact?type=place-ads"]
+semikeren.site###filmoncereklam
