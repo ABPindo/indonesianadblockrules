@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612111107
+! Version: 202612111130
 ! Title: ABPindo
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia.
-! Last modified: 11 Dec 2026 11:07 UTC
+! Last modified: 11 Dec 2026 11:30 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -2412,6 +2412,7 @@ mirrorkomik.info,mirrorkomik.net##div[style*="position: fixed"][style*="inset: 0
 cnnindonesia.com##div[style*="position: fixed"][style*="top: 0"]:has([id^="div-gpt-ad-"])
 mirrorkomik.info,mirrorkomik.net##div[style*="position: fixed"][style*="top: 50%"][style*="left: 50%"][style*="transform: translate(-50%, -50%)"]
 gigapurbalingga.cc##div[style*="text-align:center"]:has(> a[href*="archivehub"])
+www.detik.com##div[style*="width: 970px"][style*="height: 250px"]
 wolipop.detik.com##div[style*="width:300px"][style*="min-height:250px"]
 wowkeren.com##div[style*="width:300px;min-height:250px"]
 beritasatu.com##div[style="font-family: helvetica, arial;font-size: 10px;padding: 5px 0px;background-color:#f4f4f4;color:#333;text-align: center;"]
