@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612111130
+! Version: 202612111136
 ! Title: ABPindo
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia.
-! Last modified: 11 Dec 2026 11:30 UTC
+! Last modified: 11 Dec 2026 11:36 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -1984,6 +1984,7 @@ detik.com,haibunda.com##.mr:has(.mr2-scrollpage-container .mr2-scrollpage-banner
 nextren.grid.id##.mt20.top1
 bisnis.com##.mt50.container > .row > .col-right.col-3.sidebar
 inilah.com##.mui-style-1q8992d.MuiList-padding.MuiList-root > div.mui-style-0.MuiBox-root
+inilah.com##.mui-style-nl32si.MuiStack-root
 inilah.com##.mui-style-za8aav
 inibaru.id##.mx-auto.h-\[250px\].w-\[300px\].dark\:bg-ib-dark-800.bg-slate-100
 tempo.co##.mx-auto.lg\:w-\[728px\]
