@@ -147,3 +147,6 @@ kurakura21.net##body > div:has(a[href^="https://chpadblock.com"], img[src*="chp-
 fortuneidn.com,ggwp.id,idntimes.com,popbela.com,popmama.com##div:has(> div > a[href^="https://idn.app"] > div > h2)
 tabloidsenayan.com###sc-consent
 tabloidsenayan.com###ts-push-card
+! lendirmania.com - age gate (dclm disclaimer plugin)
+lendirmania.com###dclm_modal_screen
+lendirmania.com###dclm_modal_content
