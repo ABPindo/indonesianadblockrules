@@ -225,7 +225,7 @@ filmnikmat.bar###fadeinbox
 filmnikmat.bar##a[target*="blank"]:has(> img)
 pukihot.surf##a[target*="blank"]:has(img)
 semikeren.bar###fadeinbox
-semikeren.bar##a[target*="blank"]:has(> img)
+semikeren.*##a[target*="blank"]:has(> img)
 doujin.desu.xxx##a[target*="blank"]:has(> img)
 doujin.desu.xxx##a[target*="blank"]:has(> img):not(.btn-link)
 kingbokep.media###_0xAbModal
@@ -257,3 +257,4 @@ indoporntube.com##[id^="container-"].justify-center:has(> script)
 indoporntube.com##a[href="/page/contact?type=place-ads"]
 iceporn.com,iceporn.net##.drt-spot-box
 iceporn.com,iceporn.net##.drt-spot-bottom-box
+semikeren.site###filmoncereklam
