@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612130043
+! Version: 202612130044
 ! Title: ABPindo - No Adult
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia, tanpa filter adult.
-! Last modified: 13 Dec 2026 00:43 UTC
+! Last modified: 13 Dec 2026 00:44 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -151,6 +151,7 @@
 ||trackingclick.net^$third-party
 ||trafficfactory.biz^$popup,third-party
 ||vm.ydstinkle.com^$third-party
+||xg.maidismsnackle.com^$third-party
 ! *** abpindo:src/advert/general_block.txt ***
 -diskon-besar|$image
 -diskon-lebaran|$image
@@ -2322,7 +2323,7 @@ komikstation.com##a[href^="https://pakdeslotmaxwin.com/"]
 komikindo.co##a[href^="https://shope.ee/"]
 thebalitimes.com##a[href^="https://www.amazon.com/s"]
 otakudesu.pro##a[rel^="nofollow noopener"] > img[src$=".gif"]
-kuronime.sbs,reborn.layarwibu.com##a[rel~="sponsored"]
+kuronime.sbs,pusatfilm21info.com,reborn.layarwibu.com##a[rel~="sponsored"]
 mistar.id##a[rel~="sponsored"]:has(img[src*="advertisement"])
 republika.co.id##a[style="width: 100%; height: 100%; display: block; position: fixed; z-index: 1"]
 doroni.me,doronime.id##a[target*="blank"] > picture

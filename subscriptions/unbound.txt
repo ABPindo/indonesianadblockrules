@@ -1,7 +1,7 @@
-# Version: 202612130043
+# Version: 202612130044
 # Title: ABPindo (hosts)
 # Description: ABPindo hosts file — blocks ad domains for Indonesian and Malaysian sites.
-# Last modified: 13 Dec 2026 00:43 UTC
+# Last modified: 13 Dec 2026 00:44 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -149,3 +149,4 @@ local-zone: "tracker.lazada.co.id" always_nxdomain
 local-zone: "trackingclick.net" always_nxdomain
 local-zone: "trafficfactory.biz" always_nxdomain
 local-zone: "vm.ydstinkle.com" always_nxdomain
+local-zone: "xg.maidismsnackle.com" always_nxdomain
