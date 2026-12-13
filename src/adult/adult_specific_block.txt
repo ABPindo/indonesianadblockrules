@@ -2,7 +2,6 @@
 ||1a-1791.com/video/$media,redirect=noopmp4-1s,domain=anichin.*
 ||1a-1791.com/video/$media,rewrite=abp-resource:blank-mp4,domain=anichin.*
 ||blogger.googleusercontent.com/img/$image,domain=igodesu.tv
-||cdn.teknolur.eu.org^$image,domain=kingbokep.media
 ||ceritanakal.com/wp-content/uploads/2025/06/GIF-*.gif$image
 ||driverhugoverblown.com^
 ||earmuffpostnasalrisotto.com^
@@ -14,10 +13,9 @@
 ||juicyads.com^,domain=kurakura21.net
 ||kayatan.vip/api/crossfeed$xmlhttprequest
 ||kayatan.vip/crossfeed.js$script
-||m.teknolur.eu.org^$popup,domain=kingbokep.media
 ||nekopoi.care/wp-content/uploads/*.gif$image,~third-party
 ||pic.desu.xxx/content/banner/$image
-||play.simplepaste.site/embed$script,domain=kingbokep.media|simontok.vu
+||play.simplepaste.site/embed$script,domain=simontok.vu
 ||sebokep.vip/api/crossfeed$xmlhttprequest
 ||sebokep.vip/crossfeed.js$script
 ||whalpacceded.com^

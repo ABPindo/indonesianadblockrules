@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "@adguard/aglint": "^3.0.3",
-    "@adguard/dead-domains-linter": "latest"
+    "@adguard/dead-domains-linter": "^1.0.38"
   },
   "scripts": {
     "lint": "bash tools/lint.sh",
