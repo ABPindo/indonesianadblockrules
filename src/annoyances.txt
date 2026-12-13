@@ -1,4 +1,6 @@
 ! Title: ABPindo – Annoyances - Filter annoyances (elemen UI yang mengganggu seperti popup/overlay non iklan dan pemutar video otomatis)
+tvrinews.com##.overflow-hidden.shadow-2xl.rounded-lg.text-white.bg-\[\#0a1628\].w-80.z-50.right-4.bottom-4.fixed
+tvri.go.id##.p-5.shadow-black\/40.shadow-2xl.rounded-2xl.border-\[\#3091f4\]\/20.border.backdrop-blur-xl.bg-\[\#0a1f33\]\/95
 medcom.id##.right.floating-video
 inilah.com##.mui-style-1rmkmd1.MuiStack-root
 inilah.com##.mui-style-deyln5.MuiBox-root
@@ -23,6 +25,7 @@ bloombergtechnoz.com##.banner-fix-bottom
 brainacademy.id##.banner-product
 idxchannel.com##.berita--terkait-container
 cnnindonesia.com##.border-b.bg-white.h-\[45px\].p-2.flex
+cnnindonesia.com##.social-open-menu
 cnnindonesia.com##.bottom-\[50px\].left-0.z-\[90\].fixed.mb-4.text-white.px-4.py-3.bg-cnn_red
 detik.com##.breaking-detikpagi
 tvrinews.com##.breaking-news-popup
@@ -148,3 +151,6 @@ kurakura21.net##body > div:has(a[href^="https://chpadblock.com"], img[src*="chp-
 fortuneidn.com,ggwp.id,idntimes.com,popbela.com,popmama.com##div:has(> div > a[href^="https://idn.app"] > div > h2)
 tabloidsenayan.com###sc-consent
 tabloidsenayan.com###ts-push-card
+! lendirmania.com - age gate (dclm disclaimer plugin)
+lendirmania.com###dclm_modal_screen
+lendirmania.com###dclm_modal_content

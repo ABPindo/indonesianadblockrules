@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612111139
+! Version: 202612130009
 ! Title: ABPindo - Annoyances
 ! Description: Suplemen EasyList Annoyances — elemen UI lokal Indonesia/Malaysia yang mengganggu seperti popup/overlay non iklan atau pemutar video otomatis.
-! Last modified: 11 Dec 2026 11:39 UTC
+! Last modified: 13 Dec 2026 00:09 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -76,6 +76,7 @@ hukumonline.com##.my-2.d-flex.ps-ads-banner
 suara.com##.notification-banner
 timetoday.id##.open.jetpack-subscribe-modal
 idxchannel.com##.outer-social-media-box
+tvrinews.com##.overflow-hidden.shadow-2xl.rounded-lg.text-white.bg-\[\#0a1628\].w-80.z-50.right-4.bottom-4.fixed
 tvrinews.com##.p-2.row
 kumparan.com##.pb8.pt8.flex.bshhdS.sc-1u3us5z-1.cTlHVA.Viewweb__StyledView-sc-b0snvl-0
 inews.id##.pipLiveStream__content
@@ -88,6 +89,7 @@ republika.co.id##.share
 jakartaglobe.id,republika.co.id##.show.fade.modal
 jakartaglobe.id,republika.co.id##.show.fade.modal-backdrop
 insertlive.com##.smartbanner_new
+cnnindonesia.com##.social-open-menu
 metrotvnews.com##.socmed-share-container
 keepo.me##.sticky-share-content
 pinhome.id##.style_stickyBannerDesktop__GLF3I
@@ -161,3 +163,6 @@ tabloidsenayan.com###sc-consent
 tabloidsenayan.com###ts-push-card
 kurakura21.net##body > div:has(a[href^="https://chpadblock.com"], img[src*="chp-ads-block-detector"])
 fortuneidn.com,ggwp.id,idntimes.com,popbela.com,popmama.com##div:has(> div > a[href^="https://idn.app"] > div > h2)
+! lendirmania.com - age gate (dclm disclaimer plugin)
+lendirmania.com###dclm_modal_content
+lendirmania.com###dclm_modal_screen
