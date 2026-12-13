@@ -1,7 +1,7 @@
-# Version: 202612130044
+# Version: 202612131209
 # Title: ABPindo (hosts + adult)
 # Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-# Last modified: 13 Dec 2026 00:44 UTC
+# Last modified: 13 Dec 2026 12:09 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -35,7 +35,6 @@ address=/csf.uzone.id/0.0.0.0
 address=/digiads.co.id/0.0.0.0
 address=/etoads.net/0.0.0.0
 address=/forumiklan.com/0.0.0.0
-address=/groupiklan.com/0.0.0.0
 address=/gudangbanner.com/0.0.0.0
 address=/gummy-debt.com/0.0.0.0
 address=/halal.ad/0.0.0.0
@@ -52,7 +51,6 @@ address=/iklangratis.com/0.0.0.0
 address=/iklanhemat.com/0.0.0.0
 address=/iklanhoki.com/0.0.0.0
 address=/iklanoke.com/0.0.0.0
-address=/iklantelevisi.com/0.0.0.0
 address=/iklantext.com/0.0.0.0
 address=/iklanumum.com/0.0.0.0
 address=/istanaimpian1.com/0.0.0.0
@@ -85,7 +83,6 @@ address=/topklik.com/0.0.0.0
 address=/topsurfer.com/0.0.0.0
 address=/u-ad.info/0.0.0.0
 address=/u-on.eu/0.0.0.0
-address=/uadexchange.com/0.0.0.0
 address=/useads.com/0.0.0.0
 address=/webiklan.com/0.0.0.0
 address=/yesads.com/0.0.0.0
@@ -111,7 +108,6 @@ address=/newrevive.detik.com/0.0.0.0
 address=/prizefamily.com/0.0.0.0
 address=/push.cnnindonesia.com/0.0.0.0
 address=/realwap.net/0.0.0.0
-address=/rfesgftfefdesrfewsterwtfgewtfe.store/0.0.0.0
 address=/theme-sphere.com/0.0.0.0
 address=/villainoussession.com/0.0.0.0
 address=/vkwaeo.com/0.0.0.0
@@ -253,7 +249,6 @@ address=/homepokergames.com/0.0.0.0
 address=/hotpokerbonus.com/0.0.0.0
 address=/houseoftoto.com/0.0.0.0
 address=/hubapi.my.id/0.0.0.0
-address=/hungry-exit.com/0.0.0.0
 address=/infamous-maximum.com/0.0.0.0
 address=/infopojokbet.store/0.0.0.0
 address=/inipoker.com/0.0.0.0
@@ -265,7 +260,6 @@ address=/judibebas.com/0.0.0.0
 address=/judibola.com/0.0.0.0
 address=/judibolacasino.com/0.0.0.0
 address=/judionlinebet.com/0.0.0.0
-address=/judionlinepoker.com/0.0.0.0
 address=/juicyads.com/0.0.0.0
 address=/k7poker.com/0.0.0.0
 address=/kedaijudi.com/0.0.0.0

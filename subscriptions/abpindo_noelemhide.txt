@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612130044
+! Version: 202612131209
 ! Title: ABPindo - No Element Hiding
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia, tanpa element hiding. Termasuk filter adult.
-! Last modified: 13 Dec 2026 00:44 UTC
+! Last modified: 13 Dec 2026 12:09 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -37,7 +37,6 @@
 ||digiads.co.id^$third-party
 ||etoads.net^$third-party
 ||forumiklan.com^$third-party
-||groupiklan.com^$third-party
 ||gudangbanner.com^$third-party
 ||gummy-debt.com^$third-party
 ||halal.ad^$third-party
@@ -54,7 +53,6 @@
 ||iklanhemat.com^$third-party
 ||iklanhoki.com^$third-party
 ||iklanoke.com^$third-party
-||iklantelevisi.com^$third-party
 ||iklantext.com^$third-party
 ||iklanumum.com^$third-party
 ||istanaimpian1.com^$popup,third-party
@@ -87,7 +85,6 @@
 ||topsurfer.com^$third-party
 ||u-ad.info^$third-party
 ||u-on.eu^$popup,third-party
-||uadexchange.com^$third-party
 ||useads.com^$third-party
 ||webiklan.com^$third-party
 ||yesads.com^$third-party
@@ -113,7 +110,6 @@
 ||prizefamily.com^
 ||push.cnnindonesia.com^
 ||realwap.net^$third-party
-||rfesgftfefdesrfewsterwtfgewtfe.store^$popup
 ||theme-sphere.com^$image,third-party
 ||villainoussession.com^$popup
 ||vkwaeo.com^$third-party
@@ -413,8 +409,6 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 ||hotabis.com/wp-content/uploads/*.gif$image
 ||id.hao123.com/resource/id/banner/
 ||id.techinasia.com/OneSignalSDKWorker.js
-||idbioskop.com/wp-content/uploads/*/*/300-x-250.png
-||idbioskop.com/wp-content/uploads/*/*/ad-150x300-website.jpg
 ||idfl.*/assets/js/adst.js$script,~third-party
 ||idxxi.*/wp-content/uploads/*.gif$image
 ||iklans.jatimtimes.com/data/dbimg/
@@ -515,7 +509,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 ||ttgambar.xyz$popup
 ||tvkabel.net/prom/*.gif$image
 ||utusan.com.my/utusan/iklan/
-||wp.com/*.photobucket.com/*/Blogger%20Perempuan/banner-$domain=~bloggerperempuan.com
+||wp.com/*.photobucket.com/*/Blogger%20Perempuan/banner-
 ||wsmwidget.mediaprimalabs.com^$domain=bharian.com.my|hmetro.com.my
 ||xys*-jadwal.pages.dev/adblock.js
 ||yourjavascript.com/0653544211/lompatin.js
@@ -578,7 +572,7 @@ doujin.desu.xxx##+js(aeld, contextmenu)
 madouqu.com##+js(aopw, HTMLAnchorElement.prototype.target)
 info-menarik.net##+js(aopw, ai_front)
 crotpedia.net##+js(noeval-if, ads)
-bokepindo69.live,bokeptod.in,dodz.pro,kimcilonly.de,kingbokep.media,morencius.com,videyindo.space##+js(nowoif)
+bokepindo69.live,bokeptod.in,dodz.pro,kimcilonly.de,morencius.com,videyindo.space##+js(nowoif)
 pemersatufun.site##+js(rc, kamucurang|kamucurang-fader, div, stay)
 madouqu.com##+js(remove-attr, target, .pagination a, end stay)
 dodz.pro##+js(set-constant, bait_b3j4hu231, true)
@@ -3041,7 +3035,6 @@ totojitu.gif|$image
 ||kiumaster.$image,third-party
 ||kiumaster.$popup
 ||klik66.$image,third-party
-||klik66.co^$popup
 ||klikbet.$image,third-party
 ||klikkiu.$image,third-party
 ||klikqq.$image,third-party
@@ -4185,7 +4178,6 @@ totojitu.gif|$image
 ||cableav.video/static/js/global-popunder.js
 ||cableav.video/static/js/popunder.js
 ||cableav.video/uploads/ads/
-||cdn.teknolur.eu.org^$image,domain=kingbokep.media
 ||ceritanakal.com/wp-content/uploads/2025/06/GIF-*.gif$image
 ||colyoneabassin.com^
 ||desu.xxx/content/banner/
@@ -4203,10 +4195,9 @@ totojitu.gif|$image
 ||komikdoujin.com^
 ||linksaya.com/storage/*/iklan_
 ||lockerimage.com^*/banner-$third-party
-||m.teknolur.eu.org^$popup,domain=kingbokep.media
 ||nekopoi.care/wp-content/uploads/*.gif$image,~third-party
 ||pic.desu.xxx/content/banner/$image
-||play.simplepaste.site/embed$script,domain=kingbokep.media|simontok.vu
+||play.simplepaste.site/embed$script,domain=simontok.vu
 ||rou.video/js/clickadu.js
 ||rou.video/js/hilltop.js
 ||sebokep.vip/api/crossfeed$xmlhttprequest
@@ -4321,7 +4312,6 @@ totojitu.gif|$image
 ||hotpokerbonus.com^$third-party
 ||houseoftoto.com^$third-party
 ||hubapi.my.id^$third-party
-||hungry-exit.com^
 ||infamous-maximum.com^$third-party
 ||infopojokbet.store^$third-party
 ||inipoker.com^$third-party
@@ -4333,7 +4323,6 @@ totojitu.gif|$image
 ||judibola.com^$third-party
 ||judibolacasino.com^$third-party
 ||judionlinebet.com^$third-party
-||judionlinepoker.com^$third-party
 ||juicyads.com^$third-party
 ||k7poker.com^$third-party
 ||kedaijudi.com^$third-party

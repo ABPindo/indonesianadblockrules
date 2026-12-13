@@ -1,7 +1,7 @@
-# Version: 202612130044
+# Version: 202612131209
 # Title: ABPindo (hosts)
 # Description: ABPindo hosts file — blocks ad domains for Indonesian and Malaysian sites.
-# Last modified: 13 Dec 2026 00:44 UTC
+# Last modified: 13 Dec 2026 12:09 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -35,7 +35,6 @@ local-zone: "csf.uzone.id" always_nxdomain
 local-zone: "digiads.co.id" always_nxdomain
 local-zone: "etoads.net" always_nxdomain
 local-zone: "forumiklan.com" always_nxdomain
-local-zone: "groupiklan.com" always_nxdomain
 local-zone: "gudangbanner.com" always_nxdomain
 local-zone: "gummy-debt.com" always_nxdomain
 local-zone: "halal.ad" always_nxdomain
@@ -52,7 +51,6 @@ local-zone: "iklangratis.com" always_nxdomain
 local-zone: "iklanhemat.com" always_nxdomain
 local-zone: "iklanhoki.com" always_nxdomain
 local-zone: "iklanoke.com" always_nxdomain
-local-zone: "iklantelevisi.com" always_nxdomain
 local-zone: "iklantext.com" always_nxdomain
 local-zone: "iklanumum.com" always_nxdomain
 local-zone: "istanaimpian1.com" always_nxdomain
@@ -85,7 +83,6 @@ local-zone: "topklik.com" always_nxdomain
 local-zone: "topsurfer.com" always_nxdomain
 local-zone: "u-ad.info" always_nxdomain
 local-zone: "u-on.eu" always_nxdomain
-local-zone: "uadexchange.com" always_nxdomain
 local-zone: "useads.com" always_nxdomain
 local-zone: "webiklan.com" always_nxdomain
 local-zone: "yesads.com" always_nxdomain
@@ -111,7 +108,6 @@ local-zone: "newrevive.detik.com" always_nxdomain
 local-zone: "prizefamily.com" always_nxdomain
 local-zone: "push.cnnindonesia.com" always_nxdomain
 local-zone: "realwap.net" always_nxdomain
-local-zone: "rfesgftfefdesrfewsterwtfgewtfe.store" always_nxdomain
 local-zone: "theme-sphere.com" always_nxdomain
 local-zone: "villainoussession.com" always_nxdomain
 local-zone: "vkwaeo.com" always_nxdomain

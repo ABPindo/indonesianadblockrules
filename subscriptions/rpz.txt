@@ -1,7 +1,7 @@
-# Version: 202612130044
+# Version: 202612131209
 # Title: ABPindo (hosts)
 # Description: ABPindo hosts file — blocks ad domains for Indonesian and Malaysian sites.
-# Last modified: 13 Dec 2026 00:44 UTC
+# Last modified: 13 Dec 2026 12:09 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -35,7 +35,6 @@ csf.uzone.id CNAME .
 digiads.co.id CNAME .
 etoads.net CNAME .
 forumiklan.com CNAME .
-groupiklan.com CNAME .
 gudangbanner.com CNAME .
 gummy-debt.com CNAME .
 halal.ad CNAME .
@@ -52,7 +51,6 @@ iklangratis.com CNAME .
 iklanhemat.com CNAME .
 iklanhoki.com CNAME .
 iklanoke.com CNAME .
-iklantelevisi.com CNAME .
 iklantext.com CNAME .
 iklanumum.com CNAME .
 istanaimpian1.com CNAME .
@@ -85,7 +83,6 @@ topklik.com CNAME .
 topsurfer.com CNAME .
 u-ad.info CNAME .
 u-on.eu CNAME .
-uadexchange.com CNAME .
 useads.com CNAME .
 webiklan.com CNAME .
 yesads.com CNAME .
@@ -111,7 +108,6 @@ newrevive.detik.com CNAME .
 prizefamily.com CNAME .
 push.cnnindonesia.com CNAME .
 realwap.net CNAME .
-rfesgftfefdesrfewsterwtfgewtfe.store CNAME .
 theme-sphere.com CNAME .
 villainoussession.com CNAME .
 vkwaeo.com CNAME .
