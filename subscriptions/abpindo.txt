@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612130011
+! Version: 202612130038
 ! Title: ABPindo
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia.
-! Last modified: 13 Dec 2026 00:11 UTC
+! Last modified: 13 Dec 2026 00:38 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -9966,12 +9966,14 @@ totojitu.gif|$image
 ||1a-1791.com/video/$media,redirect=noopmp4-1s,domain=anichin.*
 ||1a-1791.com/video/$media,rewrite=abp-resource:blank-mp4,domain=anichin.*
 ||blogger.googleusercontent.com/img/$image,domain=igodesu.tv
+||bmadss.com^
 ||cableav.video/go/ad/
 ||cableav.video/static/js/global-popunder.js
 ||cableav.video/static/js/popunder.js
 ||cableav.video/uploads/ads/
 ||cdn.teknolur.eu.org^$image,domain=kingbokep.media
 ||ceritanakal.com/wp-content/uploads/2025/06/GIF-*.gif$image
+||colyoneabassin.com^
 ||desu.xxx/content/banner/
 ||driverhugoverblown.com^
 ||earmuffpostnasalrisotto.com^
@@ -9984,6 +9986,7 @@ totojitu.gif|$image
 ||juicyads.com^,domain=kurakura21.net
 ||kayatan.vip/api/crossfeed$xmlhttprequest
 ||kayatan.vip/crossfeed.js$script
+||komikdoujin.com^
 ||linksaya.com/storage/*/iklan_
 ||lockerimage.com^*/banner-$third-party
 ||m.teknolur.eu.org^$popup,domain=kingbokep.media
@@ -10029,6 +10032,7 @@ hencop.com,heppinn.id,indodb21.com,nontonhentai.net###floatcenter
 artisbokep.site###floating-banner-inner
 artisbokep.*,republikbokep.*,xbokepin.*###floating-banner-wrap
 asupan.tokyo,bokepking.*,kingbokep.*,simontok.vu###floating-bottom
+bacakomik.pics###floating-bottom-banner
 asupan.tokyo,bokepking.*,kingbokep.*,simontok.vu###floating-top
 matapria.cam###floating-top-banner
 kayatan.vip###floatingBanner
@@ -10038,6 +10042,7 @@ terviral.cam###lin-floating-ad
 rumahparaperjaka.*###modal
 sukasex.net,sukasex.tv###muvi-tg-popup
 pemersatu.top,pemersatudotfun.com,pemersatufun.*###myDiv
+bacakomik.pics###native-teaser-grid
 minioppai.org###overplay
 iyottube.co,iyottube.com###playerOverlay
 javbabe.net,nekopoi.*###popup
@@ -10088,7 +10093,9 @@ bokepvir.*##.banner-place-footer
 bokepvir.*##.banner-place-top
 18subindo.com##.banner-rotate-wrap
 artisbokep.*##.banner-slide
+bacakomik.pics##.bonus-btn
 dicrotin.fun##.bulletinwp-bulletin-item
+bacakomik.pics##.chapter-banner
 simontokx.tv##.close-text
 kayatan.vip,sebokep.vip##.crossfeed-card
 nekopoi.care##.custom-html-widget > div[style*="position: fixed"]
@@ -10131,6 +10138,7 @@ areakomik.com##.lin-header-ad-container
 areakomik.com##.lin-native-item.lin-ad-link
 cableav.video##.live-ad-link
 drbokep.*##.loaded.ads-50
+bacakomik.pics##.mid-home-banner
 vivamaxstream.com##.movie-top-ads
 nekopoi.care##.nk-ad-left
 nekopoi.care##.nk-ad-mobile
@@ -10159,6 +10167,7 @@ indo18plus.com##.promo-videos
 video.pemersatu.org##.pvs-ad
 xbokepin.*##.rbdb-overlay
 18subindo.com##.request-warning-bubble
+bacakomik.pics##.series-mid-banner
 sebokep.com,sebokep.vip##.sg-popup-builder-content
 shirodoujin.com##.shirotheme-ad-modal
 nomat.site##.show.popup
