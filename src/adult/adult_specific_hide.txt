@@ -52,12 +52,12 @@ artisbokep.site###top-floating-banner-inner
 sange.link##.Dvr-B
 sange.link##.DvrCn
 artisbokep.*##.ab-top-video-banners
-bosku21.help,sangetods.net##.active.adde_modal-overlay
+bosku21.help,lendirmania.com,sangetods.net##.active.adde_modal-overlay
 pemersatu.top##.ad
 asiasizzle.com,csnbiru.blog,flickerlust.com,indoxxihot.com,markasfilmhot.com##.ad-banner
 csnbiru.blog##.ad-click-area
 pemersatufun.com##.ad-native-card
-bosku21.help,sangetods.net##.adde_modal_detector-show.adde_modal_detector
+bosku21.help,lendirmania.com,sangetods.net##.adde_modal_detector-show.adde_modal_detector
 komikindo.*##.ads a[href]
 komikindo.*##.ads iframe
 videocrot.*##.ads-720
@@ -95,10 +95,10 @@ bokepinaja.com##.happy-footer-mobile
 becekku.com,bokepinaja.com,dewaporn.*,lendirqu.*,video.pejuanglendir.site##.happy-header
 dewaporn.*##.happy-header > [href] > .loading
 becekku.com,bokepinaja.com,video.pejuanglendir.site##.happy-header-mobile
-kampungbokep.*##.happy-player-beside
-dicrotin.fun##.happy-section
+kampungbokep.*,lendirmania.com##.happy-player-beside
+dicrotin.fun,lendirmania.com##.happy-section
 bokepinaja.com,dewaporn.*,video.pejuanglendir.site##.happy-sidebar
-bokepinaja.com,video.pejuanglendir.site##.happy-under-player
+bokepinaja.com,lendirmania.com,video.pejuanglendir.site##.happy-under-player
 bokepinaja.com,pojokan18.*,video.pejuanglendir.site##.happy-under-player-mobile
 viexx.com##.info-banner
 semprot.com##.jual_tetek
@@ -146,8 +146,8 @@ csnbiru.blog##.skip-ad-btn
 lendirpedia.*,pascol.*##.teaser3
 komikdewasa.*##.teaser4
 artisbokep.*##.top-banner
-dicrotin.fun##.video-block-happy
-dicrotin.fun##.video-block-happy-absolute
+dicrotin.fun,lendirmania.com##.video-block-happy
+dicrotin.fun,lendirmania.com##.video-block-happy-absolute
 realthaisluts.com##.video-list-ads
 videocrot.*##.video-page-banner-slot
 csnbiru.blog##.video-wrapper iframe:style(display: block !important;)
@@ -255,3 +255,5 @@ indoporntube.com##a[href^="https://funtret.id"]
 indoporntube.com##div[class*="min-h-[80px]"]:has(> a[href^="https://funtret.id"])
 indoporntube.com##[id^="container-"].justify-center:has(> script)
 indoporntube.com##a[href="/page/contact?type=place-ads"]
+iceporn.com,iceporn.net##.drt-spot-box
+iceporn.com,iceporn.net##.drt-spot-bottom-box
