@@ -10,7 +10,11 @@ Halaman ini menjelaskan struktur folder `src/` di repositori ABPindo dan fungsi 
 indonesianadblockrules/
 ├── src/                    # File sumber filter (diedit manual)
 │   ├── advert/             # Filter iklan utama
-│   └── adult/              # Filter konten dewasa & judi
+│   ├── adult/              # Filter konten dewasa & judi
+│   ├── annoyances.txt      # Filter annoyance non-iklan (popup, autoplay)
+│   ├── advert_extended.txt # Filter iklan eksperimental/residu
+│   ├── adult_extended.txt  # Filter dewasa eksperimental/residu
+│   └── domain-wildcards.txt# Provenance rule wildcard `domain.*`
 ├── subscriptions/          # File filter hasil build (jangan diedit langsung)
 ├── tools/                  # Script build dan utilitas
 │   └── build.sh            # Script untuk generate subscriptions/ dari src/
@@ -34,7 +38,9 @@ Filter iklan utama, digunakan di semua variasi ABPindo.
 | `specific_block.txt` | Blokir spesifik per domain termasuk ekstensi file yang tepat | `domainiklan.id/banner.jpg` |
 | `specific_hide.txt` | Element hiding spesifik per domain dengan class yang tepat | `situs.com##.banner-iklan` |
 | `ublock.txt` | Filter sintaks khusus uBlock Origin (scriptlet, extended syntax) | `situs.com##+js(set-constant, adblock, false)` |
+| `adblockplus.txt` | Filter sintaks khusus Adblock Plus (rewrite resource) | `\|\|server.com/hls/*$media,rewrite=abp-resource:blank-mp4` |
 | `allowlist.txt` | Memperbaiki false positive agar fitur/elemen situs tetap berfungsi normal | `@@ikonlegitim.jpg` |
+| `dead_advert.txt` | Antrian domain advert yang sudah mati/parked (hasil dead-domain linter) | `iklantelevisi.com` |
 
 ---
 
@@ -51,6 +57,7 @@ Filter konten dewasa, judi, dan sejenisnya. Hanya masuk ke variasi `abpindo.txt`
 | `adult_specific_hide.txt` | Element hiding spesifik untuk konten dewasa/judi di situs tertentu |
 | `adult_allowlist.txt` | Memperbaiki false positive pada filter konten dewasa |
 | `adult_prank.txt` | Filter konten mengejutkan atau tidak pantas di luar kategori dewasa |
+| `dead_adult.txt` | Antrian domain adult yang sudah mati/parked (hasil dead-domain linter) |
 
 ---
 
@@ -75,7 +82,7 @@ File `*.template` di root repositori mendefinisikan **komposisi** setiap variasi
 | `abpindo_hosts.template` | `subscriptions/abpindo_hosts.txt` | Filter domain adservers + thirdparty (intermediate, untuk dikonversi ke DNS) |
 | `abpindo_hosts_adult.template` | `subscriptions/abpindo_hosts_adult.txt` | Sama + adult thirdparty |
 
-Variasi DNS lainnya (hosts, domain, aghome, dnsmasq, rpz, unbound) di-generate dari file `subscriptions/abpindo_hosts.txt` menggunakan `tools/dns_converter.py`, bukan dari template. Lihat tahapan build di `tools/build.sh`.
+Variasi DNS lainnya (hosts, domain, aghome, dnsmasq, rpz, unbound) di-generate oleh `tools/dns_converter.py`, bukan dari template. Varian non-adult dikonversi dari `subscriptions/abpindo_hosts.txt`, varian `_adult` dari `subscriptions/abpindo_hosts_adult.txt`. Lihat tahapan build di `tools/build.sh`.
 
 ---
 
