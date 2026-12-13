@@ -1,7 +1,7 @@
-# Version: 202612130038
+# Version: 202612130043
 # Title: ABPindo (hosts + adult)
 # Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-# Last modified: 13 Dec 2026 00:38 UTC
+# Last modified: 13 Dec 2026 00:43 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -121,6 +121,8 @@ local-zone: "archivehub.com.ng" always_nxdomain
 local-zone: "atgroup-link.id" always_nxdomain
 local-zone: "bergurukecina.fun" always_nxdomain
 local-zone: "c-stat.eu" always_nxdomain
+local-zone: "cdn.warna-cloudinary.org" always_nxdomain
+local-zone: "cdn.warnamedia.club" always_nxdomain
 local-zone: "cdnfgo.xyz" always_nxdomain
 local-zone: "code.global.giraff.io" always_nxdomain
 local-zone: "embed.dugout.com" always_nxdomain
