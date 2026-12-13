@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612130009
+! Version: 202612130011
 ! Title: ABPindo - Annoyances
 ! Description: Suplemen EasyList Annoyances — elemen UI lokal Indonesia/Malaysia yang mengganggu seperti popup/overlay non iklan atau pemutar video otomatis.
-! Last modified: 13 Dec 2026 00:09 UTC
+! Last modified: 13 Dec 2026 00:11 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -78,12 +78,14 @@ timetoday.id##.open.jetpack-subscribe-modal
 idxchannel.com##.outer-social-media-box
 tvrinews.com##.overflow-hidden.shadow-2xl.rounded-lg.text-white.bg-\[\#0a1628\].w-80.z-50.right-4.bottom-4.fixed
 tvrinews.com##.p-2.row
+tvri.go.id##.p-5.shadow-black\/40.shadow-2xl.rounded-2xl.border-\[\#3091f4\]\/20.border.backdrop-blur-xl.bg-\[\#0a1f33\]\/95
 kumparan.com##.pb8.pt8.flex.bshhdS.sc-1u3us5z-1.cTlHVA.Viewweb__StyledView-sc-b0snvl-0
 inews.id##.pipLiveStream__content
 theasianparent.com##.placeholder.top-app-download-banner
 sahijab.com##.popup-subscribe
 hukumonline.com##.product-header
 narasi.tv##.read-next
+medcom.id##.right.floating-video
 xl.co.id##.sc-concent
 republika.co.id##.share
 jakartaglobe.id,republika.co.id##.show.fade.modal
