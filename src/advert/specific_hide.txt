@@ -368,6 +368,7 @@ dailysocial.id##.ads-article-sidebar
 kompas.com##.ads-big
 alinea.id,femaledaily.com##.ads-billboard
 okezone.com##.ads-bottom-fixed
+okezone.com##body > * { margin-top: 0px !important; }
 briliobeauty.net,harianjogja.com,techno.id##.ads-container
 cantika.com##.ads-content-2
 samehadaku.*##.ads-float-bottom
