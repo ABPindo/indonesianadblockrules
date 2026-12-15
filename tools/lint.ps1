@@ -10,8 +10,10 @@ $Src = Join-Path $RepoRoot "src"
 
 Write-Host "==> Running AGLint on source files..."
 
-# Find all .txt files in src/ and run AGLint
-Get-ChildItem -Path $Src -Filter "*.txt" -Recurse -File | ForEach-Object {
+# Find all .txt files in src/ and run AGLint (skip redundancy scratch dir)
+Get-ChildItem -Path $Src -Filter "*.txt" -Recurse -File |
+    Where-Object { $_.FullName -notmatch '[\\/]redundancy[\\/]' } |
+    ForEach-Object {
     npx aglint $_.FullName
 }
 

@@ -10,9 +10,9 @@ SRC="$REPO_ROOT/src"
 
 echo "==> Running AGLint on source files..."
 
-# Run AGLint on all .txt files (except redundant.txt) for faster, aggregated output.
+# Run AGLint on all .txt files (except redundancy scratch dir) for faster, aggregated output.
 shopt -s globstar
-mapfile -t files < <(find "$SRC" -name '*.txt' ! -name '*redundant*' ! -name '.aglintignore' | sort)
+mapfile -t files < <(find "$SRC" -name '*.txt' ! -path '*/redundancy/*' ! -name '.aglintignore' | sort)
 
 # On MSYS/Git Bash, convert POSIX paths to Windows paths for native Windows binaries.
 if command -v cygpath &>/dev/null; then

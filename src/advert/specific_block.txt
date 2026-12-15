@@ -65,8 +65,6 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 ||hotabis.com/wp-content/uploads/*.gif$image
 ||id.hao123.com/resource/id/banner/
 ||id.techinasia.com/OneSignalSDKWorker.js
-||idbioskop.com/wp-content/uploads/*/*/300-x-250.png
-||idbioskop.com/wp-content/uploads/*/*/ad-150x300-website.jpg
 ||idfl.*/assets/js/adst.js$script,~third-party
 ||idxxi.*/wp-content/uploads/*.gif$image
 ||img.gm21.download/$image
@@ -162,7 +160,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 ||ds3.aws-ec2.com/static/ads/$image
 ||berbagi.app/assets/devtools-detector.$third-party
 ||supabase.co^*/sidebar-banners/$third-party,image
-||wp.com/*.photobucket.com/*/Blogger%20Perempuan/banner-$domain=~bloggerperempuan.com
+||wp.com/*.photobucket.com/*/Blogger%20Perempuan/banner-
 ||iuxmarket.com/api/v2/affiliate/$image,domain=~iux.com|~iuxmarket.com
 ||awscdnstatic.detik.net.id/live/_assets/cnbc/banner/
 ||bloggerhub.id/wp-content/uploads/$third-party

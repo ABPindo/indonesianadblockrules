@@ -40,7 +40,9 @@ indonesianadblockrules/
 │   │   ├── specific_block.txt    # Site-specific network blocks
 │   │   ├── specific_hide.txt     # Site-specific cosmetic + extended CSS
 │   │   ├── ublock.txt            # uBO-only scriptlet injections (##+js)
-│   │   └── allowlist.txt         # Exception rules (@@, #@#)
+│   │   ├── adblockplus.txt       # ABP-only rewrite rules (rewrite=abp-resource:)
+│   │   ├── allowlist.txt         # Exception rules (@@, #@#)
+│   │   └── dead_advert.txt       # Dead/parked advert-domain queue (linter output)
 │   ├── adult/                    # Adult/gambling domain blocks
 │   │   ├── adult_general_block.txt
 │   │   ├── adult_general_hide.txt
@@ -48,10 +50,12 @@ indonesianadblockrules/
 │   │   ├── adult_specific_hide.txt
 │   │   ├── adult_thirdparty.txt
 │   │   ├── adult_allowlist.txt
-│   │   └── adult_prank.txt
+│   │   ├── adult_prank.txt
+│   │   └── dead_adult.txt        # Dead/parked adult-domain queue (linter output)
 │   ├── annoyances.txt            # Non-ad UI annoyances (popups, autoplays)
 │   ├── advert_extended.txt       # Experimental/legacy ad rules
-│   └── adult_extended.txt        # Experimental/legacy adult rules
+│   ├── adult_extended.txt        # Experimental/legacy adult rules
+│   └── domain-wildcards.txt      # Provenance record for domain.* wildcard rules
 │
 ├── *.template                    # flrender templates (define subscription variants)
 │   ├── abpindo.template          # Full list (ads + adult)
@@ -59,8 +63,8 @@ indonesianadblockrules/
 │   ├── abpindo_noelemhide.template # Network blocks only
 │   ├── abpindo_annoyances.template # Annoyances only
 │   ├── abpindo_extended.template # Experimental rules
-│   ├── abpindo_hosts.template    # Hosts format (domain blocks)
-│   └── abpindo_hosts_adult.template # Hosts + adult
+│   ├── abpindo_hosts.template    # Hosts format (intermediate, converted to DNS)
+│   └── abpindo_hosts_adult.template # Hosts + adult (intermediate, converted to DNS)
 │
 ├── subscriptions/                # Build output (generated, committed by CI)
 │   ├── abpindo.txt               # 7 ABP-format subscriptions
@@ -129,7 +133,7 @@ The pipeline turns source filters into distribution formats:
 │ 4. DNS FORMAT CONVERSION (dns_converter.py)                     │
 │    • Parses ABP hosts files (abpindo_hosts*.txt)                │
 │    • Extracts domains from ||domain^$third-party patterns       │
-│    • Converts to 8 DNS formats:                                 │
+│    • Converts to 7 DNS formats:                                │
 │      - hosts (0.0.0.0 domain.com)                               │
 │      - plain (domain.com)                                       │
 │      - aghome (||domain^)                                       │
@@ -184,7 +188,7 @@ Runs on PRs to master and on pushes to master that touch `src/`. It validates fi
 1. Checkout code
 2. Setup tools (Python 3.x, Node 22.x, AGLint)
 3. Run `bash tools/lint.sh` (AGLint on all src/**/*.txt)
-4. Run `python tools/find_duplicates.py --strict` (exit 1 if duplicates found)
+4. Run `python tools/find_duplicates.py --strict` (exit 1 if duplicates found; note: domain-less cosmetic rules `##…` are skipped by design — only `site.com##…` rules are checked)
 5. Generate report summary
 
 It fails on AGLint errors or duplicates found, and passes when all checks are green.
@@ -255,7 +259,7 @@ The tradeoff is repo size (21 subscriptions × history), but it stays under 100M
 
 ### Why multiple DNS formats?
 
-Eight DNS blocker formats (hosts, plain, dnsmasq, RPZ, etc.) are generated from a single source, because users run Pi-Hole, AdGuard Home, unbound, and other blockers that each expect a different syntax. `dns_converter.py` generates all of them automatically, and `src/advert/adservers.txt` remains the single source of truth, so every DNS format stays in sync.
+Seven DNS blocker formats (hosts, plain, aghome, dnsmasq, RPZ, unbound — each in standard + adult variants) are generated from a single source, because users run Pi-Hole, AdGuard Home, unbound, and other blockers that each expect a different syntax. `dns_converter.py` generates all of them automatically, and `src/advert/adservers.txt` remains the single source of truth, so every DNS format stays in sync.
 
 ---
 
@@ -372,7 +376,7 @@ Guidelines:
 ### Build time
 
 The build takes ~30-60 seconds in CI:
-- AGLint: ~5s (18 files, 10k rules)
+- AGLint: ~5s (22 files, 10k rules)
 - flrender: ~10s (7 ABP variants)
 - dns_converter.py: ~15s (14 DNS variants)
 - Commit + push: ~10s
@@ -387,7 +391,7 @@ The build takes ~30-60 seconds in CI:
 
 A PR fails validation but the rules look correct.
 
-1. Check `.aglintrc.yaml` syntax setting (should be `AdblockPlus`)
+1. Check `.aglintrc.yaml` syntax setting (should be `Common` with per-file engine overrides)
 2. Verify rule is valid ABP or uBO syntax (not AdGuard-specific)
 3. Check for hidden characters (BOM, CRLF on Windows)
 4. Run locally: `npm run lint` for full output

@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612130009
+! Version: 202612151247
 ! Title: ABPindo - No Adult
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia, tanpa filter adult.
-! Last modified: 13 Dec 2026 00:09 UTC
+! Last modified: 15 Dec 2026 12:47 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -37,7 +37,6 @@
 ||digiads.co.id^$third-party
 ||etoads.net^$third-party
 ||forumiklan.com^$third-party
-||groupiklan.com^$third-party
 ||gudangbanner.com^$third-party
 ||gummy-debt.com^$third-party
 ||halal.ad^$third-party
@@ -54,7 +53,6 @@
 ||iklanhemat.com^$third-party
 ||iklanhoki.com^$third-party
 ||iklanoke.com^$third-party
-||iklantelevisi.com^$third-party
 ||iklantext.com^$third-party
 ||iklanumum.com^$third-party
 ||istanaimpian1.com^$popup,third-party
@@ -87,7 +85,6 @@
 ||topsurfer.com^$third-party
 ||u-ad.info^$third-party
 ||u-on.eu^$popup,third-party
-||uadexchange.com^$third-party
 ||useads.com^$third-party
 ||webiklan.com^$third-party
 ||yesads.com^$third-party
@@ -113,7 +110,6 @@
 ||prizefamily.com^
 ||push.cnnindonesia.com^
 ||realwap.net^$third-party
-||rfesgftfefdesrfewsterwtfgewtfe.store^$popup
 ||theme-sphere.com^$image,third-party
 ||villainoussession.com^$popup
 ||vkwaeo.com^$third-party
@@ -123,6 +119,8 @@
 ||atgroup-link.id^$third-party
 ||bergurukecina.fun^$third-party
 ||c-stat.eu^$third-party
+||cdn.warna-cloudinary.org^$third-party
+||cdn.warnamedia.club^$third-party
 ||cdnfgo.xyz^$third-party
 ||code.global.giraff.io^$third-party
 ||embed.dugout.com^$third-party
@@ -149,6 +147,7 @@
 ||trackingclick.net^$third-party
 ||trafficfactory.biz^$popup,third-party
 ||vm.ydstinkle.com^$third-party
+||xg.maidismsnackle.com^$third-party
 ! *** abpindo:src/advert/general_block.txt ***
 -diskon-besar|$image
 -diskon-lebaran|$image
@@ -410,8 +409,6 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 ||hotabis.com/wp-content/uploads/*.gif$image
 ||id.hao123.com/resource/id/banner/
 ||id.techinasia.com/OneSignalSDKWorker.js
-||idbioskop.com/wp-content/uploads/*/*/300-x-250.png
-||idbioskop.com/wp-content/uploads/*/*/ad-150x300-website.jpg
 ||idfl.*/assets/js/adst.js$script,~third-party
 ||idxxi.*/wp-content/uploads/*.gif$image
 ||iklans.jatimtimes.com/data/dbimg/
@@ -512,7 +509,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 ||ttgambar.xyz$popup
 ||tvkabel.net/prom/*.gif$image
 ||utusan.com.my/utusan/iklan/
-||wp.com/*.photobucket.com/*/Blogger%20Perempuan/banner-$domain=~bloggerperempuan.com
+||wp.com/*.photobucket.com/*/Blogger%20Perempuan/banner-
 ||wsmwidget.mediaprimalabs.com^$domain=bharian.com.my|hmetro.com.my
 ||xys*-jadwal.pages.dev/adblock.js
 ||yourjavascript.com/0653544211/lompatin.js
@@ -574,8 +571,9 @@ videyindo.space##+js(aeld, click, popMagic)
 doujin.desu.xxx##+js(aeld, contextmenu)
 madouqu.com##+js(aopw, HTMLAnchorElement.prototype.target)
 info-menarik.net##+js(aopw, ai_front)
+mamsflix.my.id##+js(aost, document.createElement, /runBreak|runAd/)
 crotpedia.net##+js(noeval-if, ads)
-bokepindo69.live,bokeptod.in,dodz.pro,kimcilonly.de,kingbokep.media,videyindo.space##+js(nowoif)
+bokepindo69.live,bokeptod.in,dodz.pro,kimcilonly.de,morencius.com,videyindo.space##+js(nowoif)
 pemersatufun.site##+js(rc, kamucurang|kamucurang-fader, div, stay)
 madouqu.com##+js(remove-attr, target, .pagination a, end stay)
 dodz.pro##+js(set-constant, bait_b3j4hu231, true)
@@ -1105,6 +1103,9 @@ kuramanime.*###aboveListBannerSection
 kuramanime.*###abovePlayerBannerSection
 motorplus-online.com###ad-below-photo-container
 motorplus-online.com###ad-genie-container
+vivamaxstream.com###ad-slot-13
+vivamaxstream.com###ad-slot-3
+vivamaxstream.com###ad-slot-5
 koran-jakarta.com###ad-slot-article
 layanfilem.*,lk21official.*###adContainer
 layanfilem.*###adHomeTop
@@ -1153,6 +1154,7 @@ hdtvku.com###bannerkategoriheader
 ekonomi.inilah.com,teknologi.inilah.com###bannerkiri
 tribunnews.com###bannerku
 tribunnews.com###bannerkubawah
+layarwarna21.se###bannerplayer-wrap
 kotakgame.com###bannertheme_left
 kotakgame.com###bannertheme_right
 olx.co.id###baxter-ads-details-bottom
@@ -1184,6 +1186,7 @@ samehadaku.*###box_item_ads_popup
 wartakota.tribunnews.com###boxleft > .mb20
 tribunnews.com###boxright [style="width:300px; height:250px;"]
 benfile.com,blifnews.com,mangacanblog.com,movieku.*,semuaberita.com###btm_banner
+sukasex.tv###cgb7-popup
 mangacanblog.com###close
 dewiku.com,guideku.com,himedik.com,hitekno.com,mobimoto.com###close-ads-bottom
 downloadfilmbaru.*###close-ads-stack
@@ -1226,6 +1229,7 @@ idfl.me,teknoup.com###fancybox-wrap
 teknoup.com###fancybox_ajax
 layarkaca21.*###fbanner
 layarkaca21.*###fbbanner
+semikeren.site###filmoncereklam
 kontan.co.id###fixslowshow
 bahasteknologi.com###fkdl[href]
 bioskopkeren.*###float-b-1
@@ -1245,7 +1249,6 @@ blogspot.com###floating_banner_bottom2
 bioskop78.com###floating_banner_bottoms
 bioskop90.com###floating_banner_left
 bioskop90.com###floating_banner_right
-streambola.group###floating_banner_top
 baladfilm.*,northridgeautospa.com,spucweb.com###floating_banner_top1
 bioskop78.com,nonton33.com###floating_banner_tops
 indosport.com###flyingcarpet-ad
@@ -1314,6 +1317,7 @@ ladiestory.id###modalBanner
 ketik.co.id###modalPopup
 moenime.com###moemodals
 indotelko.com###more_stories
+sukasex.tv###muvi-tg-popup
 fastdrama.co###myModal
 emitennews.com###myPopup
 hdtvku.com###mybannerpopup
@@ -1329,7 +1333,7 @@ detik.com###otp_banner
 grid.id###outbrain-container
 kricom.id###overlay
 lihat.co.id###overlay[style="display: block;"]
-anichin.*,animekhor.org,animekompi.*,animexin.top,cosmicscans.*,kuronime.*,oploverz.best,otakudesu.*,samehadaku.*###overplay
+anichin.*,animekhor.org,animekompi.*,animexin.top,cosmicscans.*,kuronime.*,otakudesu.*,samehadaku.*###overplay
 inews.id###parallax-ad
 haibunda.com###parallaxdetail
 suara.com###pariwara_dua
@@ -1344,8 +1348,6 @@ bioskopkeren.*,dunia21official.*,terbit21.*###popup-banner
 tafsirweb.com###popup-promo-banner
 tafsirweb.com###popup-promo-box
 anoboy.*###popup_box
-streambola.group###popupklan
-streambola.group###popupklanfooter
 tirto.id###premium
 pikiran-rakyat.com###prmn__megabillboard
 tafsirweb.com###promo-after
@@ -1368,8 +1370,8 @@ layanfilem.*,lk21official.*###skipAds
 harianjogja.com,solopos.com###solopos_float
 gridoto.com###stickyFooterAdContainer
 detik.com###sto_banner
-cinemaindo.com,film-ganool.com,isekaisubs.web.id,luciferdonghua.in,mangashiro.net,oploverz.*,realmscans.com###teaser1
-cinemaindo.com,film-ganool.com,ganool.nl,ganool.ph,isekaisubs.web.id,luciferdonghua.in,oploverz.*,realmscans.com###teaser2
+cinemaindo.com,isekaisubs.web.id,luciferdonghua.in,mangashiro.net,oploverz.*,realmscans.com###teaser1
+cinemaindo.com,ganool.nl,ganool.ph,isekaisubs.web.id,luciferdonghua.in,oploverz.*,realmscans.com###teaser2
 animasu.cc,animexin.xyz,ganool.nl,ganool.ph,kiryuu.org,komikcast.*,lmanime.com,luciferdonghua.in,mangaindo.me,mangakita.id,mirrorkomik.info,oploverz.*,realmscans.com###teaser3
 animekompi.sbs###teaser3[style="width: 100%;text-align: center;display: scroll;position:fixed;bottom: 0;margin: 0 auto;z-index: 103; "]
 kiryuu01.com,kiryuu02.*,manhwaindo.one###teaserbottom
@@ -1396,7 +1398,6 @@ indotelko.com###vertical_top_kanal
 layanfilem.*,lk21official.*###videoAd
 animeindo.net###videoad1
 moenime.com###w-node-b77
-videye.pro###welcome-message
 komikpoi.com###wp-iklan-overlay
 bioskop78.com###wrap > center
 gooto.com###zone_3
@@ -1439,7 +1440,7 @@ file.rocks##.add
 bolatimes.com,guideku.com,hitekno.com,matamata.com,suara.com##.adds-top.add
 serialmovieislami.com##.adore-adver
 mediahiburan.my##.adplaceholder-mrec
-akurat.co,arahpandang.com,aspirasiku.id,ayobandung.com,ayobogor.com,ayojakarta.com,bandunginsider.com,cosmicscans.*,dapurpacu.com,download-lagu-mp3.com,duniafilm21.com,embed.dramanices.com,filmapik.*,gridoto.com,harianjogja.com,hops.id,industry.co.id,inidata.id,jatimnetwork.com,jawapos.com,jmnews.id,juara.net,k-vid.net,katadata.co.id,kilat.com,kompas.com,koran-jakarta.com,masagipedia.com,metrotvnews.com,muslimterkini.id,okezone.com,otakuindo.net,pikiran-rakyat.com,rejogja.co.id,republika.co.id,samehadaku.*,sapos.co.id,smallencode.com,tempo.co,terasjakarta.id,thesmartlocal.my,timenews.co.id,unews.id,www.melintas.id,zonajakarta.com##.ads
+akurat.co,arahpandang.com,aspirasiku.id,ayobandung.com,ayobogor.com,ayojakarta.com,bandunginsider.com,cosmicscans.*,dapurpacu.com,download-lagu-mp3.com,embed.dramanices.com,filmapik.*,gridoto.com,harianjogja.com,hops.id,industry.co.id,inidata.id,jatimnetwork.com,jawapos.com,jmnews.id,juara.net,k-vid.net,katadata.co.id,kilat.com,kompas.com,koran-jakarta.com,masagipedia.com,metrotvnews.com,muslimterkini.id,okezone.com,otakuindo.net,pikiran-rakyat.com,rejogja.co.id,republika.co.id,samehadaku.*,sapos.co.id,smallencode.com,tempo.co,terasjakarta.id,thesmartlocal.my,timenews.co.id,unews.id,www.melintas.id,zonajakarta.com##.ads
 arahpandang.com##.ads--stick-parent
 arahpandang.com##.ads--stick-parent-250px
 kilat.com,zonajakarta.com##.ads--stick-parent-400px
@@ -1610,7 +1611,6 @@ kompas.com##.bannerR3A
 indonesiasatu.kompas.com##.bannerTop1
 kompas.com##.bannerTopOut
 sonora.id##.banner__giant
-streambola.group##.banner__item
 sonora.id##.banner__left
 sonora.id##.banner__right
 sonora.id##.banner__top
@@ -1670,7 +1670,6 @@ kazefuri.net##.blox
 mirrorkomik.info,narasininja.net##.blox.kln
 narasininja.net##.blox.mlb
 bacamanga.io##.bm-ad
-cosmogirl.co.id##.bnr
 beritasatu.com##.body-content.b1-article > .mt-3
 tvrinews.com##.border-gray-100.border-b.bg-white.py-2.justify-center.flex
 kabarbursa.com##.bottom-0.fixed
@@ -1864,8 +1863,8 @@ inibaru.id##.ib_ads_square
 inibaru.id##.ib_ads_sticky
 juragan.film##.idmuvi-afterplayer
 sobatmov.xyz##.idmuvi-banner-aftercontent
-sobatmov.xyz##.idmuvi-floatbanner
-sobatmov.xyz##.idmuvi-topbanner-aftermenu
+layarwarna21.se,sobatmov.xyz##.idmuvi-floatbanner
+layarwarna21.se,sobatmov.xyz##.idmuvi-topbanner-aftermenu
 juragan.film##.idmuvi-topplayer
 gosulut.id##.idt-rellax-bannerwrap
 gosulut.id##.idt-textinsidepost
@@ -1874,7 +1873,6 @@ blog.arizman.com##.iklan-kiri-postingan
 suki48.web.id##.iklanSUKI
 cantika.com##.ikln
 animeindo.video##.in_up_ad-area
-streambola.group##.inline-banner
 cantika.com##.inner-ads-content-1
 ulasan.co##.inner-floatleft
 ulasan.co##.inner-floatright
@@ -1928,8 +1926,8 @@ kompas.com##.kgnw-modal-ads
 kompas.com##.kgnw-modal-adswrap
 kontan.co.id##.kiri-det-desk
 manhwaindo.my##.klan
-apk.miuiku.com,lewat.club##.klikdisini
-ainzscans.net,alqanime.*,anichin.*,animekompi.*,awsubs.*,cosmic345.co,cosmicscans.*,ikiru.one,ikiru.world,isekaisubs.web.id,kazefuri.*,kiryuu01.com,kiryuu02.*,komikcast.*,komikcast01.*,komikcast02.*,komikcast03.*,komikindo.*,komikindo1.*,komikindo3.*,komikindo4.*,komikremaja.club,komikstation.co,komiktap.info,komiku.*,kuronime.*,mangakita.id,mirrorkomik.info,movieku.*,nimeindo.*,oploverz.*,samehadaku.*##.kln
+apk.miuiku.com##.klikdisini
+ainzscans.net,alqanime.*,anichin.*,animekompi.*,awsubs.*,cosmic345.co,cosmicscans.*,ikiru.one,ikiru.world,isekaisubs.web.id,kazefuri.*,kiryuu01.com,kiryuu02.*,komikcast.*,komikcast01.*,komikcast02.*,komikcast03.*,komikindo.*,komikindo1.*,komikindo3.*,komikindo4.*,komikstation.co,komiktap.info,komiku.*,kuronime.*,mangakita.id,mirrorkomik.info,movieku.*,nimeindo.*,oploverz.*,samehadaku.*##.kln
 mangakita.me,soulscans.my.id##.kln.blox
 faktabali.com##.ktzsingle-bannerright
 kontan.co.id##.kus
@@ -1948,7 +1946,6 @@ mirrorkomik.info,mirrorkomik.net##.lihatsini
 animasu.cc##.lmd-iklan
 haibunda.com##.m-r1:has([id^="div-gpt-ad"])
 haibunda.com##.m-r2:has([id^="div-gpt-ad"])
-idbioskop.com##.mag-adver-part
 industry.co.id##.main-content > div.idt-textinsidepost
 infosawit.com##.majalahpro-core-topbanner
 manadobaswara.com##.manado-widget
@@ -1979,6 +1976,7 @@ cosmic345.co##.mlb
 file.rocks##.mobi.content-left
 file.rocks##.mobi.content-right
 marketeers.com##.modal-login-container
+vivamaxstream.com##.movie-top-ads
 hariankota.com##.mp-in-article-ad
 cnbcindonesia.com,cnnindonesia.com,detik.com##.mr1:has([id^="div-gpt-ad"])
 cnbcindonesia.com,cnnindonesia.com,detik.com##.mr2:has([id^="div-gpt-ad"])
@@ -2077,7 +2075,6 @@ beautyjournal.id##.r-1mi0q7o.r-sax9pr.r-14lw9ot.css-175oi2r
 beautyjournal.id##.r-1ut4w64.r-14lw9ot.css-175oi2r
 otomania.com##.r-ads
 metrotvnews.com##.rails_left, .rails_right, .footer_sticky
-film-ganool.com##.random
 zonasi.id##.ray-floating-ads-container
 okezone.com##.rc-ad-300x250
 gridoto.com##.read__left
@@ -2266,7 +2263,6 @@ anoboy.*,baladfilm.*,mangakita.id,manganime.in##[href^="https://bit.ly/"]
 01ntn.cc##[href^="https://goratu.site"]
 movieku.*##[href^="https://heylink.cam/"]
 dailypost.id##[href^="https://lynk.id/dailypost.id"]
-lewat.club##[href^="https://manjur.id/search.php"]
 kuramanime.*##[href^="https://s.id/"]
 samehadaku.*##[href^="https://t.ly/"]
 dailypost.id##[href^="https://wa.me"]
@@ -2293,7 +2289,6 @@ iberita.com##[style="float:right; margin:7px 0 10px 10px;"] > small
 katadata.co.id##[style="height:0; min-height:180px;"]
 jawapos.com##[style^="height"][style$="align-items: center;"]
 insertlive.com##[style^="padding-top:16px;margin-bottom:24px;"]
-videye.pro##[style^="position: fixed;"]
 yasir252.com##a#download-link[rel]
 idxx1.*##a.bnner
 semarangkota.com##a.thirstylink
@@ -2307,19 +2302,20 @@ westmanga.info##a[href="https://klik.fun/Kp7S5"]
 mypt3.com##a[href][target="_blank"] > img
 timesindonesia.co.id##a[href^="//ads-track.times.co.id"]
 bagas31.com##a[href^="http://anizan.slask.pl/go.php"]
-01nonton.com,bioskop45.com,drakorindo.tv,idbioskop.com,indomv.net,nekopoi.care,nonton33.net,nonton789.com,nontonsub.com,zonabola.id##a[href^="http://bit.ly/"]
+01nonton.com,bioskop45.com,drakorindo.tv,indomv.net,nekopoi.care,nonton33.net,nonton789.com,nontonsub.com,zonabola.id##a[href^="http://bit.ly/"]
 kazefuri.web.id##a[href^="http://cocobet."]
 nontoncinema.org##a[href^="http://referral."]
 hotabis.com##a[href^="http://www.pembesar-vimax-herbal.com/"]
 animeindo.co,eka.web.id,filmbioskop21.com,kazefuri.web.id,mangaku.in,mangashiro.net,nontonbioskop21.org,nontonsub.com##a[href^="https://bit.ly/"]
 komikstation.com##a[href^="https://campaign.akseskdslot.net/"]
 komikstation.com##a[href^="https://cutt.ly/KyUBwroK"]
-awsubs.id,bioskop45.com,drakorindo.tv,idbioskop.com,nonton33.net##a[href^="https://goo.gl/"]
+awsubs.id,bioskop45.com,drakorindo.tv,nonton33.net##a[href^="https://goo.gl/"]
 komikstation.com##a[href^="https://pakdeslotmaxwin.com/"]
+slurr.my.id##a[href^="https://scratchy-trick.com/"]
 komikindo.co##a[href^="https://shope.ee/"]
 thebalitimes.com##a[href^="https://www.amazon.com/s"]
 otakudesu.pro##a[rel^="nofollow noopener"] > img[src$=".gif"]
-kuronime.sbs,reborn.layarwibu.com##a[rel~="sponsored"]
+kuronime.sbs,pusatfilm21info.com,reborn.layarwibu.com##a[rel~="sponsored"]
 mistar.id##a[rel~="sponsored"]:has(img[src*="advertisement"])
 republika.co.id##a[style="width: 100%; height: 100%; display: block; position: fixed; z-index: 1"]
 doroni.me,doronime.id##a[target*="blank"] > picture
@@ -2327,9 +2323,11 @@ doroni.me,doronime.id,gudangmovies21.chat,juragan.film,kawanfilm21.co,shinigami.
 tempo.co##article .w-\[300px\].overflow-hidden
 tempo.co##article .w-full.h-\[250px\].max-w-\[470px\].relative
 kuronime.sbs##aside[aria-label="Sponsor"]
+okezone.com##body > * { margin-top: 0px !important; }
 investor.id##body > .w-100.d-flex
 playcdn.de,videonode.de##body > a[target="_blank"]
 detik.com##body > div[id^="div-gpt-ad-"]
+detik.com##body { padding-top: 0px !important; }
 detik.com##body.hasBillboard:style(padding-top:0 !important;)
 intip24news.com##body.sticky-header:style(padding: unset!important;)
 tempo.co##body:remove-class(pad-apps)

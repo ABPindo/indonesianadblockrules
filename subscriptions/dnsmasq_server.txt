@@ -1,7 +1,7 @@
-# Version: 202612130009
+# Version: 202612151247
 # Title: ABPindo (hosts)
 # Description: ABPindo hosts file — blocks ad domains for Indonesian and Malaysian sites.
-# Last modified: 13 Dec 2026 00:09 UTC
+# Last modified: 15 Dec 2026 12:47 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -35,7 +35,6 @@ server=/csf.uzone.id/
 server=/digiads.co.id/
 server=/etoads.net/
 server=/forumiklan.com/
-server=/groupiklan.com/
 server=/gudangbanner.com/
 server=/gummy-debt.com/
 server=/halal.ad/
@@ -52,7 +51,6 @@ server=/iklangratis.com/
 server=/iklanhemat.com/
 server=/iklanhoki.com/
 server=/iklanoke.com/
-server=/iklantelevisi.com/
 server=/iklantext.com/
 server=/iklanumum.com/
 server=/istanaimpian1.com/
@@ -85,7 +83,6 @@ server=/topklik.com/
 server=/topsurfer.com/
 server=/u-ad.info/
 server=/u-on.eu/
-server=/uadexchange.com/
 server=/useads.com/
 server=/webiklan.com/
 server=/yesads.com/
@@ -111,7 +108,6 @@ server=/newrevive.detik.com/
 server=/prizefamily.com/
 server=/push.cnnindonesia.com/
 server=/realwap.net/
-server=/rfesgftfefdesrfewsterwtfgewtfe.store/
 server=/theme-sphere.com/
 server=/villainoussession.com/
 server=/vkwaeo.com/
@@ -121,6 +117,8 @@ server=/archivehub.com.ng/
 server=/atgroup-link.id/
 server=/bergurukecina.fun/
 server=/c-stat.eu/
+server=/cdn.warna-cloudinary.org/
+server=/cdn.warnamedia.club/
 server=/cdnfgo.xyz/
 server=/code.global.giraff.io/
 server=/embed.dugout.com/
@@ -147,3 +145,4 @@ server=/tracker.lazada.co.id/
 server=/trackingclick.net/
 server=/trafficfactory.biz/
 server=/vm.ydstinkle.com/
+server=/xg.maidismsnackle.com/

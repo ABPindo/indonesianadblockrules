@@ -1,14 +1,11 @@
 wisatabkpindo.*###Floating-footer-banner
 igo-bokep.bond###GLOBAL-ADS-CLOSE
-igo-bokep.*,igo-bokep.bond,igobokep.*###GLOBAL-ADS-FLOAT
-igo-bokep.*,igo-bokep.bond,igobokep.*###GLOBAL-ADS-OVERLAY
+igo-bokep.*,igobokep.*###GLOBAL-ADS-FLOAT
+igo-bokep.*,igobokep.*###GLOBAL-ADS-OVERLAY
 nekopoi.*###HTML1
 nekopoi.*###HTML9
 krucil.com###KD_adpB
 i-jav.space###ab-wall:style(display: none !important;)
-vivamaxstream.com###ad-slot-13
-vivamaxstream.com###ad-slot-3
-vivamaxstream.com###ad-slot-5
 cctvbokep.bet,dutasex.*,inibokep.bet,perawanbokep.*###ads
 pemersatufun.com###advertisement
 bintangmawar.net###bmpop_adpB
@@ -41,7 +38,6 @@ asiasizzle.com,flickerlust.com,indoxxihot.com,markasfilmhot.com,zonaplus.space##
 mlyuk.pro###popupBanner
 artisbokep.*,republikbokep.*,xbokepin.*###popupBannerOverlay
 kelasmalam.net###promo-after-lapor
-igo-bokep.*###rebahin-banner
 46.166.167.16,semprot.com,semprotku.com###semprotpokemon_3
 46.166.167.16,semprot.com,semprotku.com###semprotpokemon_4
 bokepvir.*###sticky-banner
@@ -117,8 +113,6 @@ areakomik.com##.lin-ad-img
 areakomik.com##.lin-header-ad-container
 areakomik.com##.lin-native-item.lin-ad-link
 drbokep.*##.loaded.ads-50
-vivamaxstream.com##.movie-top-ads
-javdesu.tv##.overflow-hidden.w-full.aspect-\[728\/90\].relative
 doujin.desu.xxx##.partner-slot-frame
 hentaisubindo.net##.pf-ad
 hentaisubindo.net##.pf-adblock-wall:style(display: none !important;)
@@ -175,7 +169,6 @@ doujindesu.tv##a[href][target="_blank"] > img
 semprot.com,semprotku.com##a[href^="http://bit.ly/"]
 nokephub.com##a[href^="https://genec77.space/"]
 anoboy.*,manhwadesu.im,manhwadesu.org##a[href^="https://klik.gg/"]
-slurr.my.id##a[href^="https://scratchy-trick.com/"]
 18subindo.com##a[href^="https://tinyurl.com/"]
 kebokepanku.com##a[id="tracking-url"][target="_blank"]
 animekompi.*,artisbokep.*,komikdewasa.art,nekopoi.*,republikbokep.*,sebokep.vip,simontokx.tv,xbokepin.*##a[target*="blank"]:has(> img)
@@ -200,8 +193,6 @@ tantecentil.fans##div[style*="z-index: 999999"]
 pemersatufun.com##html.gate-open,body.gate-open:style(overflow: auto !important;overscroll-behavior: auto !important;pointer-events: auto !important;)
 indobokepin.com##iframe[src*="dooods.pro/ads_banner"]
 semprot.com##img[data-ad]
-kingbokep.media##img[src*=".gif"]:not(div[class*="video"] > img)
-kingbokep.media##img[src*=".webp"]:not(div[class*="video"] > img)
 becekku.com##img[src*="blogger.googleusercontent.com"][src$=".gif"]
 doujin.desu.xxx,igo.desu.xxx##img[src*="pic.desu.xxx/content/banner/"]
 igo.desu.xxx##main div.my-2:has(a[target="_blank"][rel*="nofollow"])
@@ -209,7 +200,6 @@ igo.desu.xxx##overplay
 semprot.com##semprotnenenmontok_f
 indoporntube.com##svg.lucide-shield-alert
 igo.desu.xxx##uads_300x250
-kingbokep.media##video[src*=".webm"]:not(div[class*="video"] > img)
 cableav.video##.global-top-banner
 cableav.video##.player-banner-stack
 rou.video##div[id^="ts_ad_native"]
@@ -221,15 +211,10 @@ komikmu.top##.kln
 komikmu.top###u6b1ogsk
 artisbokep.online##a[target*="blank"]:has(> img)
 bokepbox.co##a[target*="blank"]:has(img)
-filmnikmat.bar###fadeinbox
-filmnikmat.bar##a[target*="blank"]:has(> img)
 pukihot.surf##a[target*="blank"]:has(img)
-semikeren.bar###fadeinbox
 semikeren.*##a[target*="blank"]:has(> img)
 doujin.desu.xxx##a[target*="blank"]:has(> img)
 doujin.desu.xxx##a[target*="blank"]:has(> img):not(.btn-link)
-kingbokep.media###_0xAbModal
-kingbokep.media##div[style="position: fixed; top: 0px; left: 0px; width: 100%; height: 100%; z-index: 999999; opacity: 0; cursor: pointer; background: transparent; pointer-events: auto;"]
 nekopoi.care##.nk-ad-left
 nekopoi.care##.nk-ad-mobile
 nekopoi.care##.nk-ad-mobile-bottom
@@ -245,8 +230,6 @@ pemersatufun.site##.global-ads-bottom
 pemersatufun.site##.age-gate
 pemersatufun.site##html.gate-open,body.gate-open:style(overflow: auto !important;overscroll-behavior: auto !important;pointer-events: auto !important;)
 pemersatufun.site##.player-ad-gate
-sukasex.net,sukasex.tv###cgb7-popup
-sukasex.net,sukasex.tv###muvi-tg-popup
 cableav.video##.play-banner
 cableav.video##a[href^="/go/ad/"]
 cableav.video##img[src*="/uploads/ads/"]
@@ -257,10 +240,11 @@ indoporntube.com##[id^="container-"].justify-center:has(> script)
 indoporntube.com##a[href="/page/contact?type=place-ads"]
 iceporn.com,iceporn.net##.drt-spot-box
 iceporn.com,iceporn.net##.drt-spot-bottom-box
-semikeren.site###filmoncereklam
 bacakomik.pics###floating-bottom-banner
 bacakomik.pics##.mid-home-banner
 bacakomik.pics##.series-mid-banner
 bacakomik.pics##.chapter-banner
 bacakomik.pics###native-teaser-grid
 bacakomik.pics##.bonus-btn
+sukasex.net###cgb7-popup
+sukasex.net###muvi-tg-popup

@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612130009
+! Version: 202612151247
 ! Title: ABPindo (hosts + adult)
 ! Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-! Last modified: 13 Dec 2026 00:09 UTC
+! Last modified: 15 Dec 2026 12:47 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -36,7 +36,6 @@
 ||digiads.co.id^$third-party
 ||etoads.net^$third-party
 ||forumiklan.com^$third-party
-||groupiklan.com^$third-party
 ||gudangbanner.com^$third-party
 ||gummy-debt.com^$third-party
 ||halal.ad^$third-party
@@ -53,7 +52,6 @@
 ||iklanhemat.com^$third-party
 ||iklanhoki.com^$third-party
 ||iklanoke.com^$third-party
-||iklantelevisi.com^$third-party
 ||iklantext.com^$third-party
 ||iklanumum.com^$third-party
 ||istanaimpian1.com^$popup,third-party
@@ -86,7 +84,6 @@
 ||topsurfer.com^$third-party
 ||u-ad.info^$third-party
 ||u-on.eu^$popup,third-party
-||uadexchange.com^$third-party
 ||useads.com^$third-party
 ||webiklan.com^$third-party
 ||yesads.com^$third-party
@@ -112,7 +109,6 @@
 ||prizefamily.com^
 ||push.cnnindonesia.com^
 ||realwap.net^$third-party
-||rfesgftfefdesrfewsterwtfgewtfe.store^$popup
 ||theme-sphere.com^$image,third-party
 ||villainoussession.com^$popup
 ||vkwaeo.com^$third-party
@@ -122,6 +118,8 @@
 ||atgroup-link.id^$third-party
 ||bergurukecina.fun^$third-party
 ||c-stat.eu^$third-party
+||cdn.warna-cloudinary.org^$third-party
+||cdn.warnamedia.club^$third-party
 ||cdnfgo.xyz^$third-party
 ||code.global.giraff.io^$third-party
 ||embed.dugout.com^$third-party
@@ -148,6 +146,7 @@
 ||trackingclick.net^$third-party
 ||trafficfactory.biz^$popup,third-party
 ||vm.ydstinkle.com^$third-party
+||xg.maidismsnackle.com^$third-party
 ! *** abpindo:src/adult/adult_thirdparty.txt ***
 ||32redpoker.com^$third-party
 ||4vbbb.com^$third-party
@@ -255,7 +254,6 @@
 ||hotpokerbonus.com^$third-party
 ||houseoftoto.com^$third-party
 ||hubapi.my.id^$third-party
-||hungry-exit.com^
 ||infamous-maximum.com^$third-party
 ||infopojokbet.store^$third-party
 ||inipoker.com^$third-party
@@ -267,7 +265,6 @@
 ||judibola.com^$third-party
 ||judibolacasino.com^$third-party
 ||judionlinebet.com^$third-party
-||judionlinepoker.com^$third-party
 ||juicyads.com^$third-party
 ||k7poker.com^$third-party
 ||kedaijudi.com^$third-party

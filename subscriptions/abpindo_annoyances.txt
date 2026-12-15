@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612130009
+! Version: 202612151247
 ! Title: ABPindo - Annoyances
 ! Description: Suplemen EasyList Annoyances — elemen UI lokal Indonesia/Malaysia yang mengganggu seperti popup/overlay non iklan atau pemutar video otomatis.
-! Last modified: 13 Dec 2026 00:09 UTC
+! Last modified: 15 Dec 2026 12:47 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -58,6 +58,7 @@ liputan6.com##.gateway__mobile-app
 inews.id##.getawayApp
 tokopedia.com##.h0omPnp2Vr0upyxAZbs4jw\=\=
 gelora.co##.ignielInsertAfter
+kompasiana.com##.infoTooltip__backdrop--visible.infoTooltip__backdrop
 tribunnews.com##.is-floating.tvp-stage
 suara.com##.item--baca-juga-inner
 kompas.com,kompas.tv,sonora.id##.kgnw-middle-ready.kgnw-middle
@@ -78,12 +79,14 @@ timetoday.id##.open.jetpack-subscribe-modal
 idxchannel.com##.outer-social-media-box
 tvrinews.com##.overflow-hidden.shadow-2xl.rounded-lg.text-white.bg-\[\#0a1628\].w-80.z-50.right-4.bottom-4.fixed
 tvrinews.com##.p-2.row
+tvri.go.id##.p-5.shadow-black\/40.shadow-2xl.rounded-2xl.border-\[\#3091f4\]\/20.border.backdrop-blur-xl.bg-\[\#0a1f33\]\/95
 kumparan.com##.pb8.pt8.flex.bshhdS.sc-1u3us5z-1.cTlHVA.Viewweb__StyledView-sc-b0snvl-0
 inews.id##.pipLiveStream__content
 theasianparent.com##.placeholder.top-app-download-banner
 sahijab.com##.popup-subscribe
 hukumonline.com##.product-header
 narasi.tv##.read-next
+medcom.id##.right.floating-video
 xl.co.id##.sc-concent
 republika.co.id##.share
 jakartaglobe.id,republika.co.id##.show.fade.modal
@@ -91,14 +94,17 @@ jakartaglobe.id,republika.co.id##.show.fade.modal-backdrop
 insertlive.com##.smartbanner_new
 cnnindonesia.com##.social-open-menu
 metrotvnews.com##.socmed-share-container
+okezone.com##.sticky-backtop
 keepo.me##.sticky-share-content
 pinhome.id##.style_stickyBannerDesktop__GLF3I
 suara.com##.tap-banner
 tribunnews.com##.tapp-banner
+okezone.com##.to-top
 quran.nu.or.id##.w-full.relative
 inews.id##.widgetNewsTV__news24Jam
 timetoday.id##body:style(overflow: auto !important;)
 kumparan.com##button[data-qa-id="close"]
+detik.com##detik-stream
 bloombergtechnoz.com##div:nth-of-type(5)
 kumparan.com##div[class*="ModalContent"]
 kumparan.com##div[class*="ModalOverlay"]

@@ -1,7 +1,7 @@
-# Version: 202612130009
+# Version: 202612151247
 # Title: ABPindo (hosts + adult)
 # Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-# Last modified: 13 Dec 2026 00:09 UTC
+# Last modified: 15 Dec 2026 12:47 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -35,7 +35,6 @@ csf.uzone.id CNAME .
 digiads.co.id CNAME .
 etoads.net CNAME .
 forumiklan.com CNAME .
-groupiklan.com CNAME .
 gudangbanner.com CNAME .
 gummy-debt.com CNAME .
 halal.ad CNAME .
@@ -52,7 +51,6 @@ iklangratis.com CNAME .
 iklanhemat.com CNAME .
 iklanhoki.com CNAME .
 iklanoke.com CNAME .
-iklantelevisi.com CNAME .
 iklantext.com CNAME .
 iklanumum.com CNAME .
 istanaimpian1.com CNAME .
@@ -85,7 +83,6 @@ topklik.com CNAME .
 topsurfer.com CNAME .
 u-ad.info CNAME .
 u-on.eu CNAME .
-uadexchange.com CNAME .
 useads.com CNAME .
 webiklan.com CNAME .
 yesads.com CNAME .
@@ -111,7 +108,6 @@ newrevive.detik.com CNAME .
 prizefamily.com CNAME .
 push.cnnindonesia.com CNAME .
 realwap.net CNAME .
-rfesgftfefdesrfewsterwtfgewtfe.store CNAME .
 theme-sphere.com CNAME .
 villainoussession.com CNAME .
 vkwaeo.com CNAME .
@@ -121,6 +117,8 @@ archivehub.com.ng CNAME .
 atgroup-link.id CNAME .
 bergurukecina.fun CNAME .
 c-stat.eu CNAME .
+cdn.warna-cloudinary.org CNAME .
+cdn.warnamedia.club CNAME .
 cdnfgo.xyz CNAME .
 code.global.giraff.io CNAME .
 embed.dugout.com CNAME .
@@ -147,6 +145,7 @@ tracker.lazada.co.id CNAME .
 trackingclick.net CNAME .
 trafficfactory.biz CNAME .
 vm.ydstinkle.com CNAME .
+xg.maidismsnackle.com CNAME .
 # *** abpindo:src/adult/adult_thirdparty.txt ***
 32redpoker.com CNAME .
 4vbbb.com CNAME .
@@ -250,7 +249,6 @@ homepokergames.com CNAME .
 hotpokerbonus.com CNAME .
 houseoftoto.com CNAME .
 hubapi.my.id CNAME .
-hungry-exit.com CNAME .
 infamous-maximum.com CNAME .
 infopojokbet.store CNAME .
 inipoker.com CNAME .
@@ -262,7 +260,6 @@ judibebas.com CNAME .
 judibola.com CNAME .
 judibolacasino.com CNAME .
 judionlinebet.com CNAME .
-judionlinepoker.com CNAME .
 juicyads.com CNAME .
 k7poker.com CNAME .
 kedaijudi.com CNAME .
