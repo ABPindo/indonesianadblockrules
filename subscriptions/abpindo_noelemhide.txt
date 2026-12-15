@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612131209
+! Version: 202612151224
 ! Title: ABPindo - No Element Hiding
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia, tanpa element hiding. Termasuk filter adult.
-! Last modified: 13 Dec 2026 12:09 UTC
+! Last modified: 15 Dec 2026 12:24 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -571,6 +571,7 @@ videyindo.space##+js(aeld, click, popMagic)
 doujin.desu.xxx##+js(aeld, contextmenu)
 madouqu.com##+js(aopw, HTMLAnchorElement.prototype.target)
 info-menarik.net##+js(aopw, ai_front)
+mamsflix.my.id##+js(aost, document.createElement, /runBreak|runAd/)
 crotpedia.net##+js(noeval-if, ads)
 bokepindo69.live,bokeptod.in,dodz.pro,kimcilonly.de,morencius.com,videyindo.space##+js(nowoif)
 pemersatufun.site##+js(rc, kamucurang|kamucurang-fader, div, stay)
@@ -4192,7 +4193,7 @@ totojitu.gif|$image
 ||juicyads.com^,domain=kurakura21.net
 ||kayatan.vip/api/crossfeed$xmlhttprequest
 ||kayatan.vip/crossfeed.js$script
-||komikdoujin.com^
+||komikdoujin.com^$third-party
 ||linksaya.com/storage/*/iklan_
 ||lockerimage.com^*/banner-$third-party
 ||nekopoi.care/wp-content/uploads/*.gif$image,~third-party
