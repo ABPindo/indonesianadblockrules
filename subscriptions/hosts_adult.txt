@@ -1,7 +1,7 @@
-# Version: 202612151247
+# Version: 202612151413
 # Title: ABPindo (hosts + adult)
 # Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-# Last modified: 15 Dec 2026 12:47 UTC
+# Last modified: 15 Dec 2026 14:13 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -188,6 +188,7 @@
 0.0.0.0 biotogel.com
 0.0.0.0 bisnis4d.bio
 0.0.0.0 blindbetpoker.com
+0.0.0.0 bmbg.web.id
 0.0.0.0 boingbroggle.qpon
 0.0.0.0 bojo.rajatravel.online
 0.0.0.0 breedsmuteexams.com
@@ -437,4 +438,5 @@
 0.0.0.0 yourpokercash.com
 0.0.0.0 yu.befitkersey.com
 0.0.0.0 zonaportal.org
+0.0.0.0 zxclan.com
 0.0.0.0 zzuolmapj.com

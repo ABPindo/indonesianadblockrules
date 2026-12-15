@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612151247
+! Version: 202612151413
 ! Title: ABPindo (hosts + adult)
 ! Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-! Last modified: 15 Dec 2026 12:47 UTC
+! Last modified: 15 Dec 2026 14:13 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -192,6 +192,7 @@
 ||biotogel.com^$third-party
 ||bisnis4d.bio^$third-party
 ||blindbetpoker.com^$third-party
+||bmbg.web.id^$third-party
 ||boingbroggle.qpon^$third-party
 ||bojo.rajatravel.online^$third-party
 ||bokep.work/*.gif
@@ -444,4 +445,5 @@
 ||yourpokercash.com^$third-party
 ||yu.befitkersey.com^$third-party
 ||zonaportal.org^$third-party
+||zxclan.com^$third-party
 ||zzuolmapj.com^$popup
