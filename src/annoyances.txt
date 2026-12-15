@@ -1,4 +1,6 @@
 ! Title: ABPindo – Annoyances - Filter annoyances (elemen UI yang mengganggu seperti popup/overlay non iklan dan pemutar video otomatis)
+okezone.com##.to-top
+okezone.com##.sticky-backtop
 kompasiana.com##.infoTooltip__backdrop--visible.infoTooltip__backdrop
 detik.com##detik-stream
 tvrinews.com##.overflow-hidden.shadow-2xl.rounded-lg.text-white.bg-\[\#0a1628\].w-80.z-50.right-4.bottom-4.fixed
