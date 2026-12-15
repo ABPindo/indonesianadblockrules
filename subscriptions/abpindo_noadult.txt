@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612151241
+! Version: 202612151247
 ! Title: ABPindo - No Adult
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia, tanpa filter adult.
-! Last modified: 15 Dec 2026 12:41 UTC
+! Last modified: 15 Dec 2026 12:47 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -2323,6 +2323,7 @@ doroni.me,doronime.id,gudangmovies21.chat,juragan.film,kawanfilm21.co,shinigami.
 tempo.co##article .w-\[300px\].overflow-hidden
 tempo.co##article .w-full.h-\[250px\].max-w-\[470px\].relative
 kuronime.sbs##aside[aria-label="Sponsor"]
+okezone.com##body > * { margin-top: 0px !important; }
 investor.id##body > .w-100.d-flex
 playcdn.de,videonode.de##body > a[target="_blank"]
 detik.com##body > div[id^="div-gpt-ad-"]
