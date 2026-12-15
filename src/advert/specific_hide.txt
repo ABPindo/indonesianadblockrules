@@ -94,6 +94,7 @@ jalantikus.com###beforeDaftarIsimobilead300container00div-gpt-ad-1569380311053-0
 jalantikus.com###betweenParagraphFirstad300container00div-gpt-ad-1569380311053-0
 jalantikus.com###betweenParagraphNewmobilead300container00div-gpt-ad-1569380311053-0
 www.detik.com##div[style*="width: 970px"][style*="height: 250px"]
+detik.com##body { padding-top: 0px !important; }
 beritasatu.com,cnnindonesia.com,detik.com###billboard
 bioskop78.com,cnbcindonesia.com,detik.com###billboard_banner
 cnnindonesia.com##.relative.w-\[300px\].flex-none > center
