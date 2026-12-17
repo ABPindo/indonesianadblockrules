@@ -1,7 +1,7 @@
-# Version: 202612151413
+# Version: 202612171149
 # Title: ABPindo (hosts + adult)
 # Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-# Last modified: 15 Dec 2026 14:13 UTC
+# Last modified: 17 Dec 2026 11:49 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -127,7 +127,6 @@
 ||huntfishbrag.store^
 ||injd.site^
 ||inshorturl.com^
-||jsc.mgid.com^
 ||klik4.me^
 ||layarotaku.id^
 ||moneyfree.co^
@@ -135,7 +134,6 @@
 ||rts.gdn^
 ||safelinkearn.com^
 ||scripts.jixie.media^
-||servedby.mgid.com^
 ||statics1.tceru134gsur.ru^
 ||sv.sleeklyyallaer.com^
 ||terbit21.gdn^
@@ -152,7 +150,6 @@
 ||4veee.com^
 ||88togel.com^
 ||acquaintjokinglyscoring.com^
-||acrossexterminatorfoggy.com^
 ||actionpoker.com^
 ||adroitdeceitcongestion.com^
 ||afapoker.com^
@@ -182,14 +179,12 @@
 ||bbm88.org^
 ||bebasjudi.com^
 ||belitogel.com^
-||bellsgirdles.com^
 ||beritaagenjudi.com^
 ||bio.wgauhh.xyz^
 ||biotogel.com^
 ||bisnis4d.bio^
 ||blindbetpoker.com^
 ||bmbg.web.id^
-||boingbroggle.qpon^
 ||bojo.rajatravel.online^
 ||breedsmuteexams.com^
 ||buffermotivatorsuffice.com^
@@ -197,7 +192,6 @@
 ||caramenangtogel.com^
 ||casinoclubpoker.com^
 ||cdn.assetcsn.site^
-||cdn4ads.com^
 ||cdpoker.com^
 ||cek.to^
 ||celebpoker.com^
@@ -216,9 +210,7 @@
 ||deltatoto.com^
 ||dewijudi.com^
 ||dewitogel.com^
-||directyp.org^
 ||displayendpointstarring.com^
-||dtscout.com^
 ||dutatoto.com^
 ||dwabt.pro^
 ||dwagg.me^
@@ -231,7 +223,6 @@
 ||farflung-permission.com^
 ||feltpoker.com^
 ||file-assist.xuzor.com^
-||fozekikikiminu.com^
 ||fulahunslack.com^
 ||gacor.vin^
 ||gacor.zone^
@@ -242,7 +233,6 @@
 ||goldentigerpoker.com^
 ||goldentoto.com^
 ||goldtoto.com^
-||greentrafsa.com^
 ||histats.com^
 ||hokijudi99.com^
 ||hokitogel.com^

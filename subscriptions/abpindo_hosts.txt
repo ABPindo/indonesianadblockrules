@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612151413
+! Version: 202612171149
 ! Title: ABPindo (hosts)
 ! Description: ABPindo hosts file — blocks ad domains for Indonesian and Malaysian sites.
-! Last modified: 15 Dec 2026 14:13 UTC
+! Last modified: 17 Dec 2026 11:49 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -128,7 +128,6 @@
 ||huntfishbrag.store^$third-party
 ||injd.site^$third-party
 ||inshorturl.com^$third-party
-||jsc.mgid.com^$third-party
 ||klik4.me^$third-party
 ||layarotaku.id^$third-party
 ||moneyfree.co^$third-party
@@ -136,7 +135,6 @@
 ||rts.gdn^$third-party
 ||safelinkearn.com^$third-party
 ||scripts.jixie.media^$third-party
-||servedby.mgid.com^$third-party
 ||statics1.tceru134gsur.ru^$third-party
 ||sv.sleeklyyallaer.com^$third-party
 ||terbit21.gdn^$third-party

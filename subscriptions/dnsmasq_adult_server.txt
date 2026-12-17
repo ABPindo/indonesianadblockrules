@@ -1,7 +1,7 @@
-# Version: 202612151413
+# Version: 202612171149
 # Title: ABPindo (hosts + adult)
 # Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-# Last modified: 15 Dec 2026 14:13 UTC
+# Last modified: 17 Dec 2026 11:49 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -127,7 +127,6 @@ server=/goratu.site/
 server=/huntfishbrag.store/
 server=/injd.site/
 server=/inshorturl.com/
-server=/jsc.mgid.com/
 server=/klik4.me/
 server=/layarotaku.id/
 server=/moneyfree.co/
@@ -135,7 +134,6 @@ server=/nf.diamberproetid.com/
 server=/rts.gdn/
 server=/safelinkearn.com/
 server=/scripts.jixie.media/
-server=/servedby.mgid.com/
 server=/statics1.tceru134gsur.ru/
 server=/sv.sleeklyyallaer.com/
 server=/terbit21.gdn/
@@ -152,7 +150,6 @@ server=/4vbbb.com/
 server=/4veee.com/
 server=/88togel.com/
 server=/acquaintjokinglyscoring.com/
-server=/acrossexterminatorfoggy.com/
 server=/actionpoker.com/
 server=/adroitdeceitcongestion.com/
 server=/afapoker.com/
@@ -182,14 +179,12 @@ server=/battueskink.com/
 server=/bbm88.org/
 server=/bebasjudi.com/
 server=/belitogel.com/
-server=/bellsgirdles.com/
 server=/beritaagenjudi.com/
 server=/bio.wgauhh.xyz/
 server=/biotogel.com/
 server=/bisnis4d.bio/
 server=/blindbetpoker.com/
 server=/bmbg.web.id/
-server=/boingbroggle.qpon/
 server=/bojo.rajatravel.online/
 server=/breedsmuteexams.com/
 server=/buffermotivatorsuffice.com/
@@ -197,7 +192,6 @@ server=/bursajudibola.com/
 server=/caramenangtogel.com/
 server=/casinoclubpoker.com/
 server=/cdn.assetcsn.site/
-server=/cdn4ads.com/
 server=/cdpoker.com/
 server=/cek.to/
 server=/celebpoker.com/
@@ -216,9 +210,7 @@ server=/delapantogel.com/
 server=/deltatoto.com/
 server=/dewijudi.com/
 server=/dewitogel.com/
-server=/directyp.org/
 server=/displayendpointstarring.com/
-server=/dtscout.com/
 server=/dutatoto.com/
 server=/dwabt.pro/
 server=/dwagg.me/
@@ -231,7 +223,6 @@ server=/everypoker.com/
 server=/farflung-permission.com/
 server=/feltpoker.com/
 server=/file-assist.xuzor.com/
-server=/fozekikikiminu.com/
 server=/fulahunslack.com/
 server=/gacor.vin/
 server=/gacor.zone/
@@ -242,7 +233,6 @@ server=/getandplay.web.id/
 server=/goldentigerpoker.com/
 server=/goldentoto.com/
 server=/goldtoto.com/
-server=/greentrafsa.com/
 server=/histats.com/
 server=/hokijudi99.com/
 server=/hokitogel.com/

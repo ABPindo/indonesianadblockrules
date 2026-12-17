@@ -1,7 +1,7 @@
-# Version: 202612151413
+# Version: 202612171149
 # Title: ABPindo (hosts + adult)
 # Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-# Last modified: 15 Dec 2026 14:13 UTC
+# Last modified: 17 Dec 2026 11:49 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -127,7 +127,6 @@ local-zone: "goratu.site" always_nxdomain
 local-zone: "huntfishbrag.store" always_nxdomain
 local-zone: "injd.site" always_nxdomain
 local-zone: "inshorturl.com" always_nxdomain
-local-zone: "jsc.mgid.com" always_nxdomain
 local-zone: "klik4.me" always_nxdomain
 local-zone: "layarotaku.id" always_nxdomain
 local-zone: "moneyfree.co" always_nxdomain
@@ -135,7 +134,6 @@ local-zone: "nf.diamberproetid.com" always_nxdomain
 local-zone: "rts.gdn" always_nxdomain
 local-zone: "safelinkearn.com" always_nxdomain
 local-zone: "scripts.jixie.media" always_nxdomain
-local-zone: "servedby.mgid.com" always_nxdomain
 local-zone: "statics1.tceru134gsur.ru" always_nxdomain
 local-zone: "sv.sleeklyyallaer.com" always_nxdomain
 local-zone: "terbit21.gdn" always_nxdomain
@@ -152,7 +150,6 @@ local-zone: "4vbbb.com" always_nxdomain
 local-zone: "4veee.com" always_nxdomain
 local-zone: "88togel.com" always_nxdomain
 local-zone: "acquaintjokinglyscoring.com" always_nxdomain
-local-zone: "acrossexterminatorfoggy.com" always_nxdomain
 local-zone: "actionpoker.com" always_nxdomain
 local-zone: "adroitdeceitcongestion.com" always_nxdomain
 local-zone: "afapoker.com" always_nxdomain
@@ -182,14 +179,12 @@ local-zone: "battueskink.com" always_nxdomain
 local-zone: "bbm88.org" always_nxdomain
 local-zone: "bebasjudi.com" always_nxdomain
 local-zone: "belitogel.com" always_nxdomain
-local-zone: "bellsgirdles.com" always_nxdomain
 local-zone: "beritaagenjudi.com" always_nxdomain
 local-zone: "bio.wgauhh.xyz" always_nxdomain
 local-zone: "biotogel.com" always_nxdomain
 local-zone: "bisnis4d.bio" always_nxdomain
 local-zone: "blindbetpoker.com" always_nxdomain
 local-zone: "bmbg.web.id" always_nxdomain
-local-zone: "boingbroggle.qpon" always_nxdomain
 local-zone: "bojo.rajatravel.online" always_nxdomain
 local-zone: "breedsmuteexams.com" always_nxdomain
 local-zone: "buffermotivatorsuffice.com" always_nxdomain
@@ -197,7 +192,6 @@ local-zone: "bursajudibola.com" always_nxdomain
 local-zone: "caramenangtogel.com" always_nxdomain
 local-zone: "casinoclubpoker.com" always_nxdomain
 local-zone: "cdn.assetcsn.site" always_nxdomain
-local-zone: "cdn4ads.com" always_nxdomain
 local-zone: "cdpoker.com" always_nxdomain
 local-zone: "cek.to" always_nxdomain
 local-zone: "celebpoker.com" always_nxdomain
@@ -216,9 +210,7 @@ local-zone: "delapantogel.com" always_nxdomain
 local-zone: "deltatoto.com" always_nxdomain
 local-zone: "dewijudi.com" always_nxdomain
 local-zone: "dewitogel.com" always_nxdomain
-local-zone: "directyp.org" always_nxdomain
 local-zone: "displayendpointstarring.com" always_nxdomain
-local-zone: "dtscout.com" always_nxdomain
 local-zone: "dutatoto.com" always_nxdomain
 local-zone: "dwabt.pro" always_nxdomain
 local-zone: "dwagg.me" always_nxdomain
@@ -231,7 +223,6 @@ local-zone: "everypoker.com" always_nxdomain
 local-zone: "farflung-permission.com" always_nxdomain
 local-zone: "feltpoker.com" always_nxdomain
 local-zone: "file-assist.xuzor.com" always_nxdomain
-local-zone: "fozekikikiminu.com" always_nxdomain
 local-zone: "fulahunslack.com" always_nxdomain
 local-zone: "gacor.vin" always_nxdomain
 local-zone: "gacor.zone" always_nxdomain
@@ -242,7 +233,6 @@ local-zone: "getandplay.web.id" always_nxdomain
 local-zone: "goldentigerpoker.com" always_nxdomain
 local-zone: "goldentoto.com" always_nxdomain
 local-zone: "goldtoto.com" always_nxdomain
-local-zone: "greentrafsa.com" always_nxdomain
 local-zone: "histats.com" always_nxdomain
 local-zone: "hokijudi99.com" always_nxdomain
 local-zone: "hokitogel.com" always_nxdomain

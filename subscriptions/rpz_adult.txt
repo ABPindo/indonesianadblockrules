@@ -1,7 +1,7 @@
-# Version: 202612151413
+# Version: 202612171149
 # Title: ABPindo (hosts + adult)
 # Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-# Last modified: 15 Dec 2026 14:13 UTC
+# Last modified: 17 Dec 2026 11:49 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -127,7 +127,6 @@ goratu.site CNAME .
 huntfishbrag.store CNAME .
 injd.site CNAME .
 inshorturl.com CNAME .
-jsc.mgid.com CNAME .
 klik4.me CNAME .
 layarotaku.id CNAME .
 moneyfree.co CNAME .
@@ -135,7 +134,6 @@ nf.diamberproetid.com CNAME .
 rts.gdn CNAME .
 safelinkearn.com CNAME .
 scripts.jixie.media CNAME .
-servedby.mgid.com CNAME .
 statics1.tceru134gsur.ru CNAME .
 sv.sleeklyyallaer.com CNAME .
 terbit21.gdn CNAME .
@@ -152,7 +150,6 @@ xg.maidismsnackle.com CNAME .
 4veee.com CNAME .
 88togel.com CNAME .
 acquaintjokinglyscoring.com CNAME .
-acrossexterminatorfoggy.com CNAME .
 actionpoker.com CNAME .
 adroitdeceitcongestion.com CNAME .
 afapoker.com CNAME .
@@ -182,14 +179,12 @@ battueskink.com CNAME .
 bbm88.org CNAME .
 bebasjudi.com CNAME .
 belitogel.com CNAME .
-bellsgirdles.com CNAME .
 beritaagenjudi.com CNAME .
 bio.wgauhh.xyz CNAME .
 biotogel.com CNAME .
 bisnis4d.bio CNAME .
 blindbetpoker.com CNAME .
 bmbg.web.id CNAME .
-boingbroggle.qpon CNAME .
 bojo.rajatravel.online CNAME .
 breedsmuteexams.com CNAME .
 buffermotivatorsuffice.com CNAME .
@@ -197,7 +192,6 @@ bursajudibola.com CNAME .
 caramenangtogel.com CNAME .
 casinoclubpoker.com CNAME .
 cdn.assetcsn.site CNAME .
-cdn4ads.com CNAME .
 cdpoker.com CNAME .
 cek.to CNAME .
 celebpoker.com CNAME .
@@ -216,9 +210,7 @@ delapantogel.com CNAME .
 deltatoto.com CNAME .
 dewijudi.com CNAME .
 dewitogel.com CNAME .
-directyp.org CNAME .
 displayendpointstarring.com CNAME .
-dtscout.com CNAME .
 dutatoto.com CNAME .
 dwabt.pro CNAME .
 dwagg.me CNAME .
@@ -231,7 +223,6 @@ everypoker.com CNAME .
 farflung-permission.com CNAME .
 feltpoker.com CNAME .
 file-assist.xuzor.com CNAME .
-fozekikikiminu.com CNAME .
 fulahunslack.com CNAME .
 gacor.vin CNAME .
 gacor.zone CNAME .
@@ -242,7 +233,6 @@ getandplay.web.id CNAME .
 goldentigerpoker.com CNAME .
 goldentoto.com CNAME .
 goldtoto.com CNAME .
-greentrafsa.com CNAME .
 histats.com CNAME .
 hokijudi99.com CNAME .
 hokitogel.com CNAME .

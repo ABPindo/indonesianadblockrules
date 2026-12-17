@@ -1,7 +1,7 @@
-# Version: 202612151413
+# Version: 202612171149
 # Title: ABPindo (hosts)
 # Description: ABPindo hosts file — blocks ad domains for Indonesian and Malaysian sites.
-# Last modified: 15 Dec 2026 14:13 UTC
+# Last modified: 17 Dec 2026 11:49 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -127,7 +127,6 @@ server=/goratu.site/
 server=/huntfishbrag.store/
 server=/injd.site/
 server=/inshorturl.com/
-server=/jsc.mgid.com/
 server=/klik4.me/
 server=/layarotaku.id/
 server=/moneyfree.co/
@@ -135,7 +134,6 @@ server=/nf.diamberproetid.com/
 server=/rts.gdn/
 server=/safelinkearn.com/
 server=/scripts.jixie.media/
-server=/servedby.mgid.com/
 server=/statics1.tceru134gsur.ru/
 server=/sv.sleeklyyallaer.com/
 server=/terbit21.gdn/

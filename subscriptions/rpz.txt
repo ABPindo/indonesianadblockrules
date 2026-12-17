@@ -1,7 +1,7 @@
-# Version: 202612151413
+# Version: 202612171149
 # Title: ABPindo (hosts)
 # Description: ABPindo hosts file — blocks ad domains for Indonesian and Malaysian sites.
-# Last modified: 15 Dec 2026 14:13 UTC
+# Last modified: 17 Dec 2026 11:49 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -127,7 +127,6 @@ goratu.site CNAME .
 huntfishbrag.store CNAME .
 injd.site CNAME .
 inshorturl.com CNAME .
-jsc.mgid.com CNAME .
 klik4.me CNAME .
 layarotaku.id CNAME .
 moneyfree.co CNAME .
@@ -135,7 +134,6 @@ nf.diamberproetid.com CNAME .
 rts.gdn CNAME .
 safelinkearn.com CNAME .
 scripts.jixie.media CNAME .
-servedby.mgid.com CNAME .
 statics1.tceru134gsur.ru CNAME .
 sv.sleeklyyallaer.com CNAME .
 terbit21.gdn CNAME .
