@@ -1,7 +1,7 @@
-# Version: 202612171149
+# Version: 202612171200
 # Title: ABPindo (hosts)
 # Description: ABPindo hosts file — blocks ad domains for Indonesian and Malaysian sites.
-# Last modified: 17 Dec 2026 11:49 UTC
+# Last modified: 17 Dec 2026 12:00 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -91,11 +91,14 @@ local-zone: "9eb10b7a3d04a.com" always_nxdomain
 local-zone: "ads.mssb.cloud" always_nxdomain
 local-zone: "afbcashidr.com" always_nxdomain
 local-zone: "aurum.tirto.id" always_nxdomain
+local-zone: "bmadss.com" always_nxdomain
 local-zone: "bondeddarkenedswerve.com" always_nxdomain
 local-zone: "brand.ad" always_nxdomain
+local-zone: "colyoneabassin.com" always_nxdomain
 local-zone: "dairouzy.net" always_nxdomain
 local-zone: "decafeligiblyhad.com" always_nxdomain
 local-zone: "doathair.com" always_nxdomain
+local-zone: "driverhugoverblown.com" always_nxdomain
 local-zone: "edomz.com" always_nxdomain
 local-zone: "filebanner.com" always_nxdomain
 local-zone: "gajukogyxywahu.com" always_nxdomain
@@ -111,6 +114,7 @@ local-zone: "realwap.net" always_nxdomain
 local-zone: "theme-sphere.com" always_nxdomain
 local-zone: "villainoussession.com" always_nxdomain
 local-zone: "vkwaeo.com" always_nxdomain
+local-zone: "whalpacceded.com" always_nxdomain
 local-zone: "yllix.com" always_nxdomain
 # *** abpindo:src/advert/thirdparty.txt ***
 local-zone: "archivehub.com.ng" always_nxdomain

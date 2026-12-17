@@ -1,7 +1,7 @@
-# Version: 202612171149
+# Version: 202612171200
 # Title: ABPindo (hosts + adult)
 # Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-# Last modified: 17 Dec 2026 11:49 UTC
+# Last modified: 17 Dec 2026 12:00 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -91,11 +91,14 @@ yesads.com CNAME .
 ads.mssb.cloud CNAME .
 afbcashidr.com CNAME .
 aurum.tirto.id CNAME .
+bmadss.com CNAME .
 bondeddarkenedswerve.com CNAME .
 brand.ad CNAME .
+colyoneabassin.com CNAME .
 dairouzy.net CNAME .
 decafeligiblyhad.com CNAME .
 doathair.com CNAME .
+driverhugoverblown.com CNAME .
 edomz.com CNAME .
 filebanner.com CNAME .
 gajukogyxywahu.com CNAME .
@@ -111,6 +114,7 @@ realwap.net CNAME .
 theme-sphere.com CNAME .
 villainoussession.com CNAME .
 vkwaeo.com CNAME .
+whalpacceded.com CNAME .
 yllix.com CNAME .
 # *** abpindo:src/advert/thirdparty.txt ***
 archivehub.com.ng CNAME .
