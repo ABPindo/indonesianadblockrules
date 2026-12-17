@@ -30,7 +30,7 @@ ruangbokep.*,streamingbokeponline.*###floating_bot
 tempatbokep.com###global-promo-wrapper
 terviral.cam###lin-floating-ad
 rumahparaperjaka.*###modal
-bokep.pemersatu.top,pemersatu.top,pemersatudotfun.com,pemersatufun.*###myDiv
+pemersatu.top,pemersatudotfun.com,pemersatufun.*###myDiv
 minioppai.org###overplay
 iyottube.co,iyottube.com###playerOverlay
 javbabe.net,nekopoi.*###popup
@@ -99,8 +99,8 @@ bokepinaja.com,pojokan18.*,video.pejuanglendir.site##.happy-under-player-mobile
 viexx.com##.info-banner
 semprot.com##.jual_tetek
 bokep234.*##.jwp-ad-video
-bokep.pemersatu.top,pemersatu.top,pemersatudotfun.com,pemersatufun.*##.kamucurang-fader:style(display: none !important;)
-bokep.pemersatu.top,pemersatu.top,pemersatudotfun.com,pemersatufun.*##.kamucurang:style(height: auto !important; overflow: visible !important; background-color: transparent !important;)
+pemersatu.top,pemersatudotfun.com,pemersatufun.*##.kamucurang-fader:style(display: none !important;)
+pemersatu.top,pemersatudotfun.com,pemersatufun.*##.kamucurang:style(height: auto !important; overflow: visible !important; background-color: transparent !important;)
 manhwaindo.*##.klan
 filmjepang.it.com,filmjepangku.net,filmjepangku.online,heppinn.id,javsubid.sx,klipjepang.shop,komik18.*,komikdewasa.*,komikremaja.*,kumapoi.info,lendirpedia.*,mangasusuku.com,manhwaindo.*,manhwaland.baby,manhwaland.land,manhwaland.mom,manhwalist.com,pascol.*,skandalpedia.*,starjepang.*##.kln
 areakomik.com##.komik-card.native-ad-slot
@@ -132,7 +132,7 @@ xbokepin.*##.rbdb-overlay
 18subindo.com##.request-warning-bubble
 sebokep.com,sebokep.vip##.sg-popup-builder-content
 nomat.site##.show.popup
-bokep.pemersatu.top,pemersatu.top,pemersatudotfun.com,pemersatufun.*##.siapakita:style(display: none !important;)
+pemersatu.top,pemersatudotfun.com,pemersatufun.*##.siapakita:style(display: none !important;)
 javsubid.sx##.sidebar-ads
 podjav.tv##.sidebar-box:has(> div[data-banner-id])
 bokepinaja.com##.simple-banner
@@ -209,12 +209,10 @@ shirodoujin.com##.shirotheme-ad-modal
 crotpedia.net##.sticky-ad
 komikmu.top##.kln
 komikmu.top###u6b1ogsk
-artisbokep.online##a[target*="blank"]:has(> img)
 bokepbox.co##a[target*="blank"]:has(img)
 pukihot.surf##a[target*="blank"]:has(img)
 semikeren.*##a[target*="blank"]:has(> img)
 doujin.desu.xxx##a[target*="blank"]:has(> img)
-doujin.desu.xxx##a[target*="blank"]:has(> img):not(.btn-link)
 nekopoi.care##.nk-ad-left
 nekopoi.care##.nk-ad-mobile
 nekopoi.care##.nk-ad-mobile-bottom

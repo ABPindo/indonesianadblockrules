@@ -14,7 +14,6 @@
 ||kayatan.vip/api/crossfeed$xmlhttprequest
 ||kayatan.vip/crossfeed.js$script
 ||nekopoi.care/wp-content/uploads/*.gif$image,~third-party
-||pic.desu.xxx/content/banner/$image
 ||play.simplepaste.site/embed$script,domain=simontok.vu
 ||sebokep.vip/api/crossfeed$xmlhttprequest
 ||sebokep.vip/crossfeed.js$script
@@ -29,7 +28,6 @@
 ||cableav.video/uploads/ads/
 ||cableav.video/go/ad/
 ||cableav.video/static/js/popunder.js
-||go.greentrafsa.com/smartpop/
 ||sjav.net/storage/ads/
 ||colyoneabassin.com^
 ||komikdoujin.com^$third-party
