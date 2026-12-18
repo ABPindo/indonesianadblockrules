@@ -8,9 +8,9 @@
 ||nokephub.tv/wp-content/uploads/$media,rewrite=abp-resource:blank-mp4,domain=nokephub.tv
 ||r2.dev/*.mp4$media,rewrite=abp-resource:blank-mp4,domain=nokephub.tv
 ||serverx16.online/hls/$media,rewrite=abp-resource:blank-mp4,domain=simontokx.tv
-||dicrotin.sbs/*.mp4$media,domain=dicrotin.*,rewrite=abp-resource:blank-mp4
-||asia9sports.com/wp-content/uploads/$third-party,media,domain=idlixku.*,rewrite=abp-resource:blank-mp4
-||lockerimage.com^*.mp4$third-party,media,domain=kampungbokep.*,rewrite=abp-resource:blank-mp4
-||animeku.org/public/vid/$media,domain=kuronime.*,rewrite=abp-resource:blank-mp4
+||dicrotin.sbs/*.mp4$media,domain=dicrotin.cfd|dicrotin.com|dicrotin.fun|dicrotin.info|dicrotin.space|dicrotin.store,rewrite=abp-resource:blank-mp4
+||asia9sports.com/wp-content/uploads/$media,domain=idlixku.com,rewrite=abp-resource:blank-mp4
+||lockerimage.com^*.mp4$media,domain=kampungbokep.com|kampungbokep.site,rewrite=abp-resource:blank-mp4
+||animeku.org/public/vid/$media,domain=kuronime.vip|kuronime.sbs,rewrite=abp-resource:blank-mp4
 ||safelinku.com/ad_home.js$domain=tutwuri.id,rewrite=abp-resource:blank-js
 ||sobatmov.xyz/wp-content/uploads/$media,rewrite=abp-resource:blank-mp4,domain=sobatmov.xyz
