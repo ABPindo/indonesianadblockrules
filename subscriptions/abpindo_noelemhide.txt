@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612202151
+! Version: 202612202211
 ! Title: ABPindo - No Element Hiding
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia, tanpa element hiding. Termasuk filter adult.
-! Last modified: 20 Dec 2026 21:51 UTC
+! Last modified: 20 Dec 2026 22:11 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -4229,6 +4229,7 @@ totojitu.gif|$image
 ||acquaintjokinglyscoring.com^$popup
 ||actionpoker.com^$third-party
 ||adroitdeceitcongestion.com^$third-party
+||ads.kelasmalam.net^$third-party
 ||afapoker.com^$popup
 ||afapoker.com^$third-party
 ||ajar-poet.com^$popup
