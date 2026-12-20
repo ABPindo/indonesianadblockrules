@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612200024
+! Version: 202612202151
 ! Title: ABPindo
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia.
-! Last modified: 20 Dec 2026 00:24 UTC
+! Last modified: 20 Dec 2026 21:51 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -563,7 +563,7 @@ asalunik.com##+js(nobab)
 crotpedia.net##+js(noeval-if, ads)
 netq.me##+js(nostif, console)
 moviekhhd.biz##+js(nostif, location.href, 3000)
-123av.com,anichin.moe,anichin.top,bokepindo69.*,bokepindo69.live,bokeptod.in,brobokep.org,cosmicscans.*,dodz.pro,igodesu.tv,indobo.com,indoporntube.com,jurnalistekno.id,kawanfilm21.co,kimcilonly.*,kimcilonly.de,kingbokep.*,kiryuu.id,kiryuu.org,kiryuu01.com,kiryuu02.*,kisahterlarang.site,komikcast02.com,morencius.com,ngicstream.site,nimegami.*,njavtv.com,simontokx.tv,streamget.win,sukasex.net,sukasex.tv,tantecentil.fans,tv1.lk21official.*,videyindo.space,westmanga.*##+js(nowoif)
+123av.com,anichin.moe,anichin.top,bokepindo69.*,bokepindo69.live,bokeptod.in,brobokep.org,cosmicscans.*,dodz.pro,doujin.desu.xxx,igodesu.tv,indobo.com,indoporntube.com,jurnalistekno.id,kawanfilm21.co,kimcilonly.*,kimcilonly.de,kingbokep.*,kiryuu.id,kiryuu.org,kiryuu01.com,kiryuu02.*,kisahterlarang.site,komikcast02.com,morencius.com,ngicstream.site,nimegami.*,njavtv.com,simontokx.tv,streamget.win,sukasex.net,sukasex.tv,tantecentil.fans,tv1.lk21official.*,videyindo.space,westmanga.*##+js(nowoif)
 video.pemersatu.org##+js(rc, ad, div, stay)
 okezone.com##+js(rc, content-wrap)
 inews.id##+js(rc, content-wrap|wrap-all)
@@ -10206,6 +10206,7 @@ kebokepanku.com##div[id^="floatads"]
 rou.video##div[id^="ts_ad_native"]
 kampungbokep.*##div[id^="wp5hpr_"][id$="_overlay"]
 dodz.pro##div[style*="position: fixed"][style*="background-color: red"]
+doujin.desu.xxx##div[style*="z-index: 2147483647"]
 tantecentil.fans##div[style*="z-index: 999999"]
 pemersatufun.com,pemersatufun.site##html.gate-open,body.gate-open:style(overflow: auto !important;overscroll-behavior: auto !important;pointer-events: auto !important;)
 indobokepin.com##iframe[src*="dooods.pro/ads_banner"]
