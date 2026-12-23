@@ -1395,3 +1395,6 @@ layarwarna21.se##.idmuvi-floatbanner
 slurr.my.id##a[href^="https://scratchy-trick.com/"]
 semikeren.site###filmoncereklam
 samehadaku.*##.ads-grid-wrapper
+sundul.com##section:has(> div > a[href="https://playing.sundul.live/"])
+sundul.com##li:has(> a[href="https://merchmallow.co/"])
+sundul.com##li:has(> a[href="https://whisperinghoop.com/"])
