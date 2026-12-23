@@ -40,8 +40,8 @@ Jika menemukan iklan yang lolos dari pemblokiran, buat issue baru dengan informa
 
 Contoh judul issue yang baik:
 ```
-[Iklan] detik.com - banner iklan di sidebar tidak terblokir
-[Popup] kompas.com - overlay newsletter muncul terus
+[Iklan] domain.tld - banner iklan di sidebar tidak terblokir
+[Popup] domain.tld - overlay newsletter muncul terus
 ```
 
 ### 🟡 Blokir salah sasaran (*false positive*)
@@ -55,8 +55,8 @@ Jika ABPindo memblokir konten yang seharusnya tidak diblokir (gambar hilang, fit
 
 Contoh judul issue yang baik:
 ```
-[False Positive] tokopedia.com - gambar produk tidak muncul
-[False Positive] youtube.com - tombol subscribe tidak berfungsi
+[False Positive] domain.tld - gambar produk tidak muncul
+[False Positive] domain.tld - tombol subscribe tidak berfungsi
 ```
 
 ---
@@ -115,8 +115,8 @@ Gunakan sintaks [Adblock Plus](https://help.eyeo.com/en/adblockplus/how-to-write
 - **Satu filter, satu tujuan** — jangan gabungkan beberapa aturan berbeda dalam satu baris
 - **Tambahkan komentar** jika filter tidak langsung jelas tujuannya:
   ```
-  ! Blokir banner iklan floating di sisi kanan detik.com
-  detik.com##.float-ads-right
+  ! Blokir banner iklan floating di sisi kanan domain.tld
+  domain.tld##.float-ads-right
   ```
 - **Uji filter** sebelum dikirim — pastikan iklan terblokir dan tidak ada false positive di halaman yang sama
 
@@ -131,9 +131,9 @@ Gunakan sintaks [Adblock Plus](https://help.eyeo.com/en/adblockplus/how-to-write
 4. Uji perubahan di peramban
 5. Commit dengan pesan yang jelas menggunakan prefix:
    ```
-   A: https://contoh.com — blokir banner iklan di sidebar
-   M: Fix false positive pada gambar produk tokopedia.com
-   P: https://shopee.co.id — hapus filter yang terlalu luas
+   A: https://domain.tld — blokir banner iklan di sidebar
+   M: Fix false positive pada gambar produk domain.tld
+   P: https://domain.tld — hapus filter yang terlalu luas
    ```
 6. Buat Pull Request dan jelaskan perubahan yang dilakukan
 
@@ -143,9 +143,9 @@ Gunakan prefix untuk setiap commit:
 
 | Prefix | Kegunaan | Contoh |
 |--------|----------|--------|
-| `A:` | **Add** — Menambahkan filter baru | `A: https://kompas.com — tambah popup blocker` |
-| `M:` | **Modify** — Memodifikasi filter yang sudah ada | `M: Fix false positive on tokopedia.com` |
-| `P:` | **Problem** — Perbaikan masalah (menghapus/menyempitkan filter) | `P: https://shopee.co.id — remove overly broad rule` |
+| `A:` | **Add** — Menambahkan filter baru | `A: https://domain.tld — tambah popup blocker` |
+| `M:` | **Modify** — Memodifikasi filter yang sudah ada | `M: Fix false positive on domain.tld` |
+| `P:` | **Problem** — Perbaikan masalah (menghapus/menyempitkan filter) | `P: https://domain.tld — remove overly broad rule` |
 
 Format: `A: <url> <deskripsi singkat>` atau `M: <deskripsi>`
 
