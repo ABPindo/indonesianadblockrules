@@ -1410,6 +1410,10 @@ journalarta.com##.ja-ad-leaderboard-wrap
 journalarta.com##.ja-ad-page-end
 journalarta.com##.ja-sw-ad
 gridoto.com##.ads__middle
+<<<<<<< HEAD
 oploverz.*##.custom-html-widget:has(> a > img)
 oploverz.*##.video-content > div[style*="position:absolute"]
 oploverz.*##div[class^="sgpb-main-popup-data-container"]
+ylnime.com##.ylnime-ad-mid-grup
+ylnime.com##.ylnime-ad-wrapper
+
