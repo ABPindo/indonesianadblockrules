@@ -1401,3 +1401,4 @@ sundul.com##li:has(> a[href="https://merchmallow.co/"])
 sundul.com##li:has(> a[href="https://whisperinghoop.com/"])
 voratoon.*##[class*="ad-slot_"]
 voratoon.*##[class^="ranking-promo-popup"]
+jagosatu.com##div[data-ad-slot]
