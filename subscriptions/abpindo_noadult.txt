@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612240034
+! Version: 202612240036
 ! Title: ABPindo - No Adult
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia, tanpa filter adult.
-! Last modified: 24 Dec 2026 00:34 UTC
+! Last modified: 24 Dec 2026 00:36 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -371,6 +371,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 ||conan.id/wp-content/uploads/2018/*.gif$image
 ||cutt.ly/komikstation$third-party
 ||cutt.ly/yukbola-member$image,domain=narasininja.net
+||cvr.voratoon.me/prod/ads/^$image
 ||desustream.me/banner/$image
 ||detik.com/images/banners/
 ||detik.com/live/css/desktop/dads.css$stylesheet
@@ -2230,12 +2231,14 @@ mamikos.com##[class$="-item__room"]:has(.rc-photo__icon--promo)
 jawapos.com##[class$="__disclaimer"]
 harianjogja.com##[class*="-ad-"]
 mekanika.com.my##[class*="aa-prefix-mekan"]
+voratoon.*##[class*="ad-slot_"]
 kontan.co.id##[class*="heightads"]
 s.id##[class^="AdUnit"]
 astroawani.com##[class^="Advertisement_ads_container"]
 jalantikus.com##[class^="ad-"][class*="-container"]
 kompas.tv,medcom.id##[class^="ads-"]
 emitennews.com##[class^="ads-space-"]
+voratoon.*##[class^="ranking-promo-popup"]
 republika.co.id##[class^="widget-ads-"]
 wisatalova.com##[class^="wisat-"]
 thevocket.com##[data-ad-label]
