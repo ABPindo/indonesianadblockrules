@@ -862,9 +862,9 @@ wowkeren.com##.ne-banner-layout1
 infodesanews.com##.newkarma-core-banner-aftercontent
 infodesanews.com##.newkarma-core-banner-beforecontent
 infodesanews.com,tegas.co##.newkarma-core-banner-insidecontent
-infodesanews.com,tegas.co##.newkarma-core-floatbanner-left
-infodesanews.com,tegas.co##.newkarma-core-floatbanner-right
-beritatotabuan.com,infodesanews.com,tegas.co##.newkarma-core-topbanner
+infodesanews.com,realita.co,tegas.co##.newkarma-core-floatbanner-left
+infodesanews.com,realita.co,tegas.co##.newkarma-core-floatbanner-right
+beritatotabuan.com,infodesanews.com,realita.co,tegas.co##.newkarma-core-topbanner
 dailysocial.id##.news__detail-ads
 jurnalisindonesia.id##.nkt__stick
 grid.id,motorplus-online.com##.nkt__stick--left
@@ -1396,3 +1396,6 @@ slurr.my.id##a[href^="https://scratchy-trick.com/"]
 semikeren.site###filmoncereklam
 samehadaku.*##.ads-grid-wrapper
 tegas.co##.newkarma-core-floatbanner-footer
+sundul.com##section:has(> div > a[href="https://playing.sundul.live/"])
+sundul.com##li:has(> a[href="https://merchmallow.co/"])
+sundul.com##li:has(> a[href="https://whisperinghoop.com/"])
