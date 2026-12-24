@@ -251,6 +251,7 @@ vivamaxstream.com###ad-slot-5
 vivamaxstream.com##.movie-top-ads
 sukasex.tv###cgb7-popup
 sukasex.tv###muvi-tg-popup
+sukasex.tv##body:style(overflow: auto !important;)
 klikbokep.com###promo-after-lapor
 klikbokep.com##.happy-header
 klikbokep.com##.happy-header-mobile
