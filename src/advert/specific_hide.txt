@@ -862,9 +862,9 @@ wowkeren.com##.ne-banner-layout1
 infodesanews.com##.newkarma-core-banner-aftercontent
 infodesanews.com##.newkarma-core-banner-beforecontent
 infodesanews.com##.newkarma-core-banner-insidecontent
-infodesanews.com##.newkarma-core-floatbanner-left
-infodesanews.com##.newkarma-core-floatbanner-right
-beritatotabuan.com,infodesanews.com##.newkarma-core-topbanner
+infodesanews.com,realita.co##.newkarma-core-floatbanner-left
+infodesanews.com,realita.co##.newkarma-core-floatbanner-right
+beritatotabuan.com,infodesanews.com,realita.co##.newkarma-core-topbanner
 dailysocial.id##.news__detail-ads
 jurnalisindonesia.id##.nkt__stick
 grid.id,motorplus-online.com##.nkt__stick--left
