@@ -1399,3 +1399,5 @@ tegas.co##.newkarma-core-floatbanner-footer
 sundul.com##section:has(> div > a[href="https://playing.sundul.live/"])
 sundul.com##li:has(> a[href="https://merchmallow.co/"])
 sundul.com##li:has(> a[href="https://whisperinghoop.com/"])
+voratoon.*##[class*="ad-slot_"]
+voratoon.*##[class^="ranking-promo-popup"]
