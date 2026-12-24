@@ -1402,3 +1402,10 @@ sundul.com##li:has(> a[href="https://whisperinghoop.com/"])
 voratoon.*##[class*="ad-slot_"]
 voratoon.*##[class^="ranking-promo-popup"]
 jagosatu.com##div[data-ad-slot]
+journalarta.com##.ja-ad-billboard-top
+journalarta.com##.ja-ad-hanging-left
+journalarta.com##.ja-ad-in-content-2
+journalarta.com##.ja-ad-in-content-3
+journalarta.com##.ja-ad-leaderboard-wrap
+journalarta.com##.ja-ad-page-end
+journalarta.com##.ja-sw-ad
