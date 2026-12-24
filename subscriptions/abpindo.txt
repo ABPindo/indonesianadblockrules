@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612240032
+! Version: 202612240034
 ! Title: ABPindo
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia.
-! Last modified: 24 Dec 2026 00:32 UTC
+! Last modified: 24 Dec 2026 00:34 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -2003,10 +2003,11 @@ idlixku.com##.nb-sponsor-pair
 wowkeren.com##.ne-banner-layout1
 infodesanews.com##.newkarma-core-banner-aftercontent
 infodesanews.com##.newkarma-core-banner-beforecontent
-infodesanews.com##.newkarma-core-banner-insidecontent
-infodesanews.com,realita.co##.newkarma-core-floatbanner-left
-infodesanews.com,realita.co##.newkarma-core-floatbanner-right
-beritatotabuan.com,infodesanews.com,realita.co##.newkarma-core-topbanner
+infodesanews.com,tegas.co##.newkarma-core-banner-insidecontent
+tegas.co##.newkarma-core-floatbanner-footer
+infodesanews.com,realita.co,tegas.co##.newkarma-core-floatbanner-left
+infodesanews.com,realita.co,tegas.co##.newkarma-core-floatbanner-right
+beritatotabuan.com,infodesanews.com,realita.co,tegas.co##.newkarma-core-topbanner
 dailysocial.id##.news__detail-ads
 jurnalisindonesia.id##.nkt__stick
 grid.id,motorplus-online.com##.nkt__stick--left
