@@ -252,3 +252,5 @@ newbokepapp.site##dialog#spp-popup
 stwindo.tokyo##a[href="https://m.teknolur.eu.org/tele"]
 stwindo.tokyo##div[style*="z-index: 9999"]
 play1.bigdood.asia##div[style*="z-index: 999999"]
+shirodoujin.com##div[aria-hidden].adsbox:style(display: block !important; visibility: visible !important; opacity: 1 !important;)
+shirodoujin.com##.site-placement
