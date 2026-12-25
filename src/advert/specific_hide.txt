@@ -1,9 +1,3 @@
-! ABP-specific filters
-cari.com.my#?#center:has-text(ADVERTISEMENT)
-tokopedia.com#?#.product-card:has(span:has-text(/^Ad$/))
-tokopedia.com#?#div[data-testid="divCarouselProduct"]:has(span:has-text(/^Ad$/))
-tokopedia.com#?#div[data-testid="lazy-frame"]:has(span:has-text(/^Ad$/))
-tokopedia.com#?#div[data-testid^="divProductRecommendation"]:has(span:has-text(/^Ad$/))
 ! Malaysian section
 astroawani.com##.AdvertisementContainer_adsContainer__tKpDh
 malaysiakini.com##.h-\[250px\]
@@ -20,8 +14,6 @@ wowkeren.com###Ad728
 muslimterkini.id###AdAAnchor
 medcom.id###Ads_billboard
 otospeedcar.com,starringheavenlyrics.blogspot.com###HTML2
-yummy.co.id#?##IDN_InFeed1:upward(1)
-yummy.co.id#?##IDN_InFeed2:upward(1)
 indogamers.com###IklanIDGS
 sokuja.uk###OmgjLQi
 utusan.com.my###Taboola_widget
@@ -499,9 +491,7 @@ nontonme.com##.banners
 okezone.com##.bannertopcenter
 budiarto.id##.bausastra-ads
 detik.com##.bb_banner
-grid.id#?#*:matches-css-before(content: "advertisement")
 tribunnews.com##.belanja-picks
-manganime.live##.berlangganan-500
 suara.com##.bg-ads-sticky-side
 suara.com##.bg-ads-sticky-top
 kinitv.com##.bg-gray-100:has(.adunitContainer)
@@ -868,19 +858,20 @@ hitekno.com##.placeholder_small
 hrv.okestream365.xyz##.player-button-ad
 juragan.film##.pop-overlay
 hrv.okestream365.xyz,juragan.film##.popbox
-nomat.shop,nomat.top,nomat.world##.popup.show
+nomat.top,nomat.world##.popup.show
 kompasiana.com,tribunnews.com##.popupbb-overlay
 viva.co.id##.portlet.sideskycrapper
 koransulindo.com##.post-banner
 pikiran-rakyat.com##.prads
 kompas.com##.premium_div
+tokopedia.com#?#.product-card:has(span:has-text(/^Ad$/))
 blibli.com##.product__card:has(.product__tag__ads)
 cna.id##.programtic-ads
 bolasport.com,grid.id,gridoto.com,kompas.com,kompasiana.com,sonora.id,tribunnews.com##.pushdown-banner
 fimela.com##.py-4.banner
 beautyjournal.id##.r-1mi0q7o.r-sax9pr.r-14lw9ot.css-175oi2r
 beautyjournal.id##.r-1ut4w64.r-14lw9ot.css-175oi2r
-otomania.com##.r-ads
+www.gridoto.com##.r-ads
 metrotvnews.com##.rails_left, .rails_right, .footer_sticky
 zonasi.id##.ray-floating-ads-container
 okezone.com##.rc-ad-300x250
@@ -1072,43 +1063,39 @@ jawapos.com##[style^="height"][style$="align-items: center;"]
 insertlive.com##[style^="padding-top:16px;margin-bottom:24px;"]
 yasir252.com##a#download-link[rel]
 idxx1.*##a.bnner
-semarangkota.com##a.thirstylink
 yasir252.com##a.tombol-link[href][target][rel]
 tokopedia.com##a[data-testid="lnkProductContainer"]:has(img[alt^="topads"])
-westmanga.info##a[href="https://klik.fun/Kp7S5"]
+westmanga.site##a[href="https://klik.fun/Kp7S5"]
 mypt3.com##a[href][target="_blank"] > img
 timesindonesia.co.id##a[href^="//ads-track.times.co.id"]
-bagas31.com##a[href^="http://anizan.slask.pl/go.php"]
-01nonton.com,bioskop45.com,drakorindo.tv,indomv.net,nekopoi.care,nonton33.net,nonton789.com,nontonsub.com,zonabola.id##a[href^="http://bit.ly/"]
+jalantikus.com##a[href^="http://anizan.slask.pl/go.php"]
+01nonton.com,indomv.net,nekopoi.care,nonton789.com,zonabola.id##a[href^="http://bit.ly/"]
 kazefuri.web.id##a[href^="http://cocobet."]
-nontoncinema.org##a[href^="http://referral."]
 hotabis.com##a[href^="http://www.pembesar-vimax-herbal.com/"]
-animeindo.co,eka.web.id,filmbioskop21.com,kazefuri.web.id,mangaku.in,mangashiro.net,nontonbioskop21.org,nontonsub.com##a[href^="https://bit.ly/"]
-awsubs.id,bioskop45.com,drakorindo.tv,nonton33.net##a[href^="https://goo.gl/"]
+animeindo.co,eka.web.id,auronbottle.com,kazefuri.web.id,mangashiro.net,nontonbioskop21.org##a[href^="https://bit.ly/"]
+awsubs.id##a[href^="https://goo.gl/"]
 komikindo.co##a[href^="https://shope.ee/"]
 thebalitimes.com##a[href^="https://www.amazon.com/s"]
 otakudesu.pro##a[rel^="nofollow noopener"] > img[src$=".gif"]
 reborn.layarwibu.com##a[rel~="sponsored"]
 republika.co.id##a[style="width: 100%; height: 100%; display: block; position: fixed; z-index: 1"]
-gudangmovies21.chat,juragan.film,kawanfilm21.co##a[target*="blank"]:has(> img)
+juragan.film,kawanfilm21.co##a[target*="blank"]:has(> img)
 tempo.co##article .w-\[300px\].overflow-hidden
 tempo.co##article .w-full.h-\[250px\].max-w-\[470px\].relative
 investor.id##body > .w-100.d-flex
 playcdn.de,videonode.de##body > a[target="_blank"]
 detik.com##body > div[id^="div-gpt-ad-"]
-tempo.co##body:remove-class(pad-apps)
 jawapos.com##button[aria-label="Tutup Iklan"]
-gigapurbalingga.net,kuyhaa-me.com,lk21official.cc##center
+www.kuyhaa.me##center
 klikseru.*##center img[width="728"][height="70"]
+cari.com.my#?#center:has-text(ADVERTISEMENT)
 suara.com##div#adds-top
 fortuneidn.com,ggwp.id,idntimes.com,popbela.com,popmama.com##div#ads-infeed
 motorplus-online.com##div#composite-container
 awsubs.*,nimeindo.*##div#popupAd
-smartphoneku.com##div.ad-before
 herworld.co.id##div.ads-belt
 bolasport.com,grid.id,gridoto.com,juara.net,kompasiana.com##div.ads-inf-box
 nextren.grid.id##div.banner-r
-shinigami.asia,shinigami.mx##div.col-span-2.md\:col-span-4.lg\:col-span-6 > .mx-auto.container > .gap-4.md\:gap-4.md\:grid-cols-2.grid-cols-1.grid
 indoxx1.*##div.content-kuss
 bolasport.com##div.content_footer--list:nth-of-type(2)
 komikcast.*##div.fixed.z-50.-translate-x-1\/2
@@ -1134,7 +1121,6 @@ kompas.com##div:has( > #gpt-passback)
 inews.id##div:has( > [id^="div-gpt-ad"])
 katadata.co.id##div:has( > [id^="div-gpt-ad"][class^="paralax"])
 blokbojonegoro.com##div:has( > img[alt="Space Iklan"])
-beritasatu.com,investor.id,jakartaglobe.id#?#div:matches-css(text-align: center):has-text(/adv/i)
 samehadaku.*##div[class*="player-iklan"]
 voratoon.*##div[class^="ad-slot"]
 nontonanimeid.*##div[class^="adspost"]
@@ -1150,13 +1136,16 @@ kuyhaa.me##div[data-nosnippet] a[target="_blank"] input[type="image"]
 tokopedia.com##div[data-ssr="findProductSSR"]:has(span[data-testid="lblTopads"])
 tokopedia.com##div[data-ssr="findProductSSR"]:has(span[data-testid="linkProductTopads"])
 tokopedia.com##div[data-testid="CPMWrapper"]
+tokopedia.com#?#div[data-testid="divCarouselProduct"]:has(span:has-text(/^Ad$/))
 tokopedia.com##div[data-testid="divProduct"]:has(span[data-testid="icnHomeTopadsRecom"])
 tokopedia.com##div[data-testid="divProductWrapper"]:has(span[data-testid="divSRPTopadsIcon"])
 tokopedia.com##div[data-testid="featuredShopCntr"]
+tokopedia.com#?#div[data-testid="lazy-frame"]:has(span:has-text(/^Ad$/))
 tokopedia.com##div[data-testid="lazy-frame"]:has(span[data-testid="lblProdTopads"])
 tokopedia.com##div[data-testid="master-product-card"]:has(span[data-testid^="linkProductTopads"])
 tokopedia.com##div[data-testid="topadsCPMWrapper"]
 beritaharian.sg##div[data-testid=advertisement-element]
+tokopedia.com#?#div[data-testid^="divProductRecommendation"]:has(span:has-text(/^Ad$/))
 tokopedia.com##div[data-testid^="divProductRecommendation"]:has(span[data-testid="icnHomeTopadsRecom"])
 rasa.my##div[data-ub-carousel]
 jawapos.com##div[id="ads-leaderboard1-x"]
@@ -1257,19 +1246,11 @@ emitennews.com##.ads-landscape-1
 emitennews.com##.ads-square-1
 emitennews.com##ins.adsbygoogle
 detik.com###adv-caption-lead
-matamata.com#?##div-ad-center_belt:upward(1)
 bolatimes.com,dewiku.com,guideku.com,himedik.com,hitekno.com,matamata.com,mobimoto.com,suara.com##div[style*="min-height: 100px"]:has(> div[id^="div-ad-"])
 cnnindonesia.com###megabillboard-desktop
 cnnindonesia.com##.parallax1
 cnnindonesia.com##.text-center:has(> #div-gpt-ad-1568093263740-0)
 cnnindonesia.com##div[style*="position: fixed"][style*="top: 0"]:has([id^="div-gpt-ad-"])
-komikstation.com##a[href="https://cutt.ly/komikstation"]
-komikstation.com##a[href^="https://campaign.akseskdslot.net/"]
-komikstation.com##a[href^="https://cutt.ly/KyUBwroK"]
-komikstation.com##a[href^="https://pakdeslotmaxwin.com/"]
-komikstation.com##img[src^="https://klikcdn.com/"]
-komikstation.com##.code-block:has(a[href^="https://cutt.ly/"])
-komikstation.com##div:has(> a > img[src^="https://klikcdn.com/"])
 malangterkini.id##.banner.section
 malangterkini.id#?#div:has(> font[size="1"]:has-text(Advertisement))
 malangterkini.id##table[style="background-color:#e5e5e5"]
@@ -1300,6 +1281,7 @@ narasininja.net##div:has(> a[href^="https://www.google.com/search?q=katsu5"])
 gendis.id##div[data-type="_mgwidget"]
 gendis.id##.td-a-ad:empty
 gendis.id##.td-a-ad:has(> [data-type="_mgwidget"])
+gendis.id#?#style:has-text(mgwidget)
 tafsirweb.com###promo-overlay
 tafsirweb.com###popup-promo-banner
 tafsirweb.com###popup-promo-box
