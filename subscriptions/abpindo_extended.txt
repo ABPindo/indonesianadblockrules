@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612251127
+! Version: 202612251254
 ! Title: ABPindo - Extended
 ! Description: Testing unsafe rules that may break certain websites, contain deleted filters/domains, and may reappear.
-! Last modified: 25 Dec 2026 11:27 UTC
+! Last modified: 25 Dec 2026 12:54 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -17,46 +17,11 @@
 ! --- Sub-category: Ad, Tracking & Analytics Domains ---
 ! --- Sub-category: Popup & Redirection Domains ---
 ||adreviewcamp.com^$third-party
-||ads-link.net^$third-party
-||adscpm.site^$third-party
-||adshost.site^$third-party
-||adtimeselaras.com^$third-party
-||herdethi.net^$third-party
-||iklangratis88.com^$third-party
-||iklantop.net^$third-party
-||indoadsnet.com^$third-party
-||indofreeads.com^$third-party
-||istanaiklan.com^$third-party
-||iupqelechcmj.com^$popup,third-party
-||javaiklan.com^$third-party
-||jjekxle.com^$third-party
-||juruiklan.com^$third-party
-||kdbumyha.com^$popup
-||kotaksilver.casa^$third-party
-||kozoysnsx.com^$popup
-||lapak-online.net^$popup,third-party
-||ld82ydd.com^$popup
-||leoceran.pw^$third-party
-||lpaizureik.com^$popup
-||lsgqlgoc.com^
-||luven.xyz^$popup
-||masteriklan.net^$third-party
 ||onclkds.com^$popup,third-party
-||pasariklanbaris.com^$third-party
 ||rajatraffic.com^$third-party
-||sentrapromosi.com^$third-party
 ||serbapromo.com^$third-party
-||situsiklanbaris.com^$third-party
-||suryaiklan.com^$third-party
-||weblogiklan.com^$third-party
 ! --- Sub-category: Malicious/Unwanted Scripts, Images & Content ---
-||img.topddl.net^$image,domain=nanimex.com
-||indoforum.top/banners/
 ! --- Sub-category: Site-Specific Hiding Rules ---
-nontonserial.com###fatas
-remo-xp.com###float-left
-remo-xp.com###float-right
-senimovie.info##.rsABlock
 ! --- Category: Exception & Whitelist Rules ---
 ! https://github.com/ABPindo/indonesianadblockrules/pull/833
 ! Caution: These are broad rules with a high risk of breaking websites or causing false positives. They are included for testing as they may still be effective on Indonesian websites.
