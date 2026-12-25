@@ -27,3 +27,5 @@
 ||cableav.video/go/ad/
 ||cableav.video/static/js/popunder.js
 ||sjav.net/storage/ads/
+||api.bokepi.com/wp-content/uploads/*/Ads-300.gif$image
+||bokepi.com/banners/Ads-*.gif$image
