@@ -6,7 +6,6 @@ nekopoi.*###HTML1
 nekopoi.*###HTML9
 dutasex.*,perawanbokep.*###ads
 pemersatufun.com###advertisement
-bintangmawar.net###bmpop_adpB
 pemersatufun.*###btasd
 kebokepanku.com###close-floatadsbawah
 pemersatufun.*###deskadmiddle
@@ -23,7 +22,7 @@ asupan.tokyo,bokepking.*,kingbokep.*,simontok.vu###floating-bottom
 asupan.tokyo,bokepking.*,kingbokep.*,simontok.vu###floating-top
 ayas.top###floating-top-banner
 kayatan.vip###floatingBanner
-ruangbokep.*,streamingbokeponline.*###floating_bot
+ruangbokep.*###floating_bot
 tempatbokep.com###global-promo-wrapper
 rumahparaperjaka.*###modal
 pemersatu.top,pemersatudotfun.com,pemersatufun.*###myDiv
@@ -33,8 +32,8 @@ asiasizzle.com,flickerlust.com,indoxxihot.com,markasfilmhot.com###popup-banner-o
 mlyuk.pro###popupBanner
 artisbokep.*,republikbokep.*,xbokepin.*###popupBannerOverlay
 kelasmalam.net###promo-after-lapor
-46.166.167.16,semprot.com,semprotku.com###semprotpokemon_3
-46.166.167.16,semprot.com,semprotku.com###semprotpokemon_4
+semprot.com,semprotku.com###semprotpokemon_3
+semprot.com,semprotku.com###semprotpokemon_4
 bokepvir.*###sticky-banner
 komikdewasa.*,komikremaja.*,kumapoi.cc,kumapoi.me,manhwaindo.*,pemersatu.*###teaser3
 hencop.com###teaser7
@@ -93,7 +92,7 @@ bokep234.*##.jwp-ad-video
 pemersatu.top,pemersatudotfun.com,pemersatufun.*##.kamucurang-fader:style(display: none !important;)
 pemersatu.top,pemersatudotfun.com,pemersatufun.*##.kamucurang:style(height: auto !important; overflow: visible !important; background-color: transparent !important;)
 manhwaindo.*##.klan
-v222.filmjepang.video,javsubid.sx,komik18.*,komikdewasa.*,komikremaja.*,kumapoi.cc,lendirpedia.*,mangasusuku.com,manhwaindo.*,manhwaland.land,manhwaland.mom,www.seroja189.org,pascol.*,skandalpedia.*,starjepang.*##.kln
+v222.filmjepang.video,javsubid.sx,komik18.*,komikdewasa.*,komikremaja.*,kumapoi.cc,lendirpedia.*,mangasusuku.com,manhwaindo.*,manhwaland.mom,www.seroja189.org,pascol.*,skandalpedia.*,starjepang.*##.kln
 areakomik.com##.komik-card.native-ad-slot
 krx18.com##.krx-banners
 nekopoi.care##.leftarea
@@ -114,8 +113,6 @@ tantecentil.fans##.popup-overlay
 bokepindo.*##.pos-bottom.widget-float
 bokepindo.*##.pos-top.widget-float
 csnbiru.blog##.preroll-ad-container
-sangevip.com##.promo-banner
-indo18plus.com##.promo-videos
 video.pemersatu.org##.pvs-ad
 xbokepin.*##.rbdb-overlay
 18subindo.com##.request-warning-bubble
@@ -152,7 +149,6 @@ bokep360.*##a[href*="gamdom"]
 kayatan.vip##a[href="/network"]
 doujin.desu.xxx##a[href][target="_blank"] > img
 semprot.com,semprotku.com##a[href^="http://bit.ly/"]
-nokephub.com##a[href^="https://genec77.space/"]
 anoboy.*,manhwadesu.im,manhwadesu.org##a[href^="https://klik.gg/"]
 18subindo.com##a[href^="https://tinyurl.com/"]
 kebokepanku.com##a[id="tracking-url"][target="_blank"]

@@ -180,7 +180,7 @@ yummy.co.id###idn_ads_bottom_sticky
 jpnn.com###iftop + div
 lihat.co.id###iklan-dalam-postingan-300
 tafsirweb.com###iklanACT
-bola.com,bola.net,dream.co.id,fimela.com,kapanlagi.com,liputan6.com,merdeka.com,otosia.liputan6.com###in-image-ads
+bola.com,bola.net,dream.co.id,fimela.com,kapanlagi.com,liputan6.com,merdeka.com###in-image-ads
 jawapos.com,mamikos.com###in_image
 republika.co.id###inscroll-banner-home
 detik.com###inventory-p5
@@ -319,12 +319,12 @@ theasianparent.com##.adcore-height-50
 file.rocks##.add
 bolatimes.com,guideku.com,hitekno.com,matamata.com,suara.com##.adds-top.add
 serialmovieislami.com##.adore-adver
-akurat.co,arahpandang.com,aspirasiku.id,ayobandung.com,ayobogor.com,ayojakarta.com,cosmicscans.*,dapurpacu.com,download-lagu-mp3.com,filmapik.*,gridoto.com,harianjogja.com,hops.id,industry.co.id,inidata.id,jatimnetwork.com,jawapos.com,jmnews.id,juara.net,katadata.co.id,kilat.com,kompas.com,koran-jakarta.com,masagipedia.com,metrotvnews.com,muslimterkini.id,okezone.com,pikiran-rakyat.com,rejogja.republika.co.id,republika.co.id,samehadaku.*,sapos.co.id,tempo.co,terasjakarta.id,thesmartlocal.my,timenews.co.id,unews.id,www.melintas.id,zonajakarta.com##.ads
+akurat.co,arahpandang.com,aspirasiku.id,ayobandung.com,ayobogor.com,ayojakarta.com,cosmicscans.*,dapurpacu.com,download-lagu-mp3.com,filmapik.*,gridoto.com,harianjogja.com,hops.id,industry.co.id,inidata.id,jatimnetwork.com,jawapos.com,jmnews.id,juara.net,katadata.co.id,kilat.com,kompas.com,koran-jakarta.com,masagipedia.com,metrotvnews.com,muslimterkini.id,okezone.com,pikiran-rakyat.com,republika.co.id,samehadaku.*,sapos.co.id,tempo.co,terasjakarta.id,thesmartlocal.my,timenews.co.id,unews.id,www.melintas.id,zonajakarta.com##.ads
 arahpandang.com##.ads--stick-parent
 arahpandang.com##.ads--stick-parent-250px
 kilat.com,zonajakarta.com##.ads--stick-parent-400px
-rejogja.republika.co.id,republika.co.id##.ads-120__left
-rejogja.republika.co.id,republika.co.id##.ads-120__right
+republika.co.id##.ads-120__left
+republika.co.id##.ads-120__right
 republika.co.id##.ads-160
 republika.co.id##.ads-160-600
 republika.co.id##.ads-300-video
@@ -375,7 +375,7 @@ marketeers.com##.adsMarketeers
 inews.id##.adsPlacement
 kompasiana.com##.adsRail
 kompasiana.com##.adsReservebox
-rejogja.republika.co.id,republika.co.id##.ads_160x600
+republika.co.id##.ads_160x600
 republika.co.id##.ads_970x250
 beritajogja.com,indonesians.id,jmnews.id##.ads__box
 bolasport.com,gridoto.com,motorplus-online.com##.ads__boxr
@@ -500,7 +500,6 @@ oploverz.*##.bg-opacity-70.bg-black.rounded-lg
 bharian.com.my##.bh-ad
 ceklissatu.com,goaceh.id,infotangerang.co.id,infotangerang.id##.billboard
 cnnindonesia.com,detik.com##.billboard-top
-detik.com,cnnindonesia.com##.billboard-top
 thevocket.com##.billboard-wrap
 bisnis.com##.billboardBig.billboard
 bisnis.com##.billboardBottom
@@ -670,7 +669,7 @@ gosulut.id##.gmr-share-popup
 vnn.co.id##.googlepublisherads
 delik.tv,realitakita.com##.gpt-ad-inner
 kompas.com##.gramedia__gate
-komikcast.*,komikcast01.*,komikcast02.*,komikindo.*,komikindo1.*,komikindo3.*,komikindo4.*##.gulai_asam_manis
+komikcast.*,komikcast01.*,komikcast02.*,komikindo.*,komikindo1.*,komikindo4.*##.gulai_asam_manis
 marketeers.com##.h-\[110px\]
 cubmu.com##.h-\[250px\].w-\[300px\]
 marketeers.com##.h-\[260px\]
@@ -743,7 +742,7 @@ kompas.com##.kgnw-modal-ads
 kompas.com##.kgnw-modal-adswrap
 kontan.co.id##.kiri-det-desk
 apk.miuiku.com##.klikdisini
-ainzscans.net,alqanime.*,anichin.*,animekompi.*,awsubs.*,cosmicscans.*,ikiru.one,x6.sokuja.uk,isekaisubs.web.id,kazefuri.*,kiryuu01.com,kiryuu02.*,komikcast.*,komikcast01.*,komikcast02.*,komikcast03.*,komikindo.*,komikindo1.*,komikindo3.*,komikindo4.*,komikstation.co,komiktap.info,komiku.*,kuronime.*,movieku.*,nimeindo.*,oploverz.*,samehadaku.*##.kln
+ainzscans.net,alqanime.*,anichin.*,animekompi.*,awsubs.*,cosmicscans.*,ikiru.one,x6.sokuja.uk,isekaisubs.web.id,kazefuri.*,kiryuu01.com,kiryuu02.*,komikcast.*,komikcast01.*,komikcast02.*,komikindo.*,komikindo1.*,komikindo4.*,komikstation.co,komiktap.info,komiku.*,kuronime.*,movieku.*,nimeindo.*,oploverz.*,samehadaku.*##.kln
 soulscans.my.id##.kln.blox
 faktabali.com##.ktzsingle-bannerright
 kontan.co.id##.kus
@@ -909,7 +908,7 @@ metrotvnews.com##.showcase
 delikasia.com##.side_float
 listrikindonesia.com##.sidebar-ads-group
 wowkeren.com##.sidebar-box[style]
-www.seputarforex.org,seputarforex.org##.siklmax
+seputarforex.org##.siklmax
 delik.tv,realitakita.com##.site-sticky-bottom
 ninemanga.com##.sitemaji_banner
 satujuang.com##.sj-ads-parallax-wrap
@@ -1208,9 +1207,6 @@ bacamanga.io##.bm-ad
 animekompi.sbs###teaser3[style="width: 100%;text-align: center;display: scroll;position:fixed;bottom: 0;margin: 0 auto;z-index: 103; "]
 animekompi.sbs##img[alt="bengkulutoto" i]
 anoboy.gg##html > div[style="position: fixed; inset: 0px; z-index: 2147483647; pointer-events: auto;"]
-juragan.film##.idmuvi-afterplayer
-juragan.film##.idmuvi-topplayer
-juragan.film##a[target*="blank"]:has(> img)
 kiryuu.io##.ads-chapter-0
 kiryuu.io##.ads-header-1
 kuronime.sbs###aiklantengah
@@ -1223,9 +1219,6 @@ tabloidsenayan.com##.ts-netad
 tabloidsenayan.com##.sidebar-item-ads
 shinigami.*##.bg-base-card:has(> a > img[alt*="-ad-"])
 shinigami.*,shinigamitoon.*##a[target*="blank"]:has(> img)
-tv.sobatkeren21.ink##.idmuvi-topbanner-aftermenu
-tv.sobatkeren21.ink##.idmuvi-banner-aftercontent
-tv.sobatkeren21.ink##.idmuvi-floatbanner
 tv.sobatkeren21.ink##.cm-popup-modal
 tv.sobatkeren21.ink##a[target*="blank"]:has(> img)
 emitennews.com##.popup-ads
@@ -1303,14 +1296,7 @@ doroni.me,doronime.id##.Content__banner
 doroni.me,doronime.id##.Fixed
 doroni.me,doronime.id##a[target*="blank"] > picture
 doroni.me,doronime.id##a[target*="blank"]:has(> img)
-jurnalfaktual.id##.ad-wrap
-jurnalfaktual.id##.top-site-ad
-jurnalfaktual.id##.f-slideup
-jurnalfaktual.id##.widget-ad-script
-jurnalfaktual.id##.elementor-widget-foxiz-ad-script
 layarwarna21.se###bannerplayer-wrap
-layarwarna21.se##.idmuvi-topbanner-aftermenu
-layarwarna21.se##.idmuvi-floatbanner
 slurr.my.id##a[href^="https://scratchy-trick.com/"]
 semikeren.site###filmoncereklam
 samehadaku.*##.ads-grid-wrapper
