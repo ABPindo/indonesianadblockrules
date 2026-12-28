@@ -1,1 +1,8 @@
 # Dead domains - cleared after import on 2026-12-15
+
+# 2026-12-28 tier-1 dead (jurnalfaktual.id DNS 000)
+jurnalfaktual.id##.ad-wrap
+jurnalfaktual.id##.top-site-ad
+jurnalfaktual.id##.f-slideup
+jurnalfaktual.id##.widget-ad-script
+jurnalfaktual.id##.elementor-widget-foxiz-ad-script
