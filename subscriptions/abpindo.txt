@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612280010
+! Version: 202612280150
 ! Title: ABPindo
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia.
-! Last modified: 28 Dec 2026 00:10 UTC
+! Last modified: 28 Dec 2026 01:50 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -10078,6 +10078,7 @@ pemersatu.top,pemersatudotfun.com,pemersatufun.*##.siapakita:style(display: none
 javsubid.sx##.sidebar-ads
 podjav.tv##.sidebar-box:has(> div[data-banner-id])
 bokepinaja.com,newbokepapp.site##.simple-banner
+shirodoujin.com##.site-placement
 csnbiru.blog##.skip-ad-btn
 crotpedia.net##.sticky-ad
 lendirpedia.*,pascol.*##.teaser3
@@ -10132,6 +10133,7 @@ hentaisubindo.net##div.pf-ad-bait:style(display: block !important; height: 1px !
 asiasizzle.com##div.popup-banner-content
 asiasizzle.com##div.popup-banner-grid
 bokepi.com##div:has(> a[href^="https://tuanmuda88baja.com/"]):style(display: none !important;)
+shirodoujin.com##div[aria-hidden].adsbox:style(display: block !important; visibility: visible !important; opacity: 1 !important;)
 indoporntube.com##div[class*="backdrop-blur-sm"]
 indoporntube.com##div[class*="min-h-[80px]"]:has(> a[href^="https://funtret.id"])
 nekopoi.care##div[class^="adsgen"] iframe
