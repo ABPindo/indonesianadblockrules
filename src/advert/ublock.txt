@@ -99,3 +99,5 @@ grid.id#?#*:matches-css-before(content: "advertisement")
 tempo.co##body:remove-class(pad-apps)
 beritasatu.com,investor.id,jakartaglobe.id#?#div:matches-css(text-align: center):has-text(/adv/i)
 matamata.com#?##div-ad-center_belt:upward(1)
+
+||1a-1791.com/video/$media,redirect=noopmp4-1s,domain=anichin.*

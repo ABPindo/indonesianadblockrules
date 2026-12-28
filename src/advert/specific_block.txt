@@ -23,7 +23,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 ||bacasaja.id/assets/img/ad_banner.webp$image
 ||beritabaru.news/sc/detect-click.js
 ||bioskopxxi.*/wp-content/uploads/*.gif$image
-||bk21.net/*.gif$image$domain=juragan.film
+||bk21.net/*.gif$image,domain=juragan.film
 ||budiarto.id/bausastra/assets/img/*.jpg
 ||budiarto.id/bausastra/assets/img/banner
 ||cakrawalanews.co.id/images/banner/$image

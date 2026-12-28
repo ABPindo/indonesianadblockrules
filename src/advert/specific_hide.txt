@@ -1321,3 +1321,6 @@ oploverz.*##div[class^="sgpb-main-popup-data-container"]
 ylnime.com##.ylnime-ad-mid-grup
 ylnime.com##.ylnime-ad-wrapper
 samehadaku.*###dontfoid
+
+unyil.net###float-atas
+pukihot.surf##a[target*="blank"]:has(img)
