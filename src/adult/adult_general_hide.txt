@@ -3938,3 +3938,10 @@
 ##[href^="https://4veee.com/"]
 ##[href^="http://bit.ly/sobatkeren21"]
 ##[href^="http://rebrand.ly/sobatkeren21"]
+
+##.happy-footer-mobile
+##.happy-header
+##.happy-header-mobile
+##.happy-sidebar
+##.happy-under-player
+##.happy-under-player-mobile
