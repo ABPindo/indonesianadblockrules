@@ -1,7 +1,7 @@
-# Version: 202612251254
+# Version: 202612280010
 # Title: ABPindo (hosts + adult)
 # Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-# Last modified: 25 Dec 2026 12:54 UTC
+# Last modified: 28 Dec 2026 00:10 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -159,6 +159,7 @@ server=/actionpoker.com/
 server=/adroitdeceitcongestion.com/
 server=/ads.kelasmalam.net/
 server=/afapoker.com/
+server=/agentogelresmi.com/
 server=/ajar-poet.com/
 server=/aksesin.top/
 server=/akseskaiko.cam/
@@ -186,6 +187,7 @@ server=/bbm88.org/
 server=/bebasjudi.com/
 server=/belitogel.com/
 server=/beritaagenjudi.com/
+server=/bermainjudibola.com/
 server=/bio.wgauhh.xyz/
 server=/biotogel.com/
 server=/bisnis4d.bio/
@@ -194,7 +196,9 @@ server=/bmbg.web.id/
 server=/bojo.rajatravel.online/
 server=/breedsmuteexams.com/
 server=/buffermotivatorsuffice.com/
+server=/bukutogel.com/
 server=/bursajudibola.com/
+server=/caramenangjudibola.com/
 server=/caramenangtogel.com/
 server=/casinoclubpoker.com/
 server=/cdn.assetcsn.site/
@@ -239,6 +243,7 @@ server=/getandplay.web.id/
 server=/goldentigerpoker.com/
 server=/goldentoto.com/
 server=/goldtoto.com/
+server=/hasiltogel.club/
 server=/histats.com/
 server=/hokijudi99.com/
 server=/hokitogel.com/
@@ -272,6 +277,7 @@ server=/lockerimage.com/
 server=/login.ashk7.com/
 server=/lotospoker.com/
 server=/macory.com/
+server=/mainjudiinternet.com/
 server=/mansionpoker.com/
 server=/markastogel.com/
 server=/masterjudi.blog.com/
@@ -303,6 +309,7 @@ server=/onlinepoker66.com/
 server=/orangarab.fun/
 server=/ozlinedsp.com/
 server=/pacificpoker.com/
+server=/perjudianonline.com/
 server=/pkr-88.com/
 server=/planettoto.com/
 server=/playpokeronline.com/
@@ -368,9 +375,11 @@ server=/shiokambing2.com/
 server=/shopnoit.com/
 server=/situsdepe4d.site/
 server=/situsdepe4d.space/
+server=/situsjudicasino.com/
 server=/situstogelonline.com/
 server=/socialprooff.com/
 server=/speedcount.co/
+server=/sukajudibola.com/
 server=/sunpoker.com/
 server=/surgajudi.com/
 server=/suvtub.id/
@@ -395,6 +404,7 @@ server=/togel2d.com/
 server=/togel4shared.com/
 server=/togel66.com/
 server=/togel99.com/
+server=/togelanak.com/
 server=/togelangka.com/
 server=/togelcenter.com/
 server=/togelgame.150m.com/
@@ -411,6 +421,8 @@ server=/totalpoker.com/
 server=/toto13.com/
 server=/totobet24.com/
 server=/totobet4d.com/
+server=/totojitu2.com/
+server=/totojt.com/
 server=/totomaster.com/
 server=/truepoker.com/
 server=/tuanmuda88baja.com/
@@ -423,6 +435,7 @@ server=/videopoker.com/
 server=/vm.beeteam368.net/
 server=/warungjudi.com/
 server=/warungpoker.com/
+server=/webagenjudi.com/
 server=/webjudionline.com/
 server=/webjuditerpercaya.com/
 server=/websitejudi.com/

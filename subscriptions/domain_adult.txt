@@ -1,7 +1,7 @@
-# Version: 202612251254
+# Version: 202612280010
 # Title: ABPindo (hosts + adult)
 # Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-# Last modified: 25 Dec 2026 12:54 UTC
+# Last modified: 28 Dec 2026 00:10 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -159,6 +159,7 @@ actionpoker.com
 adroitdeceitcongestion.com
 ads.kelasmalam.net
 afapoker.com
+agentogelresmi.com
 ajar-poet.com
 aksesin.top
 akseskaiko.cam
@@ -186,6 +187,7 @@ bbm88.org
 bebasjudi.com
 belitogel.com
 beritaagenjudi.com
+bermainjudibola.com
 bio.wgauhh.xyz
 biotogel.com
 bisnis4d.bio
@@ -194,7 +196,9 @@ bmbg.web.id
 bojo.rajatravel.online
 breedsmuteexams.com
 buffermotivatorsuffice.com
+bukutogel.com
 bursajudibola.com
+caramenangjudibola.com
 caramenangtogel.com
 casinoclubpoker.com
 cdn.assetcsn.site
@@ -239,6 +243,7 @@ getandplay.web.id
 goldentigerpoker.com
 goldentoto.com
 goldtoto.com
+hasiltogel.club
 histats.com
 hokijudi99.com
 hokitogel.com
@@ -272,6 +277,7 @@ lockerimage.com
 login.ashk7.com
 lotospoker.com
 macory.com
+mainjudiinternet.com
 mansionpoker.com
 markastogel.com
 masterjudi.blog.com
@@ -303,6 +309,7 @@ onlinepoker66.com
 orangarab.fun
 ozlinedsp.com
 pacificpoker.com
+perjudianonline.com
 pkr-88.com
 planettoto.com
 playpokeronline.com
@@ -368,9 +375,11 @@ shiokambing2.com
 shopnoit.com
 situsdepe4d.site
 situsdepe4d.space
+situsjudicasino.com
 situstogelonline.com
 socialprooff.com
 speedcount.co
+sukajudibola.com
 sunpoker.com
 surgajudi.com
 suvtub.id
@@ -395,6 +404,7 @@ togel2d.com
 togel4shared.com
 togel66.com
 togel99.com
+togelanak.com
 togelangka.com
 togelcenter.com
 togelgame.150m.com
@@ -411,6 +421,8 @@ totalpoker.com
 toto13.com
 totobet24.com
 totobet4d.com
+totojitu2.com
+totojt.com
 totomaster.com
 truepoker.com
 tuanmuda88baja.com
@@ -423,6 +435,7 @@ videopoker.com
 vm.beeteam368.net
 warungjudi.com
 warungpoker.com
+webagenjudi.com
 webjudionline.com
 webjuditerpercaya.com
 websitejudi.com

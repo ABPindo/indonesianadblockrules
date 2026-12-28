@@ -1,7 +1,7 @@
-# Version: 202612251254
+# Version: 202612280010
 # Title: ABPindo (hosts + adult)
 # Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-# Last modified: 25 Dec 2026 12:54 UTC
+# Last modified: 28 Dec 2026 00:10 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -159,6 +159,7 @@ address=/actionpoker.com/0.0.0.0
 address=/adroitdeceitcongestion.com/0.0.0.0
 address=/ads.kelasmalam.net/0.0.0.0
 address=/afapoker.com/0.0.0.0
+address=/agentogelresmi.com/0.0.0.0
 address=/ajar-poet.com/0.0.0.0
 address=/aksesin.top/0.0.0.0
 address=/akseskaiko.cam/0.0.0.0
@@ -186,6 +187,7 @@ address=/bbm88.org/0.0.0.0
 address=/bebasjudi.com/0.0.0.0
 address=/belitogel.com/0.0.0.0
 address=/beritaagenjudi.com/0.0.0.0
+address=/bermainjudibola.com/0.0.0.0
 address=/bio.wgauhh.xyz/0.0.0.0
 address=/biotogel.com/0.0.0.0
 address=/bisnis4d.bio/0.0.0.0
@@ -194,7 +196,9 @@ address=/bmbg.web.id/0.0.0.0
 address=/bojo.rajatravel.online/0.0.0.0
 address=/breedsmuteexams.com/0.0.0.0
 address=/buffermotivatorsuffice.com/0.0.0.0
+address=/bukutogel.com/0.0.0.0
 address=/bursajudibola.com/0.0.0.0
+address=/caramenangjudibola.com/0.0.0.0
 address=/caramenangtogel.com/0.0.0.0
 address=/casinoclubpoker.com/0.0.0.0
 address=/cdn.assetcsn.site/0.0.0.0
@@ -239,6 +243,7 @@ address=/getandplay.web.id/0.0.0.0
 address=/goldentigerpoker.com/0.0.0.0
 address=/goldentoto.com/0.0.0.0
 address=/goldtoto.com/0.0.0.0
+address=/hasiltogel.club/0.0.0.0
 address=/histats.com/0.0.0.0
 address=/hokijudi99.com/0.0.0.0
 address=/hokitogel.com/0.0.0.0
@@ -272,6 +277,7 @@ address=/lockerimage.com/0.0.0.0
 address=/login.ashk7.com/0.0.0.0
 address=/lotospoker.com/0.0.0.0
 address=/macory.com/0.0.0.0
+address=/mainjudiinternet.com/0.0.0.0
 address=/mansionpoker.com/0.0.0.0
 address=/markastogel.com/0.0.0.0
 address=/masterjudi.blog.com/0.0.0.0
@@ -303,6 +309,7 @@ address=/onlinepoker66.com/0.0.0.0
 address=/orangarab.fun/0.0.0.0
 address=/ozlinedsp.com/0.0.0.0
 address=/pacificpoker.com/0.0.0.0
+address=/perjudianonline.com/0.0.0.0
 address=/pkr-88.com/0.0.0.0
 address=/planettoto.com/0.0.0.0
 address=/playpokeronline.com/0.0.0.0
@@ -368,9 +375,11 @@ address=/shiokambing2.com/0.0.0.0
 address=/shopnoit.com/0.0.0.0
 address=/situsdepe4d.site/0.0.0.0
 address=/situsdepe4d.space/0.0.0.0
+address=/situsjudicasino.com/0.0.0.0
 address=/situstogelonline.com/0.0.0.0
 address=/socialprooff.com/0.0.0.0
 address=/speedcount.co/0.0.0.0
+address=/sukajudibola.com/0.0.0.0
 address=/sunpoker.com/0.0.0.0
 address=/surgajudi.com/0.0.0.0
 address=/suvtub.id/0.0.0.0
@@ -395,6 +404,7 @@ address=/togel2d.com/0.0.0.0
 address=/togel4shared.com/0.0.0.0
 address=/togel66.com/0.0.0.0
 address=/togel99.com/0.0.0.0
+address=/togelanak.com/0.0.0.0
 address=/togelangka.com/0.0.0.0
 address=/togelcenter.com/0.0.0.0
 address=/togelgame.150m.com/0.0.0.0
@@ -411,6 +421,8 @@ address=/totalpoker.com/0.0.0.0
 address=/toto13.com/0.0.0.0
 address=/totobet24.com/0.0.0.0
 address=/totobet4d.com/0.0.0.0
+address=/totojitu2.com/0.0.0.0
+address=/totojt.com/0.0.0.0
 address=/totomaster.com/0.0.0.0
 address=/truepoker.com/0.0.0.0
 address=/tuanmuda88baja.com/0.0.0.0
@@ -423,6 +435,7 @@ address=/videopoker.com/0.0.0.0
 address=/vm.beeteam368.net/0.0.0.0
 address=/warungjudi.com/0.0.0.0
 address=/warungpoker.com/0.0.0.0
+address=/webagenjudi.com/0.0.0.0
 address=/webjudionline.com/0.0.0.0
 address=/webjuditerpercaya.com/0.0.0.0
 address=/websitejudi.com/0.0.0.0
