@@ -7,7 +7,13 @@
 ##.ads-1xbet
 ##.dominowalet
 ##.happy-footer
+##.happy-footer-mobile
+##.happy-header
+##.happy-header-mobile
 ##.happy-inside-player
+##.happy-sidebar
+##.happy-under-player
+##.happy-under-player-mobile
 ##.happypoker
 ##.judi
 ##.slot-machine-wrapper
@@ -172,6 +178,7 @@
 ##[href="https://klik.gg/anichin"]
 ##[href="https://klik.top/anichinh"]
 ##[href="https://klik.top/anichinid"]
+##[href="https://t.ly/anime-gacorrun"]
 ##[href="https://tinyurl.com/anichin36"]
 ##[href="https://tinyurl.com/anichinhoki"]
 ##[href^="http://1001win.fun"]
@@ -378,6 +385,7 @@
 ##[href^="http://bit.ly/airasiabet"]
 ##[href^="http://bit.ly/duniabet"]
 ##[href^="http://bit.ly/koinslots"]
+##[href^="http://bit.ly/sobatkeren21"]
 ##[href^="http://bl88.club"]
 ##[href^="http://bl88.icu/"]
 ##[href^="http://bla168."]
@@ -1036,6 +1044,7 @@
 ##[href^="http://ratubola."]
 ##[href^="http://ratucapsa.group"]
 ##[href^="http://ratukasino."]
+##[href^="http://rebrand.ly/sobatkeren21"]
 ##[href^="http://remiku."]
 ##[href^="http://restupoker.com"]
 ##[href^="http://rezekibola."]
@@ -1756,6 +1765,7 @@
 ##[href^="https://388baik.com/"]
 ##[href^="https://388hero178.com"]
 ##[href^="https://3mkartu.com"]
+##[href^="https://4veee.com/"]
 ##[href^="https://52.221.82.123/register/"]
 ##[href^="https://52.223.3.189/"]
 ##[href^="https://54.151.184.106/id-ID/Member/Register/"]
@@ -2163,7 +2173,6 @@
 ##[title="albaslot" i]
 ##[title="birutoto" i]
 ##[title="totowin" i]
-##[title^="agen bola terpercaya" i]
 ##[title^="1001win" i]
 ##[title^="1188POKER" i]
 ##[title^="1POKER" i]
@@ -2702,6 +2711,7 @@
 ##[title^="ZOYAQQ" i]
 ##[title^="ZYNGAQQ" i]
 ##[title^="agen bandarq online" i]
+##[title^="agen bola terpercaya" i]
 ##[title^="agen capsa online" i]
 ##[title^="agen capsa" i]
 ##[title^="agen casino terpercaya" i]
@@ -2895,6 +2905,7 @@
 ##[title^="vegas811" i]
 ##[title^="viralQQ" i]
 ##[title^="wahana303" i]
+##a[href^="https://rebrand.ly/pojokan69-update"]
 ##a[title="albaslot" i]
 ##a[title="birutoto" i]
 ##a[title="slot gacor" i]
@@ -2923,10 +2934,8 @@
 ##a[title^="slot gacor" i]
 ##a[title^="togelin" i]
 ##a[title^="totojitu" i]
-##img[alt^="QQangpao" i]
 ##img[alt="Slot777" i]
 ##img[alt="Suroso88" i]
-##img[alt^="agen bola terpercaya" i]
 ##img[alt^="1001win" i]
 ##img[alt^="1188POKER" i]
 ##img[alt^="1POKER" i]
@@ -3512,6 +3521,7 @@
 ##img[alt^="QQJOKER" i]
 ##img[alt^="QQONLINEBET" i]
 ##img[alt^="QQPoker" i]
+##img[alt^="QQangpao" i]
 ##img[alt^="QQasiabet" i]
 ##img[alt^="QQfortuna" i]
 ##img[alt^="QQjelas" i]
@@ -3688,6 +3698,7 @@
 ##img[alt^="agen bola online" i]
 ##img[alt^="agen bola tangkas" i]
 ##img[alt^="agen bola terpecaya" i]
+##img[alt^="agen bola terpercaya" i]
 ##img[alt^="agen capsa online" i]
 ##img[alt^="agen capsa" i]
 ##img[alt^="agen casino online" i]
@@ -3847,7 +3858,6 @@
 ##img[alt^="pacmantoto" i]
 ##img[alt^="percaya4d" i]
 ##img[alt^="permainan judi online" i]
-##a[href^="https://rebrand.ly/pojokan69-update"]
 ##img[alt^="pojokan69" i]
 ##img[alt^="poker indonesia" i]
 ##img[alt^="poker online indonesia" i]
@@ -3934,14 +3944,3 @@
 ##img[title="birutoto" i]
 ##img[title="naga588" i]
 ##img[title="slot gacor" i]
-##[href="https://t.ly/anime-gacorrun"]
-##[href^="https://4veee.com/"]
-##[href^="http://bit.ly/sobatkeren21"]
-##[href^="http://rebrand.ly/sobatkeren21"]
-
-##.happy-footer-mobile
-##.happy-header
-##.happy-header-mobile
-##.happy-sidebar
-##.happy-under-player
-##.happy-under-player-mobile

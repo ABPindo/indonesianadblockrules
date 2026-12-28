@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612280150
+! Version: 202612280152
 ! Title: ABPindo - No Element Hiding
 ! Description: Filter tambahan untuk EasyList memblokir iklan berbahasa Indonesia dan Malaysia, tanpa element hiding. Termasuk filter adult.
-! Last modified: 28 Dec 2026 01:50 UTC
+! Last modified: 28 Dec 2026 01:52 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -356,7 +356,7 @@ $popup,domain=animekompi.*|kiryuu.*|kiryuu03.*|komikstation.co|komikstation.org|
 ||berbagi.app/assets/devtools-detector.$third-party
 ||beritabaru.news/sc/detect-click.js
 ||bioskopxxi.*/wp-content/uploads/*.gif$image
-||bk21.net/*.gif$image$domain=juragan.film
+||bk21.net/*.gif$image,domain=juragan.film
 ||bloggerhub.id/wp-content/uploads/$third-party
 ||brtnetwork.id/wp-content/uploads/$third-party
 ||budiarto.id/bausastra/assets/img/*.jpg
@@ -584,30 +584,44 @@ carisinyal.com##+js(rmnt, script, showModal)
 dodz.pro##+js(set-constant, bait_b3j4hu231, true)
 shinigami.asia,shinigami.mx##+js(set-session-storage-item, showAds, -32767)
 sindonews.com##.content-paralax:style(top: 0!important;)
+pemersatu.top,pemersatudotfun.com,pemersatufun.*##.kamucurang-fader:style(display: none !important;)
+pemersatu.top,pemersatudotfun.com,pemersatufun.*##.kamucurang:style(height: auto !important; overflow: visible !important; background-color: transparent !important;)
 dutaislam.com##.outer-wrapper:style(margin-top:60px!important;)
+hentaisubindo.net##.pf-adblock-wall:style(display: none !important;)
 sukasex.tv##.responsive-player > iframe + div[style*="z-index"]
+pemersatu.top,pemersatudotfun.com,pemersatufun.*##.siapakita:style(display: none !important;)
+csnbiru.blog##.video-wrapper iframe:style(display: block !important;)
+cableav.video##.watch-player:has(> a.play-banner):style(min-height: 0 !important;)
 yummy.co.id#?##IDN_InFeed1:upward(1)
 yummy.co.id#?##IDN_InFeed2:upward(1)
 3gpterbaru.com,duniaseksi.com##^script:has-text(/decodeURIComponent\(escape|fairAdblock/)
 anichin.watch##a:has(img[src$=".gif"])
 anichin.co,idlixku.com##a[target*="blank"]:has(> img)
 beritasatu.com,investor.id,jakartaglobe.id#?#div:matches-css(text-align: center):has-text(/adv/i)
+bokep.pemersatu.top##body.age-gate-open:style(overflow: auto !important;)
+pemersatufun.com##body.gate-open > :not(.age-gate):style(pointer-events: auto !important;)
 detik.com##body.hasBillboard:style(padding-top:0 !important;)
 intip24news.com##body.sticky-header:style(padding: unset!important;)
 tempo.co##body:remove-class(pad-apps)
 arieffservicecenter.com##body:style(overflow: auto !important)
 juragan.film##body:style(overflow: auto !important; position: unset !important; pointer-events: auto !important;)
-emitennews.com##body:style(overflow: auto !important;)
+emitennews.com,hentaisubindo.net,komikpoi.com,rumahparaperjaka.*,sukasex.tv##body:style(overflow: auto !important;)
 cosmicscans.*##body:style(overflow: auto!important; position: unset!important;)
+komikdewasa.art##body:style(padding-top: 0 !important; padding-bottom: 0 !important;)
 cnnindonesia.com##body:style(padding-top: 0 !important;)
 detik.com##body:style(padding-top: 0px !important;)
+shirodoujin.com##div#shirotheme-ad-bait:style(display: block !important; visibility: visible !important; opacity: 1 !important;)
 matamata.com#?##div-ad-center_belt:upward(1)
+hentaisubindo.net##div.pf-ad-bait:style(display: block !important; height: 1px !important;)
+bokepi.com##div:has(> a[href^="https://tuanmuda88baja.com/"]):style(display: none !important;)
 jurnalfaktual.id##google_ads_iframe_test:style(display: block !important;)
 grid.id#?#*:matches-css-before(content: "advertisement")
 detik.com##header.header:style(padding-top:0px!important; margin-bottom:0px!important;)
+pemersatufun.com,pemersatufun.site##html.gate-open,body.gate-open:style(overflow: auto !important;overscroll-behavior: auto !important;pointer-events: auto !important;)
 arieffservicecenter.com##html:style(overflow: auto !important)
 hrv.okestream365.xyz##html:style(overflow: auto !important;)
 cosmicscans.*##html:style(overflow: auto!important; position: unset!important;)
+||1a-1791.com/video/$media,redirect=noopmp4-1s,domain=anichin.*
 ||animeku.org/public/vid/$media,redirect=noopmp4-1s,domain=kuronime.sbs|kuronime.vip
 ||asia9sports.com/wp-content/uploads/$media,redirect=noopmp4-1s,third-party,domain=idlixku.com
 ||dicrotin.sbs/*.mp4$media,redirect=noopmp4-1s,domain=dicrotin.cfd|dicrotin.com|dicrotin.fun|dicrotin.info|dicrotin.space|dicrotin.store
@@ -618,6 +632,7 @@ cosmicscans.*##html:style(overflow: auto!important; position: unset!important;)
 ! Rules using ABP-specific modifiers: rewrite=abp-resource:.
 ! These are excluded from main filter files to keep AGLint strict on common syntax.
 ! --------------------------------------------------------------------------- !
+||1a-1791.com/video/$media,rewrite=abp-resource:blank-mp4,domain=anichin.co|anichin.com|anichin.id|anichin.moe|anichin.video|anichin.xyz
 ||animekompi.sbs/wp-content/uploads/$media,rewrite=abp-resource:blank-mp4,domain=animekompi.sbs
 ||animeku.org/public/vid/$media,rewrite=abp-resource:blank-mp4,domain=kuronime.sbs|kuronime.vip
 ||asia9sports.com/wp-content/uploads/$media,rewrite=abp-resource:blank-mp4,domain=idlixku.com
@@ -4199,9 +4214,9 @@ totojitu.gif|$image
 ||zyngaqq.$image,third-party
 ! *** abpindo:src/adult/adult_specific_block.txt ***
 ||143flix.com/matomo.js$script,domain=kayatan.vip|sebokep.vip
-||1a-1791.com/video/$media,redirect=noopmp4-1s,domain=anichin.*
-||1a-1791.com/video/$media,rewrite=abp-resource:blank-mp4,domain=anichin.*
+||api.bokepi.com/wp-content/uploads/*/Ads-300.gif$image
 ||blogger.googleusercontent.com/img/$image,domain=igodesu.tv
+||bokepi.com/banners/Ads-*.gif$image
 ||cableav.video/go/ad/
 ||cableav.video/static/js/global-popunder.js
 ||cableav.video/static/js/popunder.js

@@ -4,13 +4,18 @@ igo-bokep.*,igobokep.*###GLOBAL-ADS-FLOAT
 igo-bokep.*,igobokep.*###GLOBAL-ADS-OVERLAY
 nekopoi.*###HTML1
 nekopoi.*###HTML9
+vivamaxstream.com###ad-slot-13
+vivamaxstream.com###ad-slot-3
+vivamaxstream.com###ad-slot-5
 dutasex.*,perawanbokep.*###ads
 pemersatufun.com###advertisement
 pemersatufun.*###btasd
+sukasex.net,sukasex.tv###cgb7-popup
 kebokepanku.com###close-floatadsbawah
 pemersatufun.*###deskadmiddle
 pemersatufun.*###dooplay_player_response #myDiv:has(button[onclick*="-adblock" i])
 krx18.com###dynamic-image[alt=""]
+areakomik.com###exoSlideDownOverlay
 csnbiru.blog###ext-link-btn
 semikeren.*###fadeinbox
 areakomik.com,komikdoujin.com###float-ads
@@ -18,23 +23,27 @@ igobokep.*###floatbanner-bottom
 hencop.com,nontonhentai.net###floatcenter
 artisbokep.*,republikbokep.*,xbokepin.*###floating-banner-wrap
 asupan.tokyo,bokepking.*,kingbokep.*,simontok.vu###floating-bottom
+bacakomik.pics###floating-bottom-banner
 asupan.tokyo,bokepking.*,kingbokep.*,simontok.vu###floating-top
 ayas.top###floating-top-banner
 kayatan.vip###floatingBanner
 ruangbokep.*###floating_bot
 tempatbokep.com###global-promo-wrapper
 rumahparaperjaka.*###modal
+sukasex.net,sukasex.tv###muvi-tg-popup
 pemersatu.top,pemersatudotfun.com,pemersatufun.*###myDiv
+bacakomik.pics###native-teaser-grid
 javbabe.net,nekopoi.*###popup
-asiasizzle.com,flickerlust.com,indoxxihot.com,markasfilmhot.com###popup-banner-overlay
+asiasizzle.com,csnbiru.blog,flickerlust.com,indoxxihot.com,markasfilmhot.com###popup-banner-overlay
 mlyuk.pro###popupBanner
 artisbokep.*,republikbokep.*,xbokepin.*###popupBannerOverlay
-kelasmalam.net###promo-after-lapor
+kelasmalam.net,klikbokep.com###promo-after-lapor
 semprot.com,semprotku.com###semprotpokemon_3
 semprot.com,semprotku.com###semprotpokemon_4
 bokepvir.*###sticky-banner
 komikdewasa.*,komikremaja.*,kumapoi.cc,kumapoi.me,manhwaindo.*,pemersatu.*###teaser3
 hencop.com###teaser7
+komikmu.top###u6b1ogsk
 sange.link##.Dvr-B
 sange.link##.DvrCn
 artisbokep.*##.ab-top-video-banners
@@ -43,7 +52,10 @@ pemersatu.top##.ad
 asiasizzle.com,csnbiru.blog,flickerlust.com,indoxxihot.com,markasfilmhot.com##.ad-banner
 csnbiru.blog##.ad-click-area
 pemersatufun.com##.ad-native-card
+pemersatufun.site##.ad-placement-frame
+pemersatufun.site##.ad-slot
 bosku21.online,lendirmania.com,sangetods.net##.adde_modal_detector-show.adde_modal_detector
+crotpedia.net,shirodoujin.com##.ads
 komikindo.*##.ads a[href]
 komikindo.*##.ads iframe
 videocrot.*##.ads-720
@@ -51,7 +63,7 @@ video.pemersatu.org##.adsbygoogle
 nekopoi.care##.adsgen
 manhwaindo.*##.agc-ad-slot
 pemersatu.*##.age-ad-card
-bokep.pemersatu.top,pemersatufun.com##.age-gate
+bokep.pemersatu.top,pemersatufun.com,pemersatufun.site##.age-gate
 pemersatu.*##.age-gate-ad-mode
 podjav.tv##.banner-ads
 podjav.tv##.banner-card
@@ -64,17 +76,24 @@ bokepvir.*##.banner-place-footer
 bokepvir.*##.banner-place-top
 18subindo.com##.banner-rotate-wrap
 artisbokep.*##.banner-slide
+bacakomik.pics##.bonus-btn
 dicrotin.fun##.bulletinwp-bulletin-item
+bacakomik.pics##.chapter-banner
 simontokx.tv##.close-text
 kayatan.vip,sebokep.me##.crossfeed-card
 nekopoi.care##.custom-html-widget > div[style*="position: fixed"]
 4play.to##.davwheat-ad
 krx18.com##.dp-ad-item
+iceporn.net##.drt-spot-bottom-box
+iceporn.net##.drt-spot-box
 rumahparaperjaka.*,rumahperjaka.*##.elementor-popup-modal
 semprot.com,semprotku.com##.f_floating_div_row.f_floating_div
 pinayflex.net##.floating-banner
 indoporn.pro##.full-brkas-container
 pemersatu.*##.gate-backdrop
+pemersatufun.site##.global-ads-bottom
+pemersatufun.site##.global-header-ad
+cableav.video##.global-top-banner
 dewaporn.*##.happy-header > [href] > .loading
 kampungbokep.*,lendirmania.com##.happy-player-beside
 dicrotin.fun,lendirmania.com##.happy-section
@@ -82,7 +101,7 @@ www.viexx.club##.info-banner
 semprot.com##.jual_tetek
 bokep234.*##.jwp-ad-video
 manhwaindo.*##.klan
-v222.filmjepang.video,javsubid.sx,komik18.*,komikdewasa.*,komikremaja.*,kumapoi.cc,lendirpedia.*,mangasusuku.com,manhwaindo.*,manhwaland.mom,www.seroja189.org,pascol.*,skandalpedia.*,starjepang.*##.kln
+javsubid.sx,komik18.*,komikdewasa.*,komikmu.top,komikremaja.*,kumapoi.cc,lendirpedia.*,mangasusuku.com,manhwaindo.*,manhwaland.mom,pascol.*,skandalpedia.*,starjepang.*,v222.filmjepang.video,www.seroja189.org##.kln
 areakomik.com##.komik-card.native-ad-slot
 krx18.com##.krx-banners
 nekopoi.care##.leftarea
@@ -90,10 +109,23 @@ ayas.top##.lin-ad-above
 areakomik.com##.lin-ad-img
 areakomik.com##.lin-header-ad-container
 areakomik.com##.lin-native-item.lin-ad-link
+cableav.video##.live-ad-link
 drbokep.*##.loaded.ads-50
+bacakomik.pics##.mid-home-banner
+vivamaxstream.com##.movie-top-ads
+nekopoi.care##.nk-ad-left
+nekopoi.care##.nk-ad-mobile
+nekopoi.care##.nk-ad-mobile-bottom
+nekopoi.care##.nk-ad-mobile-floating
+nekopoi.care##.nk-ad-mobile-top
+nekopoi.care##.nk-ad-pagenav
 doujin.desu.xxx##.partner-slot-frame
+bokep.pemersatu.top##.pcs-ai-companion
 hentaisubindo.net##.pf-ad
+cableav.video##.play-banner
+pemersatufun.site##.player-ad-gate
 podjav.tv##.player-banner-ads-top
+cableav.video##.player-banner-stack
 videyindo.space##.playeroverlay
 agenbokep.*##.popbox
 lendirqu.*##.popup-banner
@@ -105,15 +137,19 @@ csnbiru.blog##.preroll-ad-container
 video.pemersatu.org##.pvs-ad
 xbokepin.*##.rbdb-overlay
 18subindo.com##.request-warning-bubble
+bacakomik.pics##.series-mid-banner
 sebokep.com,sebokep.me##.sg-popup-builder-content
+shirodoujin.com##.shirotheme-ad-modal
 javsubid.sx##.sidebar-ads
 podjav.tv##.sidebar-box:has(> div[data-banner-id])
-bokepinaja.com##.simple-banner
+bokepinaja.com,newbokepapp.site##.simple-banner
+shirodoujin.com##.site-placement
 csnbiru.blog##.skip-ad-btn
+crotpedia.net##.sticky-ad
 lendirpedia.*,pascol.*##.teaser3
 komikdewasa.*##.teaser4
 artisbokep.*##.top-banner
-dicrotin.fun,lendirmania.com##.video-block-happy
+dicrotin.fun,lendirmania.com,v9.kampungbokep.site##.video-block-happy
 dicrotin.fun,lendirmania.com##.video-block-happy-absolute
 realthaisluts.com##.video-list-ads
 videocrot.*##.video-page-banner-slot
@@ -126,101 +162,54 @@ pemersatufun.com##[data-age-accept]
 pemersatufun.com##[data-age-adblock-link]
 kingbokep.*##[data-dgazzbdbfcbzagfz]
 bokepvir.*##[href="https://bkpv.online/reffbokepvir"]
+bosku21.online##[href^="https://100prog.com"]
 doujin.desu.xxx##[href^="https://klik.best/"]
 doujin.desu.xxx,igo.desu.xxx##[href^="https://klik.top/"]
 nekopoi.*##[href^="https://monetag.com/"]
 igo.desu.xxx##[href^="https://tinig22.com/"]
+indoporntube.com##[id^="container-"].justify-center:has(> script)
 pemersatu.*##[role="advertisement"]
 kingbokep.*##[style^="height:"]:has(img)
 bokep360.*##a[href*="gamdom"]
 kayatan.vip##a[href="/network"]
+indoporntube.com##a[href="/page/contact?type=place-ads"]
+stwindo.tokyo##a[href="https://m.teknolur.eu.org/tele"]
 doujin.desu.xxx##a[href][target="_blank"] > img
+cableav.video##a[href^="/go/ad/"]
 semprot.com,semprotku.com##a[href^="http://bit.ly/"]
+indoporntube.com##a[href^="https://funtret.id"]
 anoboy.*,manhwadesu.im,manhwadesu.org##a[href^="https://klik.gg/"]
 18subindo.com##a[href^="https://tinyurl.com/"]
 kebokepanku.com##a[id="tracking-url"][target="_blank"]
-animekompi.*,artisbokep.*,komikdewasa.art,nekopoi.*,republikbokep.*,sebokep.me,simontokx.tv,xbokepin.*##a[target*="blank"]:has(> img)
+animekompi.*,artisbokep.*,doujin.desu.xxx,komikdewasa.art,nekopoi.*,republikbokep.*,sebokep.me,semikeren.*,simontokx.tv,xbokepin.*##a[target*="blank"]:has(> img)
+bokepbox.club##a[target*="blank"]:has(img)
 kayatan.vip##aside > div > .mt-4
+newbokepapp.site##dialog#spp-popup
 pemersatu.*##div.ad iframe
 pemersatu.*##div.ad ins
 asiasizzle.com##div.popup-banner-content
 asiasizzle.com##div.popup-banner-grid
+shirodoujin.com##div[aria-hidden].adsbox:style(display: block !important; visibility: visible !important; opacity: 1 !important;)
 indoporntube.com##div[class*="backdrop-blur-sm"]
+indoporntube.com##div[class*="min-h-[80px]"]:has(> a[href^="https://funtret.id"])
 nekopoi.care##div[class^="adsgen"] iframe
 nekopoi.care##div[class^="mobileads"]
 kebokepanku.com##div[id^="floatads"]
+rou.video##div[id^="ts_ad_native"]
 kampungbokep.*##div[id^="wp5hpr_"][id$="_overlay"]
 dooods.pro##div[style*="position: fixed"][style*="background-color: red"]
-tantecentil.fans##div[style*="z-index: 999999"]
+doujin.desu.xxx##div[style*="z-index: 2147483647"]
+stwindo.tokyo##div[style*="z-index: 9999"]
+play1.bigdood.asia,tantecentil.fans##div[style*="z-index: 999999"]
 indobokepin.com##iframe[src*="dooods.pro/ads_banner"]
+bosku21.online##img[alt^="iklan judi" i]
 semprot.com##img[data-ad]
+cableav.video##img[src*="/uploads/ads/"]
 becekku.club##img[src*="blogger.googleusercontent.com"][src$=".gif"]
 doujin.desu.xxx,igo.desu.xxx##img[src*="pic.desu.xxx/content/banner/"]
+pemersatufun.site##ins.eas6a97888e2
 igo.desu.xxx##main div.my-2:has(a[target="_blank"][rel*="nofollow"])
 igo.desu.xxx##overplay
 semprot.com##semprotnenenmontok_f
 indoporntube.com##svg.lucide-shield-alert
 igo.desu.xxx##uads_300x250
-cableav.video##.global-top-banner
-cableav.video##.player-banner-stack
-rou.video##div[id^="ts_ad_native"]
-shirodoujin.com,crotpedia.net##.ads
-shirodoujin.com##.shirotheme-ad-modal
-crotpedia.net##.sticky-ad
-komikmu.top##.kln
-komikmu.top###u6b1ogsk
-bokepbox.club##a[target*="blank"]:has(img)
-semikeren.*##a[target*="blank"]:has(> img)
-doujin.desu.xxx##a[target*="blank"]:has(> img)
-nekopoi.care##.nk-ad-left
-nekopoi.care##.nk-ad-mobile
-nekopoi.care##.nk-ad-mobile-bottom
-nekopoi.care##.nk-ad-mobile-floating
-nekopoi.care##.nk-ad-mobile-top
-nekopoi.care##.nk-ad-pagenav
-cableav.video##.live-ad-link
-pemersatufun.site##.ad-slot
-pemersatufun.site##.ad-placement-frame
-pemersatufun.site##ins.eas6a97888e2
-pemersatufun.site##.global-header-ad
-pemersatufun.site##.global-ads-bottom
-pemersatufun.site##.age-gate
-pemersatufun.site##.player-ad-gate
-cableav.video##.play-banner
-cableav.video##a[href^="/go/ad/"]
-cableav.video##img[src*="/uploads/ads/"]
-indoporntube.com##a[href^="https://funtret.id"]
-indoporntube.com##div[class*="min-h-[80px]"]:has(> a[href^="https://funtret.id"])
-indoporntube.com##[id^="container-"].justify-center:has(> script)
-indoporntube.com##a[href="/page/contact?type=place-ads"]
-www.iceporn.net,iceporn.net##.drt-spot-box
-www.iceporn.net,iceporn.net##.drt-spot-bottom-box
-bacakomik.pics###floating-bottom-banner
-bacakomik.pics##.mid-home-banner
-bacakomik.pics##.series-mid-banner
-bacakomik.pics##.chapter-banner
-bacakomik.pics###native-teaser-grid
-bacakomik.pics##.bonus-btn
-sukasex.net###cgb7-popup
-sukasex.net###muvi-tg-popup
-vivamaxstream.com###ad-slot-13
-vivamaxstream.com###ad-slot-3
-vivamaxstream.com###ad-slot-5
-vivamaxstream.com##.movie-top-ads
-sukasex.tv###cgb7-popup
-sukasex.tv###muvi-tg-popup
-klikbokep.com###promo-after-lapor
-doujin.desu.xxx##div[style*="z-index: 2147483647"]
-newbokepapp.site##.simple-banner
-newbokepapp.site##dialog#spp-popup
-stwindo.tokyo##a[href="https://m.teknolur.eu.org/tele"]
-stwindo.tokyo##div[style*="z-index: 9999"]
-play1.bigdood.asia##div[style*="z-index: 999999"]
-areakomik.com###exoSlideDownOverlay
-bokep.pemersatu.top##.pcs-ai-companion
-bosku21.online##[href^="https://100prog.com"]
-bosku21.online##img[alt^="iklan judi" i]
-csnbiru.blog###popup-banner-overlay
-v9.kampungbokep.site##.video-block-happy
-shirodoujin.com##div[aria-hidden].adsbox:style(display: block !important; visibility: visible !important; opacity: 1 !important;)
-shirodoujin.com##.site-placement

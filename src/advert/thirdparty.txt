@@ -2,6 +2,8 @@
 ||atgroup-link.id^$third-party
 ||bergurukecina.fun^$third-party
 ||c-stat.eu^$third-party
+||cdn.warna-cloudinary.org^$third-party
+||cdn.warnamedia.club^$third-party
 ||cdnfgo.xyz^$third-party
 ||code.global.giraff.io^$third-party
 ||embed.dugout.com^$third-party
@@ -18,6 +20,7 @@
 ||safelinkearn.com^$third-party
 ||scripts.jixie.media^$third-party
 ||statics1.tceru134gsur.ru^$third-party
+||surpassjaypiet.com^$third-party
 ||sv.sleeklyyallaer.com^$third-party
 ||terbit21.gdn^$third-party
 ||track.aptitudemedia.co^$popup,third-party
@@ -27,6 +30,3 @@
 ||trafficfactory.biz^$popup,third-party
 ||vm.ydstinkle.com^$third-party
 ||xg.maidismsnackle.com^$third-party
-||cdn.warnamedia.club^$third-party
-||cdn.warna-cloudinary.org^$third-party
-||surpassjaypiet.com^$third-party

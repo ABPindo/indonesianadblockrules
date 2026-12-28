@@ -3,16 +3,15 @@
 ! Rules using ABP-specific modifiers: rewrite=abp-resource:.
 ! These are excluded from main filter files to keep AGLint strict on common syntax.
 ! --------------------------------------------------------------------------- !
+||1a-1791.com/video/$media,rewrite=abp-resource:blank-mp4,domain=anichin.co|anichin.com|anichin.id|anichin.moe|anichin.video|anichin.xyz
 ||animekompi.sbs/wp-content/uploads/$media,rewrite=abp-resource:blank-mp4,domain=animekompi.sbs
+||animeku.org/public/vid/$media,rewrite=abp-resource:blank-mp4,domain=kuronime.sbs|kuronime.vip
+||asia9sports.com/wp-content/uploads/$media,rewrite=abp-resource:blank-mp4,domain=idlixku.com
+||dicrotin.sbs/*.mp4$media,rewrite=abp-resource:blank-mp4,domain=dicrotin.cfd|dicrotin.com|dicrotin.fun|dicrotin.info|dicrotin.space|dicrotin.store
 ||digitaloceanspaces.com/nokephub/$media,rewrite=abp-resource:blank-mp4,domain=nokephub.tv
+||lockerimage.com^*.mp4$media,rewrite=abp-resource:blank-mp4,domain=kampungbokep.com|kampungbokep.site
 ||nokephub.tv/wp-content/uploads/$media,rewrite=abp-resource:blank-mp4,domain=nokephub.tv
 ||r2.dev/*.mp4$media,rewrite=abp-resource:blank-mp4,domain=nokephub.tv
+||safelinku.com/ad_home.js$rewrite=abp-resource:blank-js,domain=tutwuri.id
 ||serverx16.online/hls/$media,rewrite=abp-resource:blank-mp4,domain=simontokx.tv
-||dicrotin.sbs/*.mp4$media,domain=dicrotin.cfd|dicrotin.com|dicrotin.fun|dicrotin.info|dicrotin.space|dicrotin.store,rewrite=abp-resource:blank-mp4
-||asia9sports.com/wp-content/uploads/$media,domain=idlixku.com,rewrite=abp-resource:blank-mp4
-||lockerimage.com^*.mp4$media,domain=kampungbokep.com|kampungbokep.site,rewrite=abp-resource:blank-mp4
-||animeku.org/public/vid/$media,domain=kuronime.vip|kuronime.sbs,rewrite=abp-resource:blank-mp4
-||safelinku.com/ad_home.js$domain=tutwuri.id,rewrite=abp-resource:blank-js
 ||sobatmov.xyz/wp-content/uploads/$media,rewrite=abp-resource:blank-mp4,domain=sobatmov.xyz
-
-||1a-1791.com/video/$media,rewrite=abp-resource:blank-mp4,domain=anichin.co|anichin.com|anichin.id|anichin.moe|anichin.video|anichin.xyz
