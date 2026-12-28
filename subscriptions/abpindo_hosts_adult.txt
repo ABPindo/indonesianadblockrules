@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612251254
+! Version: 202612280010
 ! Title: ABPindo (hosts + adult)
 ! Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-! Last modified: 25 Dec 2026 12:54 UTC
+! Last modified: 28 Dec 2026 00:10 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -162,6 +162,7 @@
 ||ads.kelasmalam.net^$third-party
 ||afapoker.com^$popup
 ||afapoker.com^$third-party
+||agentogelresmi.com^$third-party
 ||ajar-poet.com^$popup
 ||aksesin.top^$third-party
 ||akseskaiko.cam^$third-party
@@ -190,6 +191,7 @@
 ||bebasjudi.com^$popup
 ||belitogel.com^$third-party
 ||beritaagenjudi.com^$third-party
+||bermainjudibola.com^$third-party
 ||bio.wgauhh.xyz^$third-party
 ||biotogel.com^$third-party
 ||bisnis4d.bio^$third-party
@@ -199,7 +201,9 @@
 ||bokep.work/*.gif
 ||breedsmuteexams.com^$third-party
 ||buffermotivatorsuffice.com^$popup
+||bukutogel.com^$third-party
 ||bursajudibola.com^$third-party
+||caramenangjudibola.com^$third-party
 ||caramenangtogel.com^$third-party
 ||casinoclubpoker.com^$third-party
 ||cdn.assetcsn.site^$third-party
@@ -244,6 +248,7 @@
 ||goldentigerpoker.com^$third-party
 ||goldentoto.com^$third-party
 ||goldtoto.com^$third-party
+||hasiltogel.club^$popup
 ||histats.com^$third-party
 ||hokijudi99.com^$third-party
 ||hokitogel.com^$third-party
@@ -278,6 +283,7 @@
 ||login.ashk7.com^$third-party
 ||lotospoker.com^$third-party
 ||macory.com^
+||mainjudiinternet.com^$third-party
 ||mansionpoker.com^$third-party
 ||markastogel.com^$third-party
 ||masterjudi.blog.com^$third-party
@@ -309,6 +315,7 @@
 ||orangarab.fun^$third-party
 ||ozlinedsp.com^$third-party
 ||pacificpoker.com^$third-party
+||perjudianonline.com^$third-party
 ||pkr-88.com^$third-party
 ||planettoto.com^$third-party
 ||playpokeronline.com^$third-party
@@ -374,9 +381,11 @@
 ||shopnoit.com^$popup
 ||situsdepe4d.site^$third-party
 ||situsdepe4d.space^$third-party
+||situsjudicasino.com^$third-party
 ||situstogelonline.com^$third-party
 ||socialprooff.com^$third-party
 ||speedcount.co^$third-party
+||sukajudibola.com^$third-party
 ||sunpoker.com^$third-party
 ||surgajudi.com^$third-party
 ||suvtub.id^$third-party
@@ -401,6 +410,7 @@
 ||togel4shared.com^$third-party
 ||togel66.com^$third-party
 ||togel99.com^$third-party
+||togelanak.com^$popup
 ||togelangka.com^$third-party
 ||togelcenter.com^$third-party
 ||togelgame.150m.com^$third-party
@@ -417,6 +427,8 @@
 ||toto13.com^$third-party
 ||totobet24.com^$third-party
 ||totobet4d.com^$third-party
+||totojitu2.com^$third-party
+||totojt.com^$third-party
 ||totomaster.com^$third-party
 ||truepoker.com^$third-party
 ||tuanmuda88baja.com^$third-party
@@ -429,6 +441,7 @@
 ||vm.beeteam368.net^$third-party
 ||warungjudi.com^$third-party
 ||warungpoker.com^$third-party
+||webagenjudi.com^$third-party
 ||webjudionline.com^$third-party
 ||webjuditerpercaya.com^$third-party
 ||websitejudi.com^$third-party

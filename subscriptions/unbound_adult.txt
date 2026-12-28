@@ -1,7 +1,7 @@
-# Version: 202612251254
+# Version: 202612280010
 # Title: ABPindo (hosts + adult)
 # Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-# Last modified: 25 Dec 2026 12:54 UTC
+# Last modified: 28 Dec 2026 00:10 UTC
 # Expires: 4 days (update frequency)
 # Homepage: https://github.com/ABPindo/indonesianadblockrules/
 # License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
@@ -159,6 +159,7 @@ local-zone: "actionpoker.com" always_nxdomain
 local-zone: "adroitdeceitcongestion.com" always_nxdomain
 local-zone: "ads.kelasmalam.net" always_nxdomain
 local-zone: "afapoker.com" always_nxdomain
+local-zone: "agentogelresmi.com" always_nxdomain
 local-zone: "ajar-poet.com" always_nxdomain
 local-zone: "aksesin.top" always_nxdomain
 local-zone: "akseskaiko.cam" always_nxdomain
@@ -186,6 +187,7 @@ local-zone: "bbm88.org" always_nxdomain
 local-zone: "bebasjudi.com" always_nxdomain
 local-zone: "belitogel.com" always_nxdomain
 local-zone: "beritaagenjudi.com" always_nxdomain
+local-zone: "bermainjudibola.com" always_nxdomain
 local-zone: "bio.wgauhh.xyz" always_nxdomain
 local-zone: "biotogel.com" always_nxdomain
 local-zone: "bisnis4d.bio" always_nxdomain
@@ -194,7 +196,9 @@ local-zone: "bmbg.web.id" always_nxdomain
 local-zone: "bojo.rajatravel.online" always_nxdomain
 local-zone: "breedsmuteexams.com" always_nxdomain
 local-zone: "buffermotivatorsuffice.com" always_nxdomain
+local-zone: "bukutogel.com" always_nxdomain
 local-zone: "bursajudibola.com" always_nxdomain
+local-zone: "caramenangjudibola.com" always_nxdomain
 local-zone: "caramenangtogel.com" always_nxdomain
 local-zone: "casinoclubpoker.com" always_nxdomain
 local-zone: "cdn.assetcsn.site" always_nxdomain
@@ -239,6 +243,7 @@ local-zone: "getandplay.web.id" always_nxdomain
 local-zone: "goldentigerpoker.com" always_nxdomain
 local-zone: "goldentoto.com" always_nxdomain
 local-zone: "goldtoto.com" always_nxdomain
+local-zone: "hasiltogel.club" always_nxdomain
 local-zone: "histats.com" always_nxdomain
 local-zone: "hokijudi99.com" always_nxdomain
 local-zone: "hokitogel.com" always_nxdomain
@@ -272,6 +277,7 @@ local-zone: "lockerimage.com" always_nxdomain
 local-zone: "login.ashk7.com" always_nxdomain
 local-zone: "lotospoker.com" always_nxdomain
 local-zone: "macory.com" always_nxdomain
+local-zone: "mainjudiinternet.com" always_nxdomain
 local-zone: "mansionpoker.com" always_nxdomain
 local-zone: "markastogel.com" always_nxdomain
 local-zone: "masterjudi.blog.com" always_nxdomain
@@ -303,6 +309,7 @@ local-zone: "onlinepoker66.com" always_nxdomain
 local-zone: "orangarab.fun" always_nxdomain
 local-zone: "ozlinedsp.com" always_nxdomain
 local-zone: "pacificpoker.com" always_nxdomain
+local-zone: "perjudianonline.com" always_nxdomain
 local-zone: "pkr-88.com" always_nxdomain
 local-zone: "planettoto.com" always_nxdomain
 local-zone: "playpokeronline.com" always_nxdomain
@@ -368,9 +375,11 @@ local-zone: "shiokambing2.com" always_nxdomain
 local-zone: "shopnoit.com" always_nxdomain
 local-zone: "situsdepe4d.site" always_nxdomain
 local-zone: "situsdepe4d.space" always_nxdomain
+local-zone: "situsjudicasino.com" always_nxdomain
 local-zone: "situstogelonline.com" always_nxdomain
 local-zone: "socialprooff.com" always_nxdomain
 local-zone: "speedcount.co" always_nxdomain
+local-zone: "sukajudibola.com" always_nxdomain
 local-zone: "sunpoker.com" always_nxdomain
 local-zone: "surgajudi.com" always_nxdomain
 local-zone: "suvtub.id" always_nxdomain
@@ -395,6 +404,7 @@ local-zone: "togel2d.com" always_nxdomain
 local-zone: "togel4shared.com" always_nxdomain
 local-zone: "togel66.com" always_nxdomain
 local-zone: "togel99.com" always_nxdomain
+local-zone: "togelanak.com" always_nxdomain
 local-zone: "togelangka.com" always_nxdomain
 local-zone: "togelcenter.com" always_nxdomain
 local-zone: "togelgame.150m.com" always_nxdomain
@@ -411,6 +421,8 @@ local-zone: "totalpoker.com" always_nxdomain
 local-zone: "toto13.com" always_nxdomain
 local-zone: "totobet24.com" always_nxdomain
 local-zone: "totobet4d.com" always_nxdomain
+local-zone: "totojitu2.com" always_nxdomain
+local-zone: "totojt.com" always_nxdomain
 local-zone: "totomaster.com" always_nxdomain
 local-zone: "truepoker.com" always_nxdomain
 local-zone: "tuanmuda88baja.com" always_nxdomain
@@ -423,6 +435,7 @@ local-zone: "videopoker.com" always_nxdomain
 local-zone: "vm.beeteam368.net" always_nxdomain
 local-zone: "warungjudi.com" always_nxdomain
 local-zone: "warungpoker.com" always_nxdomain
+local-zone: "webagenjudi.com" always_nxdomain
 local-zone: "webjudionline.com" always_nxdomain
 local-zone: "webjuditerpercaya.com" always_nxdomain
 local-zone: "websitejudi.com" always_nxdomain

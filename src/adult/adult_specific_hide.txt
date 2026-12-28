@@ -258,3 +258,5 @@ bosku21.online##[href^="https://100prog.com"]
 bosku21.online##img[alt^="iklan judi" i]
 csnbiru.blog###popup-banner-overlay
 v9.kampungbokep.site##.video-block-happy
+shirodoujin.com##div[aria-hidden].adsbox:style(display: block !important; visibility: visible !important; opacity: 1 !important;)
+shirodoujin.com##.site-placement
