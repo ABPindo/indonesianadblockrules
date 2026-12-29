@@ -9,6 +9,8 @@ utusan.com.my##[href="https://iklaneka.utusan.com.my/"]
 beritaharian.sg##.lg\:min-h-\[120px\]
 mediacorp.sg##.programtic-ads
 ! Specific element hiding rules
+okezone.com##body > * {margin-top:0px;}
+detik.com##body {padding-top:0px;}
 wowkeren.com###Ad300B
 wowkeren.com###Ad728
 muslimterkini.id###AdAAnchor
