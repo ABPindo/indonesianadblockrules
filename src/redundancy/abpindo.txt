@@ -1,0 +1,23 @@
+jagosatu.com##div[data-ad-slot="mgid_under_article"]
+    redundant with:
+    ceposonline.com,jagosatu.com##div[data-ad-slot]
+
+jagosatu.com##div[data-ad-slot="recreative_under_article"]
+    redundant with:
+    ceposonline.com,jagosatu.com##div[data-ad-slot]
+
+wiki.tribunnews.com##.box__reserved
+    redundant with:
+    tribunnews.com##.box__reserved
+
+||bokepi.com/banners/Ads-*.gif$image
+    redundant with:
+    /banners/ads-$~xmlhttprequest
+
+||lockerimage.com^*.mp4$media,redirect=noopmp4-1s,third-party,domain=kampungbokep.com|kampungbokep.site
+    redundant with:
+    ||lockerimage.com^$third-party
+
+||lockerimage.com^*/banner-$third-party
+    redundant with:
+    ||lockerimage.com^$third-party
