@@ -4,7 +4,7 @@ Sekarang uBlock Origin Lite telah menambahkan fitur [custom filter](https://www.
 
 Namun filter bawaan masih lebih lambat daripada AdGuard dan penambahan custom filter ini masih memiliki keterbatasan jumlah dikarenakan Manifest V3. Berikut langkah langkah menambahkan ABPindo dan ABPindo Annoyance pada uBlock Origin Lite
 
-1. Install uBlock Origin Lite dari Chrome Webstore melalui [link ini]https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh)
+1. Install uBlock Origin Lite dari Chrome Webstore melalui [link ini](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh)
 
 ![](assets/chrome-ubol-setup/fig1.png)
 
