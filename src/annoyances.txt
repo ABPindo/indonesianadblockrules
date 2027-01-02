@@ -4,9 +4,8 @@ tribunnews.com###banner_article_slide
 tvonenews.com###btt
 grid.id###button-scroll-top
 suara.com###comment-share
-detik.com###detikPagiSore
-indonesianow.co##.left-0.bottom-0.right-0.fixed.bg-secondary-surface
 indonesianow.co###cookie-consent
+detik.com###detikPagiSore
 javmiu.xyz###disclaimer
 detik.com###notification_newsfeed
 koran-jakarta.com###popupModal
@@ -51,6 +50,7 @@ tribunnews.com##.is-floating.tvp-stage
 suara.com##.item--baca-juga-inner
 kompas.com,kompas.tv,sonora.id##.kgnw-middle-ready.kgnw-middle
 bolasport.com,grid.id,gridoto.com,kompas.com,kompas.tv,motorplus-online.com##.kgnw-player
+indonesianow.co##.left-0.bottom-0.right-0.fixed.bg-secondary-surface
 kapanlagi.com##.liputan6-mobileapp-widget
 kompas.id##.mb-8.pb-8.border-blue-10.border-b-2
 inilah.com##.mui-style-1rmkmd1.MuiStack-root

@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202612280201
+! Version: 202701021408
 ! Title: ABPindo (hosts + adult)
 ! Description: ABPindo hosts file — blocks ad domains and adult/gambling domains for Indonesian and Malaysian sites.
-! Last modified: 28 Dec 2026 02:01 UTC
+! Last modified: 02 Jan 2027 14:08 UTC
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/ABPindo/indonesianadblockrules/
 ! License: https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/LICENSE
