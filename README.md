@@ -33,7 +33,7 @@ Sintaksnya mengikuti [Adblock Plus](https://help.eyeo.com/en/adblockplus/how-to-
 - **Lebih Cepat** — Waktu membuka halaman web lebih singkat tanpa beban iklan
 
 ## Cara Menggunakan
-1. Pasang ekstensi yang sesuai dengan browser Anda: [uBlock Origin](https://github.com/gorhill/uBlock#installation) untuk Firefox/Firefox-based (performa terbaik dan dukungan sintaks paling lengkap), [AdGuard](https://adguard.com/en/adguard-browser-extension/overview.html) untuk Chrome/Chromium (filter paling up-to-date, panduan setup [di sini](https://github.com/ABPindo/indonesianadblockrules/blob/master/wiki/chrome-adguard-setup.md)). Alternatifnya [uBlock Origin Lite](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh) dan [Adblock Plus](https://adblockplus.org/en/).
+1. Pasang ekstensi yang sesuai dengan browser Anda: [uBlock Origin](https://github.com/gorhill/uBlock#installation) untuk Firefox/Firefox-based (performa terbaik dan dukungan sintaks paling lengkap), [AdGuard](https://adguard.com/en/adguard-browser-extension/overview.html) untuk Chrome/Chromium (filter paling up-to-date, panduan setup [di sini](https://github.com/ABPindo/indonesianadblockrules/blob/master/wiki/chrome-adguard-setup.md)). Alternatifnya [uBlock Origin Lite](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh) (panduan setup [di sini](https://github.com/ABPindo/indonesianadblockrules/blob/master/wiki/chrome-ubol-setup.md)), dan [Adblock Plus](https://adblockplus.org/en/).
 
 2. Aktifkan ABPindo dengan mengklik **[▶ Subscribe ABPindo (GitHub)](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt&title=ABPindo)** atau **[▶ Subscribe ABPindo (jsDelivr)](https://subscribe.adblockplus.org/?location=https://cdn.jsdelivr.net/gh/ABPindo/indonesianadblockrules@master/subscriptions/abpindo.txt&title=ABPindo)**. Kalau tombol subscribe tidak bisa dipakai, salin tautan **RAW** dari tabel *Variasi Filter* dan tambahkan lewat pengaturan filter ekstensi Anda.
 
@@ -46,8 +46,6 @@ Sintaksnya mengikuti [Adblock Plus](https://help.eyeo.com/en/adblockplus/how-to-
    | Adblock Plus | EasyList + EasyPrivacy + ABP filters + **ABPindo** |
 
 **Setelan tambahan:**
-
-> **Catatan untuk pengguna uBlock Origin Lite:** Setel *default filtering mode* ke **Complete** agar semua elemen iklan terblokir. Lihat [panduan lengkapnya di sini](https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/refs/heads/master/wiki/assets/setup-browser-extension/fig1.png).
 
 > **Catatan untuk pengguna ekstensi lain:** Aktifkan filter bawaan ekstensi Anda (AdGuard Base, ABP Base, dll.) sebagai pengganti uBlock filters. ABPindo dirancang sebagai pelengkap, bukan pengganti filter bawaan.
 
